@@ -1,0 +1,51 @@
+{
+  "disease_name": "乏力",
+  "sections": {
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 症状表现\n\nClass: common-tag-content\nID: \n文本内容: 症状表现\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 缓解方式\n\nClass: common-tag-content\nID: \n文本内容: 缓解方式\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊判断\n\nClass: common-tag-content\nID: \n文本内容: 就诊判断\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 潜在疾病\n\nClass: common-tag-content\nID: \n文本内容: 潜在疾病\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 症状表现"
+      },
+      {
+        "question": "乏力是什么意思？",
+        "answer": "全身乏力主要表现为四肢无力，双腿发软，喜坐，懒动，多伴有少言、心慌、气短等症状，通俗的叫法乏力、无力，大众也可能称为「浑身无力」。"
+      },
+      {
+        "question": "全身乏力的具体症状表现是什么？",
+        "answer": "该症状发生的部位：四肢。\n该症状发作的机制：主要机制是因为四肢肌肉缺乏营养和氧的供应，还有一种机制是控制肌肉的神经出现病变也会导致肌肉萎缩导致无力。\n该症状发作的时间：活动时症状加重，停止活动乏力可好转。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 乏力是什么意思？",
+        "answer": "全身乏力主要表现为四肢无力，双腿发软，喜坐，懒动，多伴有少言、心慌、气短等症状，通俗的叫法乏力、无力，大众也可能称为「浑身无力」。"
+      },
+      {
+        "question": "全身乏力的具体症状表现是什么？",
+        "answer": "该症状发生的部位：四肢。\n该症状发作的机制：主要机制是因为四肢肌肉缺乏营养和氧的供应，还有一种机制是控制肌肉的神经出现病变也会导致肌肉萎缩导致无力。\n该症状发作的时间：活动时症状加重，停止活动乏力可好转。\n\nClass: disease-detail-card\nID: \n文本内容: 缓解方式"
+      },
+      {
+        "question": "怎么缓解全身乏力？",
+        "answer": "首先要明确乏力的病因。\n如果是因为贫血、营养不良引起的乏力，主要是加强营养，进食容易消化的高蛋白食物，如酸奶、淡水鱼、豆腐、鸡肉等。在康复锻炼方面建议以散步为主，逐渐增加运动量。\n如果是心肺疾病引起的全身乏力，主要是积极治疗原发疾病，避免劳累、受凉、情绪激动等，适当康复锻炼。\n如果是代谢疾病引起的全身发力，同样也是积极治疗原发疾病，遵从医生嘱托。如果上面这些措施都不能缓解乏力，或者乏力加剧了，需要及时前往医院就诊，进一步明确病因。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 怎么缓解全身乏力？",
+        "answer": "首先要明确乏力的病因。\n如果是因为贫血、营养不良引起的乏力，主要是加强营养，进食容易消化的高蛋白食物，如酸奶、淡水鱼、豆腐、鸡肉等。在康复锻炼方面建议以散步为主，逐渐增加运动量。\n如果是心肺疾病引起的全身乏力，主要是积极治疗原发疾病，避免劳累、受凉、情绪激动等，适当康复锻炼。\n如果是代谢疾病引起的全身发力，同样也是积极治疗原发疾病，遵从医生嘱托。如果上面这些措施都不能缓解乏力，或者乏力加剧了，需要及时前往医院就诊，进一步明确病因。\n\nClass: disease-detail-card\nID: \n文本内容: 就诊判断"
+      },
+      {
+        "question": "什么情况下应该前往医院就诊？",
+        "answer": "全身乏力伴随以下症状和情况时，应立即前往医院就诊：\n伴有明显的心慌、胸闷症状；\n伴有明显明显失血，如黑便后出现乏力；\n近期突然出现的全身乏力；\n全身乏力持续 1 月以上不能自行缓解的。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 什么情况下应该前往医院就诊？",
+        "answer": "全身乏力伴随以下症状和情况时，应立即前往医院就诊：\n伴有明显的心慌、胸闷症状；\n伴有明显明显失血，如黑便后出现乏力；\n近期突然出现的全身乏力；\n全身乏力持续 1 月以上不能自行缓解的。\n\nClass: disease-detail-card\nID: \n文本内容: 潜在疾病"
+      },
+      {
+        "question": "可能是哪些原因导致的全身乏力？",
+        "answer": "全身乏力可能与以下疾病相关：\n心脏疾病：心力衰竭、心肌病、心肌炎等。\n肺部疾病：肺气肿、慢性支气管炎、肺部感染、呼吸衰竭等。\n代谢疾病：糖尿病、肝病、甲状腺功能减退、重症肌无力等。\n其他原因：贫血、低钾血症等电解质代谢紊乱、肿瘤性疾病消耗等、手术后恢复期、营养不良、睡眠不足、神经衰弱等。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 可能是哪些原因导致的全身乏力？",
+        "answer": "全身乏力可能与以下疾病相关：\n心脏疾病：心力衰竭、心肌病、心肌炎等。\n肺部疾病：肺气肿、慢性支气管炎、肺部感染、呼吸衰竭等。\n代谢疾病：糖尿病、肝病、甲状腺功能减退、重症肌无力等。\n其他原因：贫血、低钾血症等电解质代谢紊乱、肿瘤性疾病消耗等、手术后恢复期、营养不良、睡眠不足、神经衰弱等。\n\nClass: navigator\nID: \n文本内容: 症状表现\n缓解方式\n就诊判断\n潜在疾病\n\nClass: navigator-items\nID: \n文本内容: 症状表现\n缓解方式\n就诊判断\n潜在疾病\n\nClass: navigator-items-block\nID: \n文本内容: 症状表现\n\nClass: label common-text-link\nID: \n文本内容: 症状表现\n\nClass: navigator-items-block\nID: \n文本内容: 缓解方式\n\nClass: label common-text-link\nID: \n文本内容: 缓解方式\n\nClass: navigator-items-block\nID: \n文本内容: 就诊判断\n\nClass: label common-text-link active\nID: \n文本内容: 就诊判断\n\nClass: navigator-items-block\nID: \n文本内容: 潜在疾病\n\nClass: label common-text-link\nID: \n文本内容: 潜在疾病\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ]
+  }
+}

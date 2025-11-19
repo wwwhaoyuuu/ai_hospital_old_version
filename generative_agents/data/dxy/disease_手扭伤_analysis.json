@@ -1,0 +1,121 @@
+{
+  "disease_name": "手扭伤",
+  "sections": {
+    "简介": [
+      {
+        "question": "手扭伤是怎么回事？",
+        "answer": "手扭伤是指手的韧带拉伤或撕裂。\n韧带是人体中固定骨骼和固定内脏的致密结缔组织。当突然踩空、剧烈体育运动、重体力劳动或遭遇车祸等情形时，关节处附着的韧带受到猛力牵拉，就容易造成关节周围的韧带损伤。"
+      }
+    ],
+    "症状": [
+      {
+        "question": "手扭伤后有哪些表现？",
+        "answer": "扭伤部位会出现疼痛、肿胀，不敢活动。"
+      }
+    ],
+    "病因": [
+      {
+        "description": "无。"
+      }
+    ],
+    "诊断": [
+      {
+        "question": "手扭伤如何诊断？",
+        "answer": "医生一般根据患者的病史、查体即可做出诊断，当需要排除骨折时，可能还需要进行 X 片检查。"
+      }
+    ],
+    "治疗": [
+      {
+        "question": "手扭伤了应该做哪些处理？",
+        "answer": "休息。手扭伤后需要休息 1～2 天。减少手的活动，降低再次受伤的风险。\n冷敷。冷敷受伤的手以减少肿胀和疼痛。可将碎冰装进塑料袋并用毛巾包起，然后将冰放在你的手上每小时 15～20 分钟。按照说明使用冷敷。\n包扎。用绷带包扎给患处适当的压力，以便康复。\n抬高受伤的手。尽可能的保持受伤的手在心脏水平以上的高度，这有助于减少肿胀或让肿胀不再继续发展。可以将手臂放在枕头或垫子上来抬高。\n使用夹板。医生可能会使用夹板夹在受伤的手和手腕上。夹板能限制手和手腕随意移动以避免损伤。"
+      },
+      {
+        "question": "手扭伤可以使用哪些药物治疗？",
+        "answer": "非甾体类抗炎药可以帮助减少肿胀、疼痛或发热，但要注意某些患者使用非甾体类抗炎药可以引起胃出血或肾脏问题。\n如果患者正在服用抗凝药，则需要咨询医生用药是否安全。另外在用药时一定要阅读药品标签并按照说明书使用。"
+      }
+    ],
+    "生活": [
+      {
+        "question": "手扭伤康复时如何进行恢复锻炼？",
+        "answer": "一旦手在活动时没有疼痛，就可以通过锻炼来帮助恢复及缓解僵硬。在锻炼时，要慢慢地开始，逐步恢复到正常活动。如果不清楚如何操作，可咨询康复科医生。"
+      },
+      {
+        "question": "手扭伤后出现哪些情况需要及时就诊？",
+        "answer": "受伤的手的皮肤看起来是蓝色或苍白的。\n受伤的手出现新的麻木感，或是麻木感比以前更强。\n受伤的手变得僵硬或僵硬感更强了，又或者是活动起来很困难。\n非常担心自己的伤势或对治疗有疑问。"
+      }
+    ],
+    "预防": [
+      {
+        "description": "无。"
+      }
+    ],
+    "就诊": [
+      {
+        "question": "Class: navigator-items-block",
+        "answer": "ID: \n文本内容: 简介\n\nClass: label common-text-link\nID: \n文本内容: 简介\n\nClass: navigator-items-block\nID: \n文本内容: 症状\n\nClass: label common-text-link\nID: \n文本内容: 症状\n\nClass: navigator-items-block\nID: \n文本内容: 病因\n\nClass: label common-text-link\nID: \n文本内容: 病因\n\nClass: navigator-items-block\nID: \n文本内容: 诊断\n\nClass: label common-text-link\nID: \n文本内容: 诊断\n\nClass: navigator-items-block\nID: \n文本内容: 治疗\n\nClass: label common-text-link\nID: \n文本内容: 治疗\n\nClass: navigator-items-block\nID: \n文本内容: 生活\n\nClass: label common-text-link\nID: \n文本内容: 生活\n\nClass: navigator-items-block\nID: \n文本内容: 预防\n\nClass: label common-text-link\nID: \n文本内容: 预防\n\nClass: navigator-items-block\nID: \n文本内容: 就诊\n\nClass: label common-text-link\nID: \n文本内容: 就诊\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ],
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 简介\n\nClass: common-tag-content\nID: \n文本内容: 简介\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 症状\n\nClass: common-tag-content\nID: \n文本内容: 症状\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 病因\n\nClass: common-tag-content\nID: \n文本内容: 病因\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 诊断\n\nClass: common-tag-content\nID: \n文本内容: 诊断\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 治疗\n\nClass: common-tag-content\nID: \n文本内容: 治疗\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 生活\n\nClass: common-tag-content\nID: \n文本内容: 生活\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 预防\n\nClass: common-tag-content\nID: \n文本内容: 预防\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊\n\nClass: common-tag-content\nID: \n文本内容: 就诊\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 简介"
+      },
+      {
+        "question": "手扭伤是怎么回事？",
+        "answer": "手扭伤是指手的韧带拉伤或撕裂。\n韧带是人体中固定骨骼和固定内脏的致密结缔组织。当突然踩空、剧烈体育运动、重体力劳动或遭遇车祸等情形时，关节处附着的韧带受到猛力牵拉，就容易造成关节周围的韧带损伤。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 手扭伤是怎么回事？",
+        "answer": "手扭伤是指手的韧带拉伤或撕裂。\n韧带是人体中固定骨骼和固定内脏的致密结缔组织。当突然踩空、剧烈体育运动、重体力劳动或遭遇车祸等情形时，关节处附着的韧带受到猛力牵拉，就容易造成关节周围的韧带损伤。\n\nClass: disease-detail-card\nID: \n文本内容: 症状"
+      },
+      {
+        "question": "手扭伤后有哪些表现？",
+        "answer": "扭伤部位会出现疼痛、肿胀，不敢活动。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 手扭伤后有哪些表现？",
+        "answer": "扭伤部位会出现疼痛、肿胀，不敢活动。\n\nClass: disease-detail-card\nID: \n文本内容: 病因\n无。\n\nClass: html-parse tag-html\nID: \n文本内容: 无。\n\nClass: disease-detail-card\nID: \n文本内容: 诊断"
+      },
+      {
+        "question": "手扭伤如何诊断？",
+        "answer": "医生一般根据患者的病史、查体即可做出诊断，当需要排除骨折时，可能还需要进行 X 片检查。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 手扭伤如何诊断？",
+        "answer": "医生一般根据患者的病史、查体即可做出诊断，当需要排除骨折时，可能还需要进行 X 片检查。\n\nClass: disease-detail-card\nID: \n文本内容: 治疗"
+      },
+      {
+        "question": "手扭伤了应该做哪些处理？",
+        "answer": "休息。手扭伤后需要休息 1～2 天。减少手的活动，降低再次受伤的风险。\n冷敷。冷敷受伤的手以减少肿胀和疼痛。可将碎冰装进塑料袋并用毛巾包起，然后将冰放在你的手上每小时 15～20 分钟。按照说明使用冷敷。\n包扎。用绷带包扎给患处适当的压力，以便康复。\n抬高受伤的手。尽可能的保持受伤的手在心脏水平以上的高度，这有助于减少肿胀或让肿胀不再继续发展。可以将手臂放在枕头或垫子上来抬高。\n使用夹板。医生可能会使用夹板夹在受伤的手和手腕上。夹板能限制手和手腕随意移动以避免损伤。"
+      },
+      {
+        "question": "手扭伤可以使用哪些药物治疗？",
+        "answer": "非甾体类抗炎药可以帮助减少肿胀、疼痛或发热，但要注意某些患者使用非甾体类抗炎药可以引起胃出血或肾脏问题。\n如果患者正在服用抗凝药，则需要咨询医生用药是否安全。另外在用药时一定要阅读药品标签并按照说明书使用。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 手扭伤了应该做哪些处理？",
+        "answer": "休息。手扭伤后需要休息 1～2 天。减少手的活动，降低再次受伤的风险。\n冷敷。冷敷受伤的手以减少肿胀和疼痛。可将碎冰装进塑料袋并用毛巾包起，然后将冰放在你的手上每小时 15～20 分钟。按照说明使用冷敷。\n包扎。用绷带包扎给患处适当的压力，以便康复。\n抬高受伤的手。尽可能的保持受伤的手在心脏水平以上的高度，这有助于减少肿胀或让肿胀不再继续发展。可以将手臂放在枕头或垫子上来抬高。\n使用夹板。医生可能会使用夹板夹在受伤的手和手腕上。夹板能限制手和手腕随意移动以避免损伤。"
+      },
+      {
+        "question": "手扭伤可以使用哪些药物治疗？",
+        "answer": "非甾体类抗炎药可以帮助减少肿胀、疼痛或发热，但要注意某些患者使用非甾体类抗炎药可以引起胃出血或肾脏问题。\n如果患者正在服用抗凝药，则需要咨询医生用药是否安全。另外在用药时一定要阅读药品标签并按照说明书使用。\n\nClass: disease-detail-card\nID: \n文本内容: 生活"
+      },
+      {
+        "question": "手扭伤康复时如何进行恢复锻炼？",
+        "answer": "一旦手在活动时没有疼痛，就可以通过锻炼来帮助恢复及缓解僵硬。在锻炼时，要慢慢地开始，逐步恢复到正常活动。如果不清楚如何操作，可咨询康复科医生。"
+      },
+      {
+        "question": "手扭伤后出现哪些情况需要及时就诊？",
+        "answer": "受伤的手的皮肤看起来是蓝色或苍白的。\n受伤的手出现新的麻木感，或是麻木感比以前更强。\n受伤的手变得僵硬或僵硬感更强了，又或者是活动起来很困难。\n非常担心自己的伤势或对治疗有疑问。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 手扭伤康复时如何进行恢复锻炼？",
+        "answer": "一旦手在活动时没有疼痛，就可以通过锻炼来帮助恢复及缓解僵硬。在锻炼时，要慢慢地开始，逐步恢复到正常活动。如果不清楚如何操作，可咨询康复科医生。"
+      },
+      {
+        "question": "手扭伤后出现哪些情况需要及时就诊？",
+        "answer": "受伤的手的皮肤看起来是蓝色或苍白的。\n受伤的手出现新的麻木感，或是麻木感比以前更强。\n受伤的手变得僵硬或僵硬感更强了，又或者是活动起来很困难。\n非常担心自己的伤势或对治疗有疑问。\n\nClass: disease-detail-card\nID: \n文本内容: 预防\n无。\n\nClass: html-parse tag-html\nID: \n文本内容: 无。\n\nClass: treat-card\nID: \n文本内容: 就诊\n医生推荐\n查看更多\n陈康 主治医师\n上海市第六人民医院\n康复科\n4.92\n37月回答\n擅长骨关节疾病的术前术后康复治疗，尤其是韧带重建、半月板损伤、肩袖损伤等的术后个性化康复。熟练掌握颈肩腰腿痛的康复诊疗，制定个性化预防和康复方案\n问医生 ¥59\n盖景颖 副主任医师\n湖南省第二人民医院\n脊柱外科\n5.00\n17月回答\n湘雅医学院毕业，硕士，具有扎实的理论基础和10年临床经验，熟练掌握脊柱外科常见病和多发病的诊治。\n问医生 ¥39\n步子恒 主治医师\n上海长海医院\n关节骨科\n4.93\n9月回答\n擅长膝关节骨关节炎，髋关节骨关节炎，股骨头坏死早期治疗，运动损伤（半月板损伤，交叉韧带损伤，肩袖损伤，冻结肩等）\n问医生 ¥49\n推荐科室\n骨科\n北京积水潭医院\n北京积水潭医院新街口院区地址：西城区新街口东街31号 北京积水潭医院回龙观院区地址：昌平区回龙观镇回南北路68号\n三级甲等\n中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n四川大学华西医院\n四川省成都市武侯区国学巷37号\n三级甲等\n\nClass: treat-card-title\nID: \n文本内容: 就诊\n\nClass: treat-card-block\nID: \n文本内容: 医生推荐\n查看更多\n陈康 主治医师\n上海市第六人民医院\n康复科\n4.92\n37月回答\n擅长骨关节疾病的术前术后康复治疗，尤其是韧带重建、半月板损伤、肩袖损伤等的术后个性化康复。熟练掌握颈肩腰腿痛的康复诊疗，制定个性化预防和康复方案\n问医生 ¥59\n盖景颖 副主任医师\n湖南省第二人民医院\n脊柱外科\n5.00\n17月回答\n湘雅医学院毕业，硕士，具有扎实的理论基础和10年临床经验，熟练掌握脊柱外科常见病和多发病的诊治。\n问医生 ¥39\n步子恒 主治医师\n上海长海医院\n关节骨科\n4.93\n9月回答\n擅长膝关节骨关节炎，髋关节骨关节炎，股骨头坏死早期治疗，运动损伤（半月板损伤，交叉韧带损伤，肩袖损伤，冻结肩等）\n问医生 ¥49\n\nClass: treat-card-block-desc doctor\nID: \n文本内容: 医生推荐\n查看更多\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 医生推荐\n\nClass: treat-card-block-cards common\nID: \n文本内容: 陈康 主治医师\n上海市第六人民医院\n康复科\n4.92\n37月回答\n擅长骨关节疾病的术前术后康复治疗，尤其是韧带重建、半月板损伤、肩袖损伤等的术后个性化康复。熟练掌握颈肩腰腿痛的康复诊疗，制定个性化预防和康复方案\n问医生 ¥59\n盖景颖 副主任医师\n湖南省第二人民医院\n脊柱外科\n5.00\n17月回答\n湘雅医学院毕业，硕士，具有扎实的理论基础和10年临床经验，熟练掌握脊柱外科常见病和多发病的诊治。\n问医生 ¥39\n步子恒 主治医师\n上海长海医院\n关节骨科\n4.93\n9月回答\n擅长膝关节骨关节炎，髋关节骨关节炎，股骨头坏死早期治疗，运动损伤（半月板损伤，交叉韧带损伤，肩袖损伤，冻结肩等）\n问医生 ¥49\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 陈康 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 上海市第六人民医院\n\nClass: doctor-card-section\nID: \n文本内容: 康复科\n\nClass: doctor-card-data\nID: \n文本内容: 4.92\n37月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 4.92\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 4.92\n\nClass: doctor-card-data-reply\nID: \n文本内容: 37月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 擅长骨关节疾病的术前术后康复治疗，尤其是韧带重建、半月板损伤、肩袖损伤等的术后个性化康复。熟练掌握颈肩腰腿痛的康复诊疗，制定个性化预防和康复方案\n问医生 ¥59\n\nClass: doctor-card-desc\nID: \n文本内容: 擅长骨关节疾病的术前术后康复治疗，尤其是韧带重建、半月板损伤、肩袖损伤等的术后个性化康复。熟练掌握颈肩腰腿痛的康复诊疗，制定个性化预防和康复方案\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 盖景颖 副主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 湖南省第二人民医院\n\nClass: doctor-card-section\nID: \n文本内容: 脊柱外科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n17月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 17月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 湘雅医学院毕业，硕士，具有扎实的理论基础和10年临床经验，熟练掌握脊柱外科常见病和多发病的诊治。\n问医生 ¥39\n\nClass: doctor-card-desc\nID: \n文本内容: 湘雅医学院毕业，硕士，具有扎实的理论基础和10年临床经验，熟练掌握脊柱外科常见病和多发病的诊治。\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 步子恒 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 上海长海医院\n\nClass: doctor-card-section\nID: \n文本内容: 关节骨科\n\nClass: doctor-card-data\nID: \n文本内容: 4.93\n9月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 4.93\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 4.93\n\nClass: doctor-card-data-reply\nID: \n文本内容: 9月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 擅长膝关节骨关节炎，髋关节骨关节炎，股骨头坏死早期治疗，运动损伤（半月板损伤，交叉韧带损伤，肩袖损伤，冻结肩等）\n问医生 ¥49\n\nClass: doctor-card-desc\nID: \n文本内容: 擅长膝关节骨关节炎，髋关节骨关节炎，股骨头坏死早期治疗，运动损伤（半月板损伤，交叉韧带损伤，肩袖损伤，冻结肩等）\n\nClass: treat-card-block\nID: \n文本内容: 推荐科室\n骨科\n北京积水潭医院\n北京积水潭医院新街口院区地址：西城区新街口东街31号 北京积水潭医院回龙观院区地址：昌平区回龙观镇回南北路68号\n三级甲等\n中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n四川大学华西医院\n四川省成都市武侯区国学巷37号\n三级甲等\n\nClass: treat-card-block-desc\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-sub\nID: \n文本内容: 骨科\n\nClass: treat-card-block-cards hospital\nID: \n文本内容: 北京积水潭医院\n北京积水潭医院新街口院区地址：西城区新街口东街31号 北京积水潭医院回龙观院区地址：昌平区回龙观镇回南北路68号\n三级甲等\n中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n四川大学华西医院\n四川省成都市武侯区国学巷37号\n三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 北京积水潭医院\n北京积水潭医院新街口院区地址：西城区新街口东街31号 北京积水潭医院回龙观院区地址：昌平区回龙观镇回南北路68号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京积水潭医院新街口院区地址：西城区新街口东街31号 北京积水潭医院回龙观院区地址：昌平区回龙观镇回南北路68号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市海淀区复兴路28号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 四川大学华西医院\n四川省成都市武侯区国学巷37号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 四川省成都市武侯区国学巷37号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: navigator\nID: \n文本内容: 简介"
+      }
+    ]
+  }
+}

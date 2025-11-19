@@ -1,0 +1,235 @@
+{
+  "disease_name": "乳腺脂肪瘤",
+  "sections": {
+    "简介": [
+      {
+        "question": "乳腺脂肪瘤是什么病？",
+        "answer": "乳腺脂肪瘤是一种良性病变，通常是由成熟的脂肪细胞组成的孤立肿瘤。其表现为柔软、无压痛、边界清楚的包块，生长缓慢，但随着脂肪瘤的逐渐增大，压迫了乳腺,患者就会出现疼痛感。\n为了诊断脂肪瘤，往往通过空芯针穿刺活检或切除活检来确定，切除活检优于空芯针穿刺活检。如果脂肪瘤继续增大或生长迅速，应进行手术切除。脂肪瘤患者随后发生乳腺癌的风险不会增加。"
+      },
+      {
+        "question": "乳腺脂肪瘤有哪几种类型？",
+        "answer": "乳腺脂肪瘤可通过肿物在乳腺不同位置分为乳腺皮下脂肪瘤、乳腺内脂肪瘤、乳后间隙脂肪瘤。"
+      }
+    ],
+    "症状": [
+      {
+        "question": "乳腺脂肪瘤有什么症状和表现？",
+        "answer": "大部分患者的乳腺脂肪瘤质地较软，边界清楚，可移动，易变形，小部分患者的乳腺脂肪瘤较硬或在皮肤表面凸出。\n一般患病初期无疼痛，无症状，当肿物逐渐增大压迫了乳腺神经，患者才会出现疼痛感。"
+      },
+      {
+        "question": "乳腺脂肪瘤是怎么发展的？",
+        "answer": "乳腺脂肪瘤起病不容易发现，生长得比较缓慢，但是当脂肪瘤持续增大，压迫了神经，患者就会出现疼痛感。"
+      }
+    ],
+    "病因": [
+      {
+        "question": "乳腺脂肪瘤的发病原因是什么？",
+        "answer": "目前关于乳腺脂肪瘤发生的原因还不清楚。"
+      },
+      {
+        "question": "乳腺脂肪瘤常见吗？",
+        "answer": "乳腺脂肪瘤是发生在乳腺较为常见的良性疾病之一，多发生于较肥胖的女性，任何年龄都可能发病，以 30～50 岁多见。"
+      }
+    ],
+    "诊断": [
+      {
+        "question": "乳腺脂肪瘤怎么诊断？",
+        "answer": "医生在诊断乳腺脂肪瘤时，首先会进行体检，之后选用 X 线钼靶检查或（和）超声检查进行初步诊断。\n但实际临床上，有时很难区别脂肪瘤与其他疾病，故可以通过空芯针穿刺活检或切除活检以确定诊断。"
+      },
+      {
+        "question": "乳腺脂肪瘤容易和哪些疾病混淆？怎么区分？",
+        "answer": "乳腺脂肪瘤容易和皮脂腺囊肿、乳房肉瘤、错构瘤、海绵状血管瘤等疾病相混淆。需要通过做超声检查、穿刺活检来区别。"
+      },
+      {
+        "question": "乳腺脂肪瘤病人做活检会有哪些不良反应？",
+        "answer": "活检会造成乳腺组织出血，瘀血和肿胀，手术的话可能会留下疤痕，如果脂肪瘤太大，切除活检后，可能会改变乳房的外观。"
+      }
+    ],
+    "治疗": [
+      {
+        "question": "乳腺脂肪瘤要去看哪个科？",
+        "answer": "乳腺外科、甲状腺乳腺外科。"
+      },
+      {
+        "question": "乳腺脂肪瘤能自己好吗？",
+        "answer": "乳腺脂肪瘤不会恶变，但也不会自己消失，如果自己没有不好的感觉，或者没有影响外观可以继续观察。"
+      },
+      {
+        "question": "乳腺脂肪瘤怎么治疗？",
+        "answer": "乳腺脂肪瘤的治疗以手术切除为主，因其极少恶变，对人体多无危害，因此，瘤体不大者可以观察不处理。\n但若瘤体较大，有压迫周围组织，则建议切除。切除组织应送病理检查，以免合并其他肿瘤而漏诊。"
+      },
+      {
+        "question": "乳腺脂肪瘤手术治疗有哪些风险？",
+        "answer": "乳腺脂肪瘤手术风险包括手术疤痕、出血、感染、疼痛、乳腺形状改变。随着微创技术不断发展,微创乳腺手术应用越来越广泛，这些风险也越来越低了。"
+      },
+      {
+        "question": "乳腺脂肪瘤病人住院治疗期间要注意什么？",
+        "answer": "在住院期间，应该给予病人精神、物质上的支持，使病人保持乐观的心态，积极应对治疗；\n其次，按照医生、护士的要求做好术前术后护理工作。"
+      },
+      {
+        "question": "乳腺脂肪瘤能根治吗？",
+        "answer": "可以的。"
+      }
+    ],
+    "生活": [
+      {
+        "question": "乳腺脂肪瘤手术治疗后要恢复多久？",
+        "answer": "手术后的恢复问题是因人而异的，每一位病人的病情和身体各方面的情况不同，所以需要的恢复期也不同，主要和患者的治疗效果、免疫机能、心情等各方面有非常直接的关系。\n因此，术后一定要做好各项护理工作才能更快的帮助患者恢复身体机能。"
+      }
+    ],
+    "预防": [
+      {
+        "question": "乳腺脂肪瘤需要复查吗？",
+        "answer": "建议复查，按照医生的要求几个月后重新评估。\n在这期间，患者自己要注意观察肿块的变化及有无新的肿块，发现异常及时就诊。"
+      }
+    ],
+    "就诊": [
+      {
+        "question": "Class: navigator-items-block",
+        "answer": "ID: \n文本内容: 简介\n\nClass: label common-text-link\nID: \n文本内容: 简介\n\nClass: navigator-items-block\nID: \n文本内容: 症状\n\nClass: label common-text-link\nID: \n文本内容: 症状\n\nClass: navigator-items-block\nID: \n文本内容: 病因\n\nClass: label common-text-link\nID: \n文本内容: 病因\n\nClass: navigator-items-block\nID: \n文本内容: 诊断\n\nClass: label common-text-link\nID: \n文本内容: 诊断\n\nClass: navigator-items-block\nID: \n文本内容: 治疗\n\nClass: label common-text-link\nID: \n文本内容: 治疗\n\nClass: navigator-items-block\nID: \n文本内容: 生活\n\nClass: label common-text-link\nID: \n文本内容: 生活\n\nClass: navigator-items-block\nID: \n文本内容: 预防\n\nClass: label common-text-link\nID: \n文本内容: 预防\n\nClass: navigator-items-block\nID: \n文本内容: 就诊\n\nClass: label common-text-link\nID: \n文本内容: 就诊\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ],
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 简介\n\nClass: common-tag-content\nID: \n文本内容: 简介\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 症状\n\nClass: common-tag-content\nID: \n文本内容: 症状\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 病因\n\nClass: common-tag-content\nID: \n文本内容: 病因\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 诊断\n\nClass: common-tag-content\nID: \n文本内容: 诊断\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 治疗\n\nClass: common-tag-content\nID: \n文本内容: 治疗\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 生活\n\nClass: common-tag-content\nID: \n文本内容: 生活\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 预防\n\nClass: common-tag-content\nID: \n文本内容: 预防\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊\n\nClass: common-tag-content\nID: \n文本内容: 就诊\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 简介"
+      },
+      {
+        "question": "乳腺脂肪瘤是什么病？",
+        "answer": "乳腺脂肪瘤是一种良性病变，通常是由成熟的脂肪细胞组成的孤立肿瘤。其表现为柔软、无压痛、边界清楚的包块，生长缓慢，但随着脂肪瘤的逐渐增大，压迫了乳腺,患者就会出现疼痛感。\n为了诊断脂肪瘤，往往通过空芯针穿刺活检或切除活检来确定，切除活检优于空芯针穿刺活检。如果脂肪瘤继续增大或生长迅速，应进行手术切除。脂肪瘤患者随后发生乳腺癌的风险不会增加。"
+      },
+      {
+        "question": "乳腺脂肪瘤有哪几种类型？",
+        "answer": "乳腺脂肪瘤可通过肿物在乳腺不同位置分为乳腺皮下脂肪瘤、乳腺内脂肪瘤、乳后间隙脂肪瘤。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 乳腺脂肪瘤是什么病？",
+        "answer": "乳腺脂肪瘤是一种良性病变，通常是由成熟的脂肪细胞组成的孤立肿瘤。其表现为柔软、无压痛、边界清楚的包块，生长缓慢，但随着脂肪瘤的逐渐增大，压迫了乳腺,患者就会出现疼痛感。\n为了诊断脂肪瘤，往往通过空芯针穿刺活检或切除活检来确定，切除活检优于空芯针穿刺活检。如果脂肪瘤继续增大或生长迅速，应进行手术切除。脂肪瘤患者随后发生乳腺癌的风险不会增加。"
+      },
+      {
+        "question": "乳腺脂肪瘤有哪几种类型？",
+        "answer": "乳腺脂肪瘤可通过肿物在乳腺不同位置分为乳腺皮下脂肪瘤、乳腺内脂肪瘤、乳后间隙脂肪瘤。\n\nClass: disease-detail-card\nID: \n文本内容: 症状"
+      },
+      {
+        "question": "乳腺脂肪瘤有什么症状和表现？",
+        "answer": "大部分患者的乳腺脂肪瘤质地较软，边界清楚，可移动，易变形，小部分患者的乳腺脂肪瘤较硬或在皮肤表面凸出。\n一般患病初期无疼痛，无症状，当肿物逐渐增大压迫了乳腺神经，患者才会出现疼痛感。"
+      },
+      {
+        "question": "乳腺脂肪瘤是怎么发展的？",
+        "answer": "乳腺脂肪瘤起病不容易发现，生长得比较缓慢，但是当脂肪瘤持续增大，压迫了神经，患者就会出现疼痛感。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 乳腺脂肪瘤有什么症状和表现？",
+        "answer": "大部分患者的乳腺脂肪瘤质地较软，边界清楚，可移动，易变形，小部分患者的乳腺脂肪瘤较硬或在皮肤表面凸出。\n一般患病初期无疼痛，无症状，当肿物逐渐增大压迫了乳腺神经，患者才会出现疼痛感。"
+      },
+      {
+        "question": "乳腺脂肪瘤是怎么发展的？",
+        "answer": "乳腺脂肪瘤起病不容易发现，生长得比较缓慢，但是当脂肪瘤持续增大，压迫了神经，患者就会出现疼痛感。\n\nClass: disease-detail-card\nID: \n文本内容: 病因"
+      },
+      {
+        "question": "乳腺脂肪瘤的发病原因是什么？",
+        "answer": "目前关于乳腺脂肪瘤发生的原因还不清楚。"
+      },
+      {
+        "question": "乳腺脂肪瘤常见吗？",
+        "answer": "乳腺脂肪瘤是发生在乳腺较为常见的良性疾病之一，多发生于较肥胖的女性，任何年龄都可能发病，以 30～50 岁多见。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 乳腺脂肪瘤的发病原因是什么？",
+        "answer": "目前关于乳腺脂肪瘤发生的原因还不清楚。"
+      },
+      {
+        "question": "乳腺脂肪瘤常见吗？",
+        "answer": "乳腺脂肪瘤是发生在乳腺较为常见的良性疾病之一，多发生于较肥胖的女性，任何年龄都可能发病，以 30～50 岁多见。\n\nClass: disease-detail-card\nID: \n文本内容: 诊断"
+      },
+      {
+        "question": "乳腺脂肪瘤怎么诊断？",
+        "answer": "医生在诊断乳腺脂肪瘤时，首先会进行体检，之后选用 X 线钼靶检查或（和）超声检查进行初步诊断。\n但实际临床上，有时很难区别脂肪瘤与其他疾病，故可以通过空芯针穿刺活检或切除活检以确定诊断。"
+      },
+      {
+        "question": "乳腺脂肪瘤容易和哪些疾病混淆？怎么区分？",
+        "answer": "乳腺脂肪瘤容易和皮脂腺囊肿、乳房肉瘤、错构瘤、海绵状血管瘤等疾病相混淆。需要通过做超声检查、穿刺活检来区别。"
+      },
+      {
+        "question": "乳腺脂肪瘤病人做活检会有哪些不良反应？",
+        "answer": "活检会造成乳腺组织出血，瘀血和肿胀，手术的话可能会留下疤痕，如果脂肪瘤太大，切除活检后，可能会改变乳房的外观。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 乳腺脂肪瘤怎么诊断？",
+        "answer": "医生在诊断乳腺脂肪瘤时，首先会进行体检，之后选用 X 线钼靶检查或（和）超声检查进行初步诊断。\n但实际临床上，有时很难区别脂肪瘤与其他疾病，故可以通过空芯针穿刺活检或切除活检以确定诊断。"
+      },
+      {
+        "question": "乳腺脂肪瘤容易和哪些疾病混淆？怎么区分？",
+        "answer": "乳腺脂肪瘤容易和皮脂腺囊肿、乳房肉瘤、错构瘤、海绵状血管瘤等疾病相混淆。需要通过做超声检查、穿刺活检来区别。"
+      },
+      {
+        "question": "乳腺脂肪瘤病人做活检会有哪些不良反应？",
+        "answer": "活检会造成乳腺组织出血，瘀血和肿胀，手术的话可能会留下疤痕，如果脂肪瘤太大，切除活检后，可能会改变乳房的外观。\n\nClass: disease-detail-card\nID: \n文本内容: 治疗"
+      },
+      {
+        "question": "乳腺脂肪瘤要去看哪个科？",
+        "answer": "乳腺外科、甲状腺乳腺外科。"
+      },
+      {
+        "question": "乳腺脂肪瘤能自己好吗？",
+        "answer": "乳腺脂肪瘤不会恶变，但也不会自己消失，如果自己没有不好的感觉，或者没有影响外观可以继续观察。"
+      },
+      {
+        "question": "乳腺脂肪瘤怎么治疗？",
+        "answer": "乳腺脂肪瘤的治疗以手术切除为主，因其极少恶变，对人体多无危害，因此，瘤体不大者可以观察不处理。\n但若瘤体较大，有压迫周围组织，则建议切除。切除组织应送病理检查，以免合并其他肿瘤而漏诊。"
+      },
+      {
+        "question": "乳腺脂肪瘤手术治疗有哪些风险？",
+        "answer": "乳腺脂肪瘤手术风险包括手术疤痕、出血、感染、疼痛、乳腺形状改变。随着微创技术不断发展,微创乳腺手术应用越来越广泛，这些风险也越来越低了。"
+      },
+      {
+        "question": "乳腺脂肪瘤病人住院治疗期间要注意什么？",
+        "answer": "在住院期间，应该给予病人精神、物质上的支持，使病人保持乐观的心态，积极应对治疗；\n其次，按照医生、护士的要求做好术前术后护理工作。"
+      },
+      {
+        "question": "乳腺脂肪瘤能根治吗？",
+        "answer": "可以的。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 乳腺脂肪瘤要去看哪个科？",
+        "answer": "乳腺外科、甲状腺乳腺外科。"
+      },
+      {
+        "question": "乳腺脂肪瘤能自己好吗？",
+        "answer": "乳腺脂肪瘤不会恶变，但也不会自己消失，如果自己没有不好的感觉，或者没有影响外观可以继续观察。"
+      },
+      {
+        "question": "乳腺脂肪瘤怎么治疗？",
+        "answer": "乳腺脂肪瘤的治疗以手术切除为主，因其极少恶变，对人体多无危害，因此，瘤体不大者可以观察不处理。\n但若瘤体较大，有压迫周围组织，则建议切除。切除组织应送病理检查，以免合并其他肿瘤而漏诊。"
+      },
+      {
+        "question": "乳腺脂肪瘤手术治疗有哪些风险？",
+        "answer": "乳腺脂肪瘤手术风险包括手术疤痕、出血、感染、疼痛、乳腺形状改变。随着微创技术不断发展,微创乳腺手术应用越来越广泛，这些风险也越来越低了。"
+      },
+      {
+        "question": "乳腺脂肪瘤病人住院治疗期间要注意什么？",
+        "answer": "在住院期间，应该给予病人精神、物质上的支持，使病人保持乐观的心态，积极应对治疗；\n其次，按照医生、护士的要求做好术前术后护理工作。"
+      },
+      {
+        "question": "乳腺脂肪瘤能根治吗？",
+        "answer": "可以的。\n\nClass: disease-detail-card\nID: \n文本内容: 生活"
+      },
+      {
+        "question": "乳腺脂肪瘤手术治疗后要恢复多久？",
+        "answer": "手术后的恢复问题是因人而异的，每一位病人的病情和身体各方面的情况不同，所以需要的恢复期也不同，主要和患者的治疗效果、免疫机能、心情等各方面有非常直接的关系。\n因此，术后一定要做好各项护理工作才能更快的帮助患者恢复身体机能。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 乳腺脂肪瘤手术治疗后要恢复多久？",
+        "answer": "手术后的恢复问题是因人而异的，每一位病人的病情和身体各方面的情况不同，所以需要的恢复期也不同，主要和患者的治疗效果、免疫机能、心情等各方面有非常直接的关系。\n因此，术后一定要做好各项护理工作才能更快的帮助患者恢复身体机能。\n\nClass: disease-detail-card\nID: \n文本内容: 预防"
+      },
+      {
+        "question": "乳腺脂肪瘤需要复查吗？",
+        "answer": "建议复查，按照医生的要求几个月后重新评估。\n在这期间，患者自己要注意观察肿块的变化及有无新的肿块，发现异常及时就诊。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 乳腺脂肪瘤需要复查吗？",
+        "answer": "建议复查，按照医生的要求几个月后重新评估。\n在这期间，患者自己要注意观察肿块的变化及有无新的肿块，发现异常及时就诊。\n\nClass: treat-card\nID: \n文本内容: 就诊\n医生推荐\n查看更多\n朱章添 主治医师\n南方医科大学珠江医院\n甲状腺外科\n5.00\n196月回答\n南方医科大学本硕连读（甲状腺专业），对甲状腺结节良恶性鉴别、甲状腺手术有丰富的临床经验，熟悉甲状腺疾病最新诊疗进展。\n问医生 ¥60\n谭捷 副主任医师\n华中科技大学同济医学院附属协和医院\n甲状腺外科\n5.00\n76月回答\n副教授副主任医师，医学博士，美国约翰霍普金斯大学博士后，现就职于武汉协和医院甲乳外科。主要擅长各类乳腺、甲状腺肿瘤诊治。\n问医生 ¥199\n付利军 副主任医师\n郑州大学第一附属医院\n甲状腺外科\n4.95\n65月回答\n擅长各种甲状腺肿瘤的个体化,精准化治疗：甲状腺癌,甲亢,甲减尤其孕期甲减,专长微创甲状腺治疗，甲状腺热消融，腔镜甲状腺\n问医生 ¥49\n推荐科室\n甲状腺乳腺外科\n中国医学科学院肿瘤医院\n北京市朝阳区潘家园南里17号\n三级甲等\n中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n复旦大学附属肿瘤医院\n上海市东安路270号\n三级甲等\n\nClass: treat-card-title\nID: \n文本内容: 就诊\n\nClass: treat-card-block\nID: \n文本内容: 医生推荐\n查看更多\n朱章添 主治医师\n南方医科大学珠江医院\n甲状腺外科\n5.00\n196月回答\n南方医科大学本硕连读（甲状腺专业），对甲状腺结节良恶性鉴别、甲状腺手术有丰富的临床经验，熟悉甲状腺疾病最新诊疗进展。\n问医生 ¥60\n谭捷 副主任医师\n华中科技大学同济医学院附属协和医院\n甲状腺外科\n5.00\n76月回答\n副教授副主任医师，医学博士，美国约翰霍普金斯大学博士后，现就职于武汉协和医院甲乳外科。主要擅长各类乳腺、甲状腺肿瘤诊治。\n问医生 ¥199\n付利军 副主任医师\n郑州大学第一附属医院\n甲状腺外科\n4.95\n65月回答\n擅长各种甲状腺肿瘤的个体化,精准化治疗：甲状腺癌,甲亢,甲减尤其孕期甲减,专长微创甲状腺治疗，甲状腺热消融，腔镜甲状腺\n问医生 ¥49\n\nClass: treat-card-block-desc doctor\nID: \n文本内容: 医生推荐\n查看更多\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 医生推荐\n\nClass: treat-card-block-cards common\nID: \n文本内容: 朱章添 主治医师\n南方医科大学珠江医院\n甲状腺外科\n5.00\n196月回答\n南方医科大学本硕连读（甲状腺专业），对甲状腺结节良恶性鉴别、甲状腺手术有丰富的临床经验，熟悉甲状腺疾病最新诊疗进展。\n问医生 ¥60\n谭捷 副主任医师\n华中科技大学同济医学院附属协和医院\n甲状腺外科\n5.00\n76月回答\n副教授副主任医师，医学博士，美国约翰霍普金斯大学博士后，现就职于武汉协和医院甲乳外科。主要擅长各类乳腺、甲状腺肿瘤诊治。\n问医生 ¥199\n付利军 副主任医师\n郑州大学第一附属医院\n甲状腺外科\n4.95\n65月回答\n擅长各种甲状腺肿瘤的个体化,精准化治疗：甲状腺癌,甲亢,甲减尤其孕期甲减,专长微创甲状腺治疗，甲状腺热消融，腔镜甲状腺\n问医生 ¥49\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 朱章添 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 南方医科大学珠江医院\n\nClass: doctor-card-section\nID: \n文本内容: 甲状腺外科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n196月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 196月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 南方医科大学本硕连读（甲状腺专业），对甲状腺结节良恶性鉴别、甲状腺手术有丰富的临床经验，熟悉甲状腺疾病最新诊疗进展。\n问医生 ¥60\n\nClass: doctor-card-desc\nID: \n文本内容: 南方医科大学本硕连读（甲状腺专业），对甲状腺结节良恶性鉴别、甲状腺手术有丰富的临床经验，熟悉甲状腺疾病最新诊疗进展。\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 谭捷 副主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 华中科技大学同济医学院附属协和医院\n\nClass: doctor-card-section\nID: \n文本内容: 甲状腺外科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n76月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 76月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 副教授副主任医师，医学博士，美国约翰霍普金斯大学博士后，现就职于武汉协和医院甲乳外科。主要擅长各类乳腺、甲状腺肿瘤诊治。\n问医生 ¥199\n\nClass: doctor-card-desc\nID: \n文本内容: 副教授副主任医师，医学博士，美国约翰霍普金斯大学博士后，现就职于武汉协和医院甲乳外科。主要擅长各类乳腺、甲状腺肿瘤诊治。\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 付利军 副主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 郑州大学第一附属医院\n\nClass: doctor-card-section\nID: \n文本内容: 甲状腺外科\n\nClass: doctor-card-data\nID: \n文本内容: 4.95\n65月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 4.95\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 4.95\n\nClass: doctor-card-data-reply\nID: \n文本内容: 65月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 擅长各种甲状腺肿瘤的个体化,精准化治疗：甲状腺癌,甲亢,甲减尤其孕期甲减,专长微创甲状腺治疗，甲状腺热消融，腔镜甲状腺\n问医生 ¥49\n\nClass: doctor-card-desc\nID: \n文本内容: 擅长各种甲状腺肿瘤的个体化,精准化治疗：甲状腺癌,甲亢,甲减尤其孕期甲减,专长微创甲状腺治疗，甲状腺热消融，腔镜甲状腺\n\nClass: treat-card-block\nID: \n文本内容: 推荐科室\n甲状腺乳腺外科\n中国医学科学院肿瘤医院\n北京市朝阳区潘家园南里17号\n三级甲等\n中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n复旦大学附属肿瘤医院\n上海市东安路270号\n三级甲等\n\nClass: treat-card-block-desc\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-sub\nID: \n文本内容: 甲状腺乳腺外科\n\nClass: treat-card-block-cards hospital\nID: \n文本内容: 中国医学科学院肿瘤医院\n北京市朝阳区潘家园南里17号\n三级甲等\n中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n复旦大学附属肿瘤医院\n上海市东安路270号\n三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 中国医学科学院肿瘤医院\n北京市朝阳区潘家园南里17号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市朝阳区潘家园南里17号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市海淀区复兴路28号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 复旦大学附属肿瘤医院\n上海市东安路270号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 上海市东安路270号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: navigator\nID: \n文本内容: 简介"
+      }
+    ]
+  }
+}

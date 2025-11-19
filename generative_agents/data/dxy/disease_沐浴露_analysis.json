@@ -1,0 +1,41 @@
+{
+  "disease_name": "沐浴露",
+  "sections": {
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 内容\n\nClass: common-tag-content\nID: \n文本内容: 内容\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊\n\nClass: common-tag-content\nID: \n文本内容: 就诊\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 内容"
+      },
+      {
+        "question": "沐浴露如何挑选？",
+        "answer": "先对沐浴露成分的清洁力有个大致了解：\n皂基 > 硫酸盐表活（本文「表面活性剂」统一简称为「表活」） > 非离子表活 > 两性表活 > 氨基酸表活。\n不同清洁力成分带来的肤感有些差异，可以综合个人需求或体验选择："
+      },
+      {
+        "question": "沐浴露 | 皮肤干痒、脱皮怎么挑？",
+        "answer": "选用滋润型的沐浴产品：如果身体皮肤平时出油不严重，甚至还会出现起皮瘙痒的症状，需要避开皂基类等清洁力强的沐浴乳，选用氨基酸表活、两性表活、非离子表活的滋润温和型沐浴露。\n可以尝试泡泡沐浴乳和沐浴油：它们的清洁力度不那么强，不会过多地带走皮肤中的天然保湿因子，加重皮肤的干燥现象，也是冬天沐浴不错的选择。"
+      },
+      {
+        "question": "沐浴露 | 肌肤出油、痘痘怎么挑？",
+        "answer": "选择清洁力度较强的沐浴露，如含有果酸成分的沐浴露。\n搭配磨砂膏等去角质产品定期去角质。因为角质层过厚，也会阻碍后续保湿产品的吸收和效果。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 沐浴露如何挑选？",
+        "answer": "先对沐浴露成分的清洁力有个大致了解：\n皂基 > 硫酸盐表活（本文「表面活性剂」统一简称为「表活」） > 非离子表活 > 两性表活 > 氨基酸表活。\n不同清洁力成分带来的肤感有些差异，可以综合个人需求或体验选择："
+      },
+      {
+        "question": "沐浴露 | 皮肤干痒、脱皮怎么挑？",
+        "answer": "选用滋润型的沐浴产品：如果身体皮肤平时出油不严重，甚至还会出现起皮瘙痒的症状，需要避开皂基类等清洁力强的沐浴乳，选用氨基酸表活、两性表活、非离子表活的滋润温和型沐浴露。\n可以尝试泡泡沐浴乳和沐浴油：它们的清洁力度不那么强，不会过多地带走皮肤中的天然保湿因子，加重皮肤的干燥现象，也是冬天沐浴不错的选择。"
+      },
+      {
+        "question": "沐浴露 | 肌肤出油、痘痘怎么挑？",
+        "answer": "选择清洁力度较强的沐浴露，如含有果酸成分的沐浴露。\n搭配磨砂膏等去角质产品定期去角质。因为角质层过厚，也会阻碍后续保湿产品的吸收和效果。\n\nClass: treat-card\nID: \n文本内容: 就诊\n医生推荐\n查看更多\n皇幼明 副主任医师\n浙江省人民医院\n皮肤性病科\n5.00\n253月回答\n2019丁香医生年度之星，副主任医师，擅长痤疮、玫瑰痤疮等常见皮肤疾病。\n问医生 ¥99\n兰婷 主治医师\n西安市第八医院\n皮肤科\n5.00\n341月回答\n硕士研究生，第三军医大学西南医院学习工作多年，擅长痤疮、玫瑰痤疮、脂溢性皮炎等疾病。欢迎关注微博皮肤美容医生-兰婷。\n问医生 ¥89\n谢立夏 主治医师\n成都市第二人民医院\n皮肤科\n5.00\n110月回答\n互联网问诊答疑10000+次，擅长各种皮肤病个体化治疗。硕士。发表学术论文十余篇，皮肤病治疗国家专利一项。\n问医生 ¥88\n推荐科室\n皮肤科\n复旦大学附属华山医院\n上海市乌鲁木齐中路12号、华山路433号、吴中东路518号、浦东新区红枫路525号、闵行区金光路958号、江苏路796号、宝山区陆翔路108号、同望路55号\n三级甲等\n中国医学科学院皮肤病医院\n江苏省南京市蒋王庙街12号\n三级甲等\n空军军医大学西京医院\n陕西省西安市新城区长乐西路127号\n三级甲等\n北京大学第一医院\n北京市西城区西什库大街8号\n三级甲等\n\nClass: treat-card-title\nID: \n文本内容: 就诊\n\nClass: treat-card-block\nID: \n文本内容: 医生推荐\n查看更多\n皇幼明 副主任医师\n浙江省人民医院\n皮肤性病科\n5.00\n253月回答\n2019丁香医生年度之星，副主任医师，擅长痤疮、玫瑰痤疮等常见皮肤疾病。\n问医生 ¥99\n兰婷 主治医师\n西安市第八医院\n皮肤科\n5.00\n341月回答\n硕士研究生，第三军医大学西南医院学习工作多年，擅长痤疮、玫瑰痤疮、脂溢性皮炎等疾病。欢迎关注微博皮肤美容医生-兰婷。\n问医生 ¥89\n谢立夏 主治医师\n成都市第二人民医院\n皮肤科\n5.00\n110月回答\n互联网问诊答疑10000+次，擅长各种皮肤病个体化治疗。硕士。发表学术论文十余篇，皮肤病治疗国家专利一项。\n问医生 ¥88\n\nClass: treat-card-block-desc doctor\nID: \n文本内容: 医生推荐\n查看更多\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 医生推荐\n\nClass: treat-card-block-cards common\nID: \n文本内容: 皇幼明 副主任医师\n浙江省人民医院\n皮肤性病科\n5.00\n253月回答\n2019丁香医生年度之星，副主任医师，擅长痤疮、玫瑰痤疮等常见皮肤疾病。\n问医生 ¥99\n兰婷 主治医师\n西安市第八医院\n皮肤科\n5.00\n341月回答\n硕士研究生，第三军医大学西南医院学习工作多年，擅长痤疮、玫瑰痤疮、脂溢性皮炎等疾病。欢迎关注微博皮肤美容医生-兰婷。\n问医生 ¥89\n谢立夏 主治医师\n成都市第二人民医院\n皮肤科\n5.00\n110月回答\n互联网问诊答疑10000+次，擅长各种皮肤病个体化治疗。硕士。发表学术论文十余篇，皮肤病治疗国家专利一项。\n问医生 ¥88\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 皇幼明 副主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 浙江省人民医院\n\nClass: doctor-card-section\nID: \n文本内容: 皮肤性病科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n253月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 253月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 2019丁香医生年度之星，副主任医师，擅长痤疮、玫瑰痤疮等常见皮肤疾病。\n问医生 ¥99\n\nClass: doctor-card-desc\nID: \n文本内容: 2019丁香医生年度之星，副主任医师，擅长痤疮、玫瑰痤疮等常见皮肤疾病。\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 兰婷 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 西安市第八医院\n\nClass: doctor-card-section\nID: \n文本内容: 皮肤科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n341月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 341月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 硕士研究生，第三军医大学西南医院学习工作多年，擅长痤疮、玫瑰痤疮、脂溢性皮炎等疾病。欢迎关注微博皮肤美容医生-兰婷。\n问医生 ¥89\n\nClass: doctor-card-desc\nID: \n文本内容: 硕士研究生，第三军医大学西南医院学习工作多年，擅长痤疮、玫瑰痤疮、脂溢性皮炎等疾病。欢迎关注微博皮肤美容医生-兰婷。\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 谢立夏 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 成都市第二人民医院\n\nClass: doctor-card-section\nID: \n文本内容: 皮肤科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n110月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 110月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 互联网问诊答疑10000+次，擅长各种皮肤病个体化治疗。硕士。发表学术论文十余篇，皮肤病治疗国家专利一项。\n问医生 ¥88\n\nClass: doctor-card-desc\nID: \n文本内容: 互联网问诊答疑10000+次，擅长各种皮肤病个体化治疗。硕士。发表学术论文十余篇，皮肤病治疗国家专利一项。\n\nClass: treat-card-block\nID: \n文本内容: 推荐科室\n皮肤科\n复旦大学附属华山医院\n上海市乌鲁木齐中路12号、华山路433号、吴中东路518号、浦东新区红枫路525号、闵行区金光路958号、江苏路796号、宝山区陆翔路108号、同望路55号\n三级甲等\n中国医学科学院皮肤病医院\n江苏省南京市蒋王庙街12号\n三级甲等\n空军军医大学西京医院\n陕西省西安市新城区长乐西路127号\n三级甲等\n北京大学第一医院\n北京市西城区西什库大街8号\n三级甲等\n\nClass: treat-card-block-desc\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-sub\nID: \n文本内容: 皮肤科\n\nClass: treat-card-block-cards hospital\nID: \n文本内容: 复旦大学附属华山医院\n上海市乌鲁木齐中路12号、华山路433号、吴中东路518号、浦东新区红枫路525号、闵行区金光路958号、江苏路796号、宝山区陆翔路108号、同望路55号\n三级甲等\n中国医学科学院皮肤病医院\n江苏省南京市蒋王庙街12号\n三级甲等\n空军军医大学西京医院\n陕西省西安市新城区长乐西路127号\n三级甲等\n北京大学第一医院\n北京市西城区西什库大街8号\n三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 复旦大学附属华山医院\n上海市乌鲁木齐中路12号、华山路433号、吴中东路518号、浦东新区红枫路525号、闵行区金光路958号、江苏路796号、宝山区陆翔路108号、同望路55号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 上海市乌鲁木齐中路12号、华山路433号、吴中东路518号、浦东新区红枫路525号、闵行区金光路958号、江苏路796号、宝山区陆翔路108号、同望路55号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 中国医学科学院皮肤病医院\n江苏省南京市蒋王庙街12号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 江苏省南京市蒋王庙街12号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 空军军医大学西京医院\n陕西省西安市新城区长乐西路127号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 陕西省西安市新城区长乐西路127号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 北京大学第一医院\n北京市西城区西什库大街8号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市西城区西什库大街8号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: navigator\nID: \n文本内容: 内容"
+      }
+    ],
+    "就诊": [
+      {
+        "question": "Class: navigator-items-block",
+        "answer": "ID: \n文本内容: 内容\n\nClass: label common-text-link\nID: \n文本内容: 内容\n\nClass: navigator-items-block\nID: \n文本内容: 就诊\n\nClass: label common-text-link active\nID: \n文本内容: 就诊\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ]
+  }
+}

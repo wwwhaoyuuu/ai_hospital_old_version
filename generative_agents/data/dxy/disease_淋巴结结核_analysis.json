@@ -1,0 +1,163 @@
+{
+  "disease_name": "淋巴结结核",
+  "sections": {
+    "简介": [
+      {
+        "question": "淋巴结结核是什么？",
+        "answer": "淋巴结结核也叫结核性淋巴结炎，可发生于几乎人体所有的淋巴结，最常见于肺门淋巴结和颈部淋巴结，是由导致肺结核的病原体——结核分枝杆菌引起的，是最常见的肺外结核分支杆菌感染。"
+      }
+    ],
+    "症状": [
+      {
+        "question": "淋巴结结核有什么表现？",
+        "answer": "淋巴结肿大是淋巴结结核最常见的表现，尤其是颈部，是最常发现淋巴结肿大的部位之一，其他部位还有锁骨上和腹股沟，患者多是因在这些部位摸到肿块而就诊。\n感染后的肿大淋巴结，可有触痛或瘘管形成，流出豆渣样脓液，邻近部位的淋巴结还可相互融合形成大的不规则肿块。除了淋巴结肿大，部分患者还有低热、盗汗、消瘦、食欲不振等表现。"
+      }
+    ],
+    "病因": [
+      {
+        "question": "淋巴结结核常见于哪些人？",
+        "answer": "以前认为淋巴结结核常发生于儿童，现在发现，淋巴结结核更常见于有过结核病史的青年、中年人群。"
+      },
+      {
+        "question": "淋巴结结核会传染吗？",
+        "answer": "淋巴结核一般不具有传染性。如果同时有肺结核的话，有传染性。"
+      }
+    ],
+    "诊断": [
+      {
+        "question": "淋巴结结核要做什么检查来诊断？",
+        "answer": "怀疑肿大的淋巴结是结核所致，首先，要排除是否有肺结核，可行胸片或胸部 CT 检查；\n其次，如果没有肺结核的表现，需要常规查血常规、血沉、结核菌素试验（又叫 PPD 试验）、T-SPOT 等检查；\n最后，取淋巴结做病理组织活检及涂片抗酸染色检查等，能确诊是否是淋巴结核，同时还可以排除淋巴瘤、肿瘤淋巴结转移等情况。"
+      }
+    ],
+    "治疗": [
+      {
+        "question": "淋巴结结核该去哪个科治疗？",
+        "answer": "推荐去传染科或感染科、普外科治疗。"
+      },
+      {
+        "question": "淋巴结结核如何治疗？",
+        "answer": "确诊淋巴结结核后，需要进行抗结核药物治疗。\n目前，一线的抗结核药物，包括利福平、异烟肼、乙胺丁醇和吡嗪酰胺，耐药的情况下，可选择的二线抗结核药物包括喹诺酮类、阿米卡星、链霉素、卷曲霉素、乙硫异烟胺、环丝氨酸及对氨基水扬酸等。\n淋巴结发生破溃的患者，需要进行局部引流、清创、冲洗等处理。"
+      },
+      {
+        "question": "淋巴结结核要治疗多久？",
+        "answer": "抗结核药物治疗最重要的就是足量足疗程，防止发生耐药性结核的发生。抗结核治疗的疗程一般 6～9 个月，可延长至 12～18 个月。"
+      },
+      {
+        "question": "淋巴结结核会复发吗？",
+        "answer": "有复发的可能，足量足疗程的使用抗结核药物治疗，是减少复发和减少耐药性结核风险的重要措施。"
+      }
+    ],
+    "生活": [
+      {
+        "question": "淋巴结结核在生活和饮食上要注意什么？",
+        "answer": "饮食上注意保证营养充足，多吃鸡蛋、鱼肉等富含蛋白的食物，增强免疫力。\n尽量少吃或不吃辛辣等刺激性食物，多吃新鲜蔬菜、水果。\n日常注意加强体育锻炼。每天建议锻炼30分钟左右，以自己感觉不累为原则。\n在服用抗结核药物期间，注意按医生要求服药，并定期复查胸片和结核菌素试验，以监测病情。"
+      }
+    ],
+    "预防": [
+      {
+        "question": "淋巴结结核如何预防？",
+        "answer": "按免疫计划接种卡介苗，提高机体抵抗结核杆菌的能力。\n加强营养，注意劳逸结合，保证充足睡眠。\n加强个人防护，避免与结核病患者的直接接触。"
+      }
+    ],
+    "就诊": [
+      {
+        "question": "Class: navigator-items-block",
+        "answer": "ID: \n文本内容: 简介\n\nClass: label common-text-link\nID: \n文本内容: 简介\n\nClass: navigator-items-block\nID: \n文本内容: 症状\n\nClass: label common-text-link\nID: \n文本内容: 症状\n\nClass: navigator-items-block\nID: \n文本内容: 病因\n\nClass: label common-text-link\nID: \n文本内容: 病因\n\nClass: navigator-items-block\nID: \n文本内容: 诊断\n\nClass: label common-text-link\nID: \n文本内容: 诊断\n\nClass: navigator-items-block\nID: \n文本内容: 治疗\n\nClass: label common-text-link\nID: \n文本内容: 治疗\n\nClass: navigator-items-block\nID: \n文本内容: 生活\n\nClass: label common-text-link\nID: \n文本内容: 生活\n\nClass: navigator-items-block\nID: \n文本内容: 预防\n\nClass: label common-text-link\nID: \n文本内容: 预防\n\nClass: navigator-items-block\nID: \n文本内容: 就诊\n\nClass: label common-text-link\nID: \n文本内容: 就诊\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ],
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 简介\n\nClass: common-tag-content\nID: \n文本内容: 简介\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 症状\n\nClass: common-tag-content\nID: \n文本内容: 症状\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 病因\n\nClass: common-tag-content\nID: \n文本内容: 病因\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 诊断\n\nClass: common-tag-content\nID: \n文本内容: 诊断\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 治疗\n\nClass: common-tag-content\nID: \n文本内容: 治疗\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 生活\n\nClass: common-tag-content\nID: \n文本内容: 生活\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 预防\n\nClass: common-tag-content\nID: \n文本内容: 预防\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊\n\nClass: common-tag-content\nID: \n文本内容: 就诊\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 简介"
+      },
+      {
+        "question": "淋巴结结核是什么？",
+        "answer": "淋巴结结核也叫结核性淋巴结炎，可发生于几乎人体所有的淋巴结，最常见于肺门淋巴结和颈部淋巴结，是由导致肺结核的病原体——结核分枝杆菌引起的，是最常见的肺外结核分支杆菌感染。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 淋巴结结核是什么？",
+        "answer": "淋巴结结核也叫结核性淋巴结炎，可发生于几乎人体所有的淋巴结，最常见于肺门淋巴结和颈部淋巴结，是由导致肺结核的病原体——结核分枝杆菌引起的，是最常见的肺外结核分支杆菌感染。\n\nClass: disease-detail-card\nID: \n文本内容: 症状"
+      },
+      {
+        "question": "淋巴结结核有什么表现？",
+        "answer": "淋巴结肿大是淋巴结结核最常见的表现，尤其是颈部，是最常发现淋巴结肿大的部位之一，其他部位还有锁骨上和腹股沟，患者多是因在这些部位摸到肿块而就诊。\n感染后的肿大淋巴结，可有触痛或瘘管形成，流出豆渣样脓液，邻近部位的淋巴结还可相互融合形成大的不规则肿块。除了淋巴结肿大，部分患者还有低热、盗汗、消瘦、食欲不振等表现。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 淋巴结结核有什么表现？",
+        "answer": "淋巴结肿大是淋巴结结核最常见的表现，尤其是颈部，是最常发现淋巴结肿大的部位之一，其他部位还有锁骨上和腹股沟，患者多是因在这些部位摸到肿块而就诊。\n感染后的肿大淋巴结，可有触痛或瘘管形成，流出豆渣样脓液，邻近部位的淋巴结还可相互融合形成大的不规则肿块。除了淋巴结肿大，部分患者还有低热、盗汗、消瘦、食欲不振等表现。\n\nClass: disease-detail-card\nID: \n文本内容: 病因"
+      },
+      {
+        "question": "淋巴结结核常见于哪些人？",
+        "answer": "以前认为淋巴结结核常发生于儿童，现在发现，淋巴结结核更常见于有过结核病史的青年、中年人群。"
+      },
+      {
+        "question": "淋巴结结核会传染吗？",
+        "answer": "淋巴结核一般不具有传染性。如果同时有肺结核的话，有传染性。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 淋巴结结核常见于哪些人？",
+        "answer": "以前认为淋巴结结核常发生于儿童，现在发现，淋巴结结核更常见于有过结核病史的青年、中年人群。"
+      },
+      {
+        "question": "淋巴结结核会传染吗？",
+        "answer": "淋巴结核一般不具有传染性。如果同时有肺结核的话，有传染性。\n\nClass: disease-detail-card\nID: \n文本内容: 诊断"
+      },
+      {
+        "question": "淋巴结结核要做什么检查来诊断？",
+        "answer": "怀疑肿大的淋巴结是结核所致，首先，要排除是否有肺结核，可行胸片或胸部 CT 检查；\n其次，如果没有肺结核的表现，需要常规查血常规、血沉、结核菌素试验（又叫 PPD 试验）、T-SPOT 等检查；\n最后，取淋巴结做病理组织活检及涂片抗酸染色检查等，能确诊是否是淋巴结核，同时还可以排除淋巴瘤、肿瘤淋巴结转移等情况。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 淋巴结结核要做什么检查来诊断？",
+        "answer": "怀疑肿大的淋巴结是结核所致，首先，要排除是否有肺结核，可行胸片或胸部 CT 检查；\n其次，如果没有肺结核的表现，需要常规查血常规、血沉、结核菌素试验（又叫 PPD 试验）、T-SPOT 等检查；\n最后，取淋巴结做病理组织活检及涂片抗酸染色检查等，能确诊是否是淋巴结核，同时还可以排除淋巴瘤、肿瘤淋巴结转移等情况。\n\nClass: disease-detail-card\nID: \n文本内容: 治疗"
+      },
+      {
+        "question": "淋巴结结核该去哪个科治疗？",
+        "answer": "推荐去传染科或感染科、普外科治疗。"
+      },
+      {
+        "question": "淋巴结结核如何治疗？",
+        "answer": "确诊淋巴结结核后，需要进行抗结核药物治疗。\n目前，一线的抗结核药物，包括利福平、异烟肼、乙胺丁醇和吡嗪酰胺，耐药的情况下，可选择的二线抗结核药物包括喹诺酮类、阿米卡星、链霉素、卷曲霉素、乙硫异烟胺、环丝氨酸及对氨基水扬酸等。\n淋巴结发生破溃的患者，需要进行局部引流、清创、冲洗等处理。"
+      },
+      {
+        "question": "淋巴结结核要治疗多久？",
+        "answer": "抗结核药物治疗最重要的就是足量足疗程，防止发生耐药性结核的发生。抗结核治疗的疗程一般 6～9 个月，可延长至 12～18 个月。"
+      },
+      {
+        "question": "淋巴结结核会复发吗？",
+        "answer": "有复发的可能，足量足疗程的使用抗结核药物治疗，是减少复发和减少耐药性结核风险的重要措施。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 淋巴结结核该去哪个科治疗？",
+        "answer": "推荐去传染科或感染科、普外科治疗。"
+      },
+      {
+        "question": "淋巴结结核如何治疗？",
+        "answer": "确诊淋巴结结核后，需要进行抗结核药物治疗。\n目前，一线的抗结核药物，包括利福平、异烟肼、乙胺丁醇和吡嗪酰胺，耐药的情况下，可选择的二线抗结核药物包括喹诺酮类、阿米卡星、链霉素、卷曲霉素、乙硫异烟胺、环丝氨酸及对氨基水扬酸等。\n淋巴结发生破溃的患者，需要进行局部引流、清创、冲洗等处理。"
+      },
+      {
+        "question": "淋巴结结核要治疗多久？",
+        "answer": "抗结核药物治疗最重要的就是足量足疗程，防止发生耐药性结核的发生。抗结核治疗的疗程一般 6～9 个月，可延长至 12～18 个月。"
+      },
+      {
+        "question": "淋巴结结核会复发吗？",
+        "answer": "有复发的可能，足量足疗程的使用抗结核药物治疗，是减少复发和减少耐药性结核风险的重要措施。\n\nClass: disease-detail-card\nID: \n文本内容: 生活"
+      },
+      {
+        "question": "淋巴结结核在生活和饮食上要注意什么？",
+        "answer": "饮食上注意保证营养充足，多吃鸡蛋、鱼肉等富含蛋白的食物，增强免疫力。\n尽量少吃或不吃辛辣等刺激性食物，多吃新鲜蔬菜、水果。\n日常注意加强体育锻炼。每天建议锻炼30分钟左右，以自己感觉不累为原则。\n在服用抗结核药物期间，注意按医生要求服药，并定期复查胸片和结核菌素试验，以监测病情。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 淋巴结结核在生活和饮食上要注意什么？",
+        "answer": "饮食上注意保证营养充足，多吃鸡蛋、鱼肉等富含蛋白的食物，增强免疫力。\n尽量少吃或不吃辛辣等刺激性食物，多吃新鲜蔬菜、水果。\n日常注意加强体育锻炼。每天建议锻炼30分钟左右，以自己感觉不累为原则。\n在服用抗结核药物期间，注意按医生要求服药，并定期复查胸片和结核菌素试验，以监测病情。\n\nClass: disease-detail-card\nID: \n文本内容: 预防"
+      },
+      {
+        "question": "淋巴结结核如何预防？",
+        "answer": "按免疫计划接种卡介苗，提高机体抵抗结核杆菌的能力。\n加强营养，注意劳逸结合，保证充足睡眠。\n加强个人防护，避免与结核病患者的直接接触。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 淋巴结结核如何预防？",
+        "answer": "按免疫计划接种卡介苗，提高机体抵抗结核杆菌的能力。\n加强营养，注意劳逸结合，保证充足睡眠。\n加强个人防护，避免与结核病患者的直接接触。\n\nClass: treat-card\nID: \n文本内容: 就诊\n医生推荐\n查看更多\n何建军 主治医师\n南方医科大学珠江医院\n感染科\n5.00\n52月回答\n擅长乙肝、丙肝抗病毒治疗，对乙肝孕妇母婴阻断、流感（甲乙流）、狂犬病、疫苗接种、幽门螺旋杆菌、艾滋病梅毒尖锐湿疣经验丰富\n问医生 ¥79\n陈丽 副主任医师\n苏州大学附属第一医院\n感染科\n4.96\n23月回答\n副主任医师，博士，2007年毕业于苏州大学，2010年毕业于苏州大学传染病学专业，2020年苏州大学传染病学博士毕业。\n问医生 ¥49\n颜炳柱 主任医师\n哈尔滨医科大学附属第二医院\n感染科\n5.00\n38月回答\n擅长新型冠状病毒感染；肝病如乙丙肝；肝硬化、肝癌、药物肝、自免肝、脂肪肝。艾滋病；狂犬病；水痘；布病；出血热；寄生虫。\n问医生 ¥45\n推荐科室\n感染科 传染科\n首都医科大学附属北京胸科医院\n北京市通州区北关大街9号院一区\n三级甲等\n上海市肺科医院\n上海市杨浦区政民路507号\n三级甲等\n深圳市第三人民医院\n深圳市龙岗区布吉布澜路29号（联创科技园、李朗国际珠宝产业园旁）\n三级甲等\n上海市公共卫生临床中心\n上海市金山区漕廊公路2901号\n三级甲等\n\nClass: treat-card-title\nID: \n文本内容: 就诊\n\nClass: treat-card-block\nID: \n文本内容: 医生推荐\n查看更多\n何建军 主治医师\n南方医科大学珠江医院\n感染科\n5.00\n52月回答\n擅长乙肝、丙肝抗病毒治疗，对乙肝孕妇母婴阻断、流感（甲乙流）、狂犬病、疫苗接种、幽门螺旋杆菌、艾滋病梅毒尖锐湿疣经验丰富\n问医生 ¥79\n陈丽 副主任医师\n苏州大学附属第一医院\n感染科\n4.96\n23月回答\n副主任医师，博士，2007年毕业于苏州大学，2010年毕业于苏州大学传染病学专业，2020年苏州大学传染病学博士毕业。\n问医生 ¥49\n颜炳柱 主任医师\n哈尔滨医科大学附属第二医院\n感染科\n5.00\n38月回答\n擅长新型冠状病毒感染；肝病如乙丙肝；肝硬化、肝癌、药物肝、自免肝、脂肪肝。艾滋病；狂犬病；水痘；布病；出血热；寄生虫。\n问医生 ¥45\n\nClass: treat-card-block-desc doctor\nID: \n文本内容: 医生推荐\n查看更多\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 医生推荐\n\nClass: treat-card-block-cards common\nID: \n文本内容: 何建军 主治医师\n南方医科大学珠江医院\n感染科\n5.00\n52月回答\n擅长乙肝、丙肝抗病毒治疗，对乙肝孕妇母婴阻断、流感（甲乙流）、狂犬病、疫苗接种、幽门螺旋杆菌、艾滋病梅毒尖锐湿疣经验丰富\n问医生 ¥79\n陈丽 副主任医师\n苏州大学附属第一医院\n感染科\n4.96\n23月回答\n副主任医师，博士，2007年毕业于苏州大学，2010年毕业于苏州大学传染病学专业，2020年苏州大学传染病学博士毕业。\n问医生 ¥49\n颜炳柱 主任医师\n哈尔滨医科大学附属第二医院\n感染科\n5.00\n38月回答\n擅长新型冠状病毒感染；肝病如乙丙肝；肝硬化、肝癌、药物肝、自免肝、脂肪肝。艾滋病；狂犬病；水痘；布病；出血热；寄生虫。\n问医生 ¥45\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 何建军 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 南方医科大学珠江医院\n\nClass: doctor-card-section\nID: \n文本内容: 感染科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n52月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 52月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 擅长乙肝、丙肝抗病毒治疗，对乙肝孕妇母婴阻断、流感（甲乙流）、狂犬病、疫苗接种、幽门螺旋杆菌、艾滋病梅毒尖锐湿疣经验丰富\n问医生 ¥79\n\nClass: doctor-card-desc\nID: \n文本内容: 擅长乙肝、丙肝抗病毒治疗，对乙肝孕妇母婴阻断、流感（甲乙流）、狂犬病、疫苗接种、幽门螺旋杆菌、艾滋病梅毒尖锐湿疣经验丰富\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 陈丽 副主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 苏州大学附属第一医院\n\nClass: doctor-card-section\nID: \n文本内容: 感染科\n\nClass: doctor-card-data\nID: \n文本内容: 4.96\n23月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 4.96\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 4.96\n\nClass: doctor-card-data-reply\nID: \n文本内容: 23月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 副主任医师，博士，2007年毕业于苏州大学，2010年毕业于苏州大学传染病学专业，2020年苏州大学传染病学博士毕业。\n问医生 ¥49\n\nClass: doctor-card-desc\nID: \n文本内容: 副主任医师，博士，2007年毕业于苏州大学，2010年毕业于苏州大学传染病学专业，2020年苏州大学传染病学博士毕业。\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 颜炳柱 主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 哈尔滨医科大学附属第二医院\n\nClass: doctor-card-section\nID: \n文本内容: 感染科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n38月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 38月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 擅长新型冠状病毒感染；肝病如乙丙肝；肝硬化、肝癌、药物肝、自免肝、脂肪肝。艾滋病；狂犬病；水痘；布病；出血热；寄生虫。\n问医生 ¥45\n\nClass: doctor-card-desc\nID: \n文本内容: 擅长新型冠状病毒感染；肝病如乙丙肝；肝硬化、肝癌、药物肝、自免肝、脂肪肝。艾滋病；狂犬病；水痘；布病；出血热；寄生虫。\n\nClass: treat-card-block\nID: \n文本内容: 推荐科室\n感染科 传染科\n首都医科大学附属北京胸科医院\n北京市通州区北关大街9号院一区\n三级甲等\n上海市肺科医院\n上海市杨浦区政民路507号\n三级甲等\n深圳市第三人民医院\n深圳市龙岗区布吉布澜路29号（联创科技园、李朗国际珠宝产业园旁）\n三级甲等\n上海市公共卫生临床中心\n上海市金山区漕廊公路2901号\n三级甲等\n\nClass: treat-card-block-desc\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-sub\nID: \n文本内容: 感染科 传染科\n\nClass: treat-card-block-cards hospital\nID: \n文本内容: 首都医科大学附属北京胸科医院\n北京市通州区北关大街9号院一区\n三级甲等\n上海市肺科医院\n上海市杨浦区政民路507号\n三级甲等\n深圳市第三人民医院\n深圳市龙岗区布吉布澜路29号（联创科技园、李朗国际珠宝产业园旁）\n三级甲等\n上海市公共卫生临床中心\n上海市金山区漕廊公路2901号\n三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 首都医科大学附属北京胸科医院\n北京市通州区北关大街9号院一区\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市通州区北关大街9号院一区\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 上海市肺科医院\n上海市杨浦区政民路507号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 上海市杨浦区政民路507号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 深圳市第三人民医院\n深圳市龙岗区布吉布澜路29号（联创科技园、李朗国际珠宝产业园旁）\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 深圳市龙岗区布吉布澜路29号（联创科技园、李朗国际珠宝产业园旁）\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 上海市公共卫生临床中心\n上海市金山区漕廊公路2901号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 上海市金山区漕廊公路2901号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: navigator\nID: \n文本内容: 简介"
+      }
+    ]
+  }
+}

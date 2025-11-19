@@ -1,0 +1,51 @@
+{
+  "disease_name": "假性宫缩",
+  "sections": {
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 症状表现\n\nClass: common-tag-content\nID: \n文本内容: 症状表现\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 缓解方式\n\nClass: common-tag-content\nID: \n文本内容: 缓解方式\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊判断\n\nClass: common-tag-content\nID: \n文本内容: 就诊判断\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 潜在疾病\n\nClass: common-tag-content\nID: \n文本内容: 潜在疾病\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 症状表现"
+      },
+      {
+        "question": "假性宫缩是什么？",
+        "answer": "一般发生在妊娠的中后期，孕妇常常感觉腹部发紧，摸上去很硬，像一个结实的鼓，但是几秒钟之后这种感觉又消失了，一个小时内可能会经历 3～4 次这样的感觉，之后就自动停下来恢复平静。假性宫缩之所以被称为「假」，是因为它不能使宫颈口扩张，也不是临产的征兆。\n此外，假性宫缩在生二胎、三胎的经产妇身上发生更为频繁。假性宫缩发生时，准妈妈多会有腹部往下坠的感觉，背部也伸不直，且假性宫缩没有规律性和周期性，也没有疼痛感。持续时间短，且宫缩仅局限与子宫下部，临产前发作会越来越频繁。"
+      },
+      {
+        "question": "假性宫缩与真性宫缩有什么区别呢？",
+        "answer": "真正的宫缩会随着时间程度变得越来越强烈，宫缩的间隔时间越来越短，疼痛感越来越剧烈。\n相比于真性宫缩，假性宫缩时间无规律性，程度时强时弱，且假性宫缩无痛感，最重要的是假性宫缩不能使宫颈口扩张。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 假性宫缩是什么？",
+        "answer": "一般发生在妊娠的中后期，孕妇常常感觉腹部发紧，摸上去很硬，像一个结实的鼓，但是几秒钟之后这种感觉又消失了，一个小时内可能会经历 3～4 次这样的感觉，之后就自动停下来恢复平静。假性宫缩之所以被称为「假」，是因为它不能使宫颈口扩张，也不是临产的征兆。\n此外，假性宫缩在生二胎、三胎的经产妇身上发生更为频繁。假性宫缩发生时，准妈妈多会有腹部往下坠的感觉，背部也伸不直，且假性宫缩没有规律性和周期性，也没有疼痛感。持续时间短，且宫缩仅局限与子宫下部，临产前发作会越来越频繁。"
+      },
+      {
+        "question": "假性宫缩与真性宫缩有什么区别呢？",
+        "answer": "真正的宫缩会随着时间程度变得越来越强烈，宫缩的间隔时间越来越短，疼痛感越来越剧烈。\n相比于真性宫缩，假性宫缩时间无规律性，程度时强时弱，且假性宫缩无痛感，最重要的是假性宫缩不能使宫颈口扩张。\n\nClass: disease-detail-card\nID: \n文本内容: 缓解方式"
+      },
+      {
+        "question": "假性宫缩怎么缓解/减轻？",
+        "answer": "改变姿势就可能缓解假性宫缩，放松思绪，深呼吸放松腹部，注意保持心情的平静。可采取左侧卧位躺着。\n注意休息，不要刺激腹部，不做增加腹压的动作，如避免打喷嚏，咳嗽，便秘，提重物等。\n饮食上多吃高纤维的蔬菜水果，可预防便秘。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 假性宫缩怎么缓解/减轻？",
+        "answer": "改变姿势就可能缓解假性宫缩，放松思绪，深呼吸放松腹部，注意保持心情的平静。可采取左侧卧位躺着。\n注意休息，不要刺激腹部，不做增加腹压的动作，如避免打喷嚏，咳嗽，便秘，提重物等。\n饮食上多吃高纤维的蔬菜水果，可预防便秘。\n\nClass: disease-detail-card\nID: \n文本内容: 就诊判断"
+      },
+      {
+        "question": "假性宫缩在什么情况下应该前往医院就诊？",
+        "answer": "如果每小时宫缩次数达到 8 次，就属于比较频繁的状况，若同时伴有腹痛或阴道出血，应该及时去医院，由医生鉴别宫缩的性质，以预防早产的发生。\n若宫缩次数不是很频繁，没有腹痛或其他异常情况，只要注意休息就可以了。千万不要自行用药，以免药物使胎儿收到损伤。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 假性宫缩在什么情况下应该前往医院就诊？",
+        "answer": "如果每小时宫缩次数达到 8 次，就属于比较频繁的状况，若同时伴有腹痛或阴道出血，应该及时去医院，由医生鉴别宫缩的性质，以预防早产的发生。\n若宫缩次数不是很频繁，没有腹痛或其他异常情况，只要注意休息就可以了。千万不要自行用药，以免药物使胎儿收到损伤。\n\nClass: disease-detail-card\nID: \n文本内容: 潜在疾病"
+      },
+      {
+        "question": "假性宫缩可能由哪些原因引起？",
+        "answer": "分娩前数周，子宫肌肉比较敏感，子宫下段受胎头下降的牵拉刺激，容易出现不规则的子宫收缩。假性宫缩在任何时间都可能发生，尤其是在长时间处于一个姿势的时候。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 假性宫缩可能由哪些原因引起？",
+        "answer": "分娩前数周，子宫肌肉比较敏感，子宫下段受胎头下降的牵拉刺激，容易出现不规则的子宫收缩。假性宫缩在任何时间都可能发生，尤其是在长时间处于一个姿势的时候。\n\nClass: navigator\nID: \n文本内容: 症状表现\n缓解方式\n就诊判断\n潜在疾病\n\nClass: navigator-items\nID: \n文本内容: 症状表现\n缓解方式\n就诊判断\n潜在疾病\n\nClass: navigator-items-block\nID: \n文本内容: 症状表现\n\nClass: label common-text-link\nID: \n文本内容: 症状表现\n\nClass: navigator-items-block\nID: \n文本内容: 缓解方式\n\nClass: label common-text-link\nID: \n文本内容: 缓解方式\n\nClass: navigator-items-block\nID: \n文本内容: 就诊判断\n\nClass: label common-text-link active\nID: \n文本内容: 就诊判断\n\nClass: navigator-items-block\nID: \n文本内容: 潜在疾病\n\nClass: label common-text-link\nID: \n文本内容: 潜在疾病\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ]
+  }
+}

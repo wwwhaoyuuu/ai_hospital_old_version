@@ -1,0 +1,223 @@
+{
+  "disease_name": "耳廓化脓性软骨膜炎",
+  "sections": {
+    "简介": [
+      {
+        "question": "耳廓化脓性软骨膜炎是什么病？",
+        "answer": "耳廓化脓性软骨膜炎是耳廓损伤后在软骨和软骨膜之间有感染并有脓液形成，引起较严重的疼痛，甚至可导致耳廓软骨坏死及畸形，应认真对待，及早治疗。"
+      }
+    ],
+    "症状": [
+      {
+        "question": "耳廓化脓性软骨膜炎有哪些常见表现？",
+        "answer": "先有耳廓肿痛感，红肿热痛逐渐加重，范围扩大，逐渐感觉疼痛不安。严重者后期可引发耳廓软骨坏死和畸形。\n检查可见耳廓红肿、明显触痛，脓肿形成后可有波动感，有的破溃出脓。"
+      }
+    ],
+    "病因": [
+      {
+        "question": "耳廓化脓性软骨膜炎是由哪些原因引起的？",
+        "answer": "外伤、手术、冻伤、烧伤、耳针感染以及耳廓血肿激发感染。铜绿假单胞杆菌感染为最常见，其次金黄色葡萄球菌感染。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎常见于哪些人？",
+        "answer": "见于耳部耳针操作或者耳部手术治疗的人，见于耳部外伤的人。"
+      }
+    ],
+    "诊断": [
+      {
+        "question": "耳廓化脓性软骨膜炎如何诊断？",
+        "answer": "一般根据患者症状及体检，可作出相应诊断：\n症状有耳廓肿痛感，红肿热痛明显，逐渐感觉疼痛不安。\n检查可见耳廓红肿、明显触痛，脓肿形成后可有波动感，有的破溃出脓。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎的诊断需要做哪些检查？为什么要做这些检查？",
+        "answer": "耳鼻喉医生专科查体：帮助诊断是否有脓肿形成。\n血常规检查：辅助判断是感染情况。\n分泌物细菌培养：细菌培养及药敏试验可以指导选用敏感抗菌素控制感染。"
+      }
+    ],
+    "治疗": [
+      {
+        "question": "耳廓化脓性软骨膜炎要去看哪个科？",
+        "answer": "耳鼻咽喉科。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎有哪些治疗方法？",
+        "answer": "全身使用敏感抗生素控制感染。\n早期脓肿未形成时可做局部理疗，促进炎症消退。\n脓肿形成，宜在麻醉下，沿耳轮内侧的舟状窝作半圆形切开，充分暴露脓腔，清除脓液，刮除肉芽组织，切除坏死软骨。如果能保存耳轮部位的软骨，可避免日后耳廓畸形。术中可用敏感的抗菌素溶液彻底冲洗术腔。\n手术完毕将皮肤贴回创面，放置引流条，不缝合，防止术后出血形成血肿或者日后机化收缩，然后用纱布适当加压包扎，每日换药。\n如果严重畸形有碍外貌时，可整形修复术。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎能自己好吗？",
+        "answer": "不会自己好，病情发展快，还是建议尽早就医。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎的治疗药物有哪些常见副作用？",
+        "answer": "药物包括抗菌素，抗菌素服用后可能会出现胃肠道不适（包括腹泻、胃部不适、恶心、呕吐），过敏，也可能会对肝肾功能造成影响。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎治疗后有没有后遗症？",
+        "answer": "就诊处理不及时，病变范围扩大，可能会有耳廓畸形的后遗症。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎需要复查吗？",
+        "answer": "根据医嘱最好去医院耳鼻喉科医生处复诊，各个症状消退以后就表示治愈。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎能彻底治愈吗？",
+        "answer": "采取正规治疗，可完全治愈。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎治疗后会复发吗？复发了怎么办？",
+        "answer": "有可能会复发的，如果发现复发了，及早并及时医院就诊治疗。"
+      }
+    ],
+    "生活": [
+      {
+        "question": "耳廓化脓性软骨膜炎患者在饮食上要注意什么？",
+        "answer": "饮食无特殊注意事项，正常饮食即可。"
+      }
+    ],
+    "预防": [
+      {
+        "question": "耳廓化脓性软骨膜炎可以预防吗？怎么预防？",
+        "answer": "可以预防，在耳廓处进行耳针治疗、耳部手术操作时，应严格消毒、避免损伤软骨，及时处理耳廓外伤，彻底清创，严防感染。"
+      }
+    ],
+    "就诊": [
+      {
+        "question": "Class: navigator-items-block",
+        "answer": "ID: \n文本内容: 简介\n\nClass: label common-text-link\nID: \n文本内容: 简介\n\nClass: navigator-items-block\nID: \n文本内容: 症状\n\nClass: label common-text-link\nID: \n文本内容: 症状\n\nClass: navigator-items-block\nID: \n文本内容: 病因\n\nClass: label common-text-link\nID: \n文本内容: 病因\n\nClass: navigator-items-block\nID: \n文本内容: 诊断\n\nClass: label common-text-link\nID: \n文本内容: 诊断\n\nClass: navigator-items-block\nID: \n文本内容: 治疗\n\nClass: label common-text-link\nID: \n文本内容: 治疗\n\nClass: navigator-items-block\nID: \n文本内容: 生活\n\nClass: label common-text-link\nID: \n文本内容: 生活\n\nClass: navigator-items-block\nID: \n文本内容: 预防\n\nClass: label common-text-link\nID: \n文本内容: 预防\n\nClass: navigator-items-block\nID: \n文本内容: 就诊\n\nClass: label common-text-link active\nID: \n文本内容: 就诊\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ],
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 简介\n\nClass: common-tag-content\nID: \n文本内容: 简介\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 症状\n\nClass: common-tag-content\nID: \n文本内容: 症状\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 病因\n\nClass: common-tag-content\nID: \n文本内容: 病因\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 诊断\n\nClass: common-tag-content\nID: \n文本内容: 诊断\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 治疗\n\nClass: common-tag-content\nID: \n文本内容: 治疗\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 生活\n\nClass: common-tag-content\nID: \n文本内容: 生活\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 预防\n\nClass: common-tag-content\nID: \n文本内容: 预防\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊\n\nClass: common-tag-content\nID: \n文本内容: 就诊\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 简介"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎是什么病？",
+        "answer": "耳廓化脓性软骨膜炎是耳廓损伤后在软骨和软骨膜之间有感染并有脓液形成，引起较严重的疼痛，甚至可导致耳廓软骨坏死及畸形，应认真对待，及早治疗。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 耳廓化脓性软骨膜炎是什么病？",
+        "answer": "耳廓化脓性软骨膜炎是耳廓损伤后在软骨和软骨膜之间有感染并有脓液形成，引起较严重的疼痛，甚至可导致耳廓软骨坏死及畸形，应认真对待，及早治疗。\n\nClass: disease-detail-card\nID: \n文本内容: 症状"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎有哪些常见表现？",
+        "answer": "先有耳廓肿痛感，红肿热痛逐渐加重，范围扩大，逐渐感觉疼痛不安。严重者后期可引发耳廓软骨坏死和畸形。\n检查可见耳廓红肿、明显触痛，脓肿形成后可有波动感，有的破溃出脓。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 耳廓化脓性软骨膜炎有哪些常见表现？",
+        "answer": "先有耳廓肿痛感，红肿热痛逐渐加重，范围扩大，逐渐感觉疼痛不安。严重者后期可引发耳廓软骨坏死和畸形。\n检查可见耳廓红肿、明显触痛，脓肿形成后可有波动感，有的破溃出脓。\n\nClass: disease-detail-card\nID: \n文本内容: 病因"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎是由哪些原因引起的？",
+        "answer": "外伤、手术、冻伤、烧伤、耳针感染以及耳廓血肿激发感染。铜绿假单胞杆菌感染为最常见，其次金黄色葡萄球菌感染。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎常见于哪些人？",
+        "answer": "见于耳部耳针操作或者耳部手术治疗的人，见于耳部外伤的人。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 耳廓化脓性软骨膜炎是由哪些原因引起的？",
+        "answer": "外伤、手术、冻伤、烧伤、耳针感染以及耳廓血肿激发感染。铜绿假单胞杆菌感染为最常见，其次金黄色葡萄球菌感染。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎常见于哪些人？",
+        "answer": "见于耳部耳针操作或者耳部手术治疗的人，见于耳部外伤的人。\n\nClass: disease-detail-card\nID: \n文本内容: 诊断"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎如何诊断？",
+        "answer": "一般根据患者症状及体检，可作出相应诊断：\n症状有耳廓肿痛感，红肿热痛明显，逐渐感觉疼痛不安。\n检查可见耳廓红肿、明显触痛，脓肿形成后可有波动感，有的破溃出脓。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎的诊断需要做哪些检查？为什么要做这些检查？",
+        "answer": "耳鼻喉医生专科查体：帮助诊断是否有脓肿形成。\n血常规检查：辅助判断是感染情况。\n分泌物细菌培养：细菌培养及药敏试验可以指导选用敏感抗菌素控制感染。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 耳廓化脓性软骨膜炎如何诊断？",
+        "answer": "一般根据患者症状及体检，可作出相应诊断：\n症状有耳廓肿痛感，红肿热痛明显，逐渐感觉疼痛不安。\n检查可见耳廓红肿、明显触痛，脓肿形成后可有波动感，有的破溃出脓。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎的诊断需要做哪些检查？为什么要做这些检查？",
+        "answer": "耳鼻喉医生专科查体：帮助诊断是否有脓肿形成。\n血常规检查：辅助判断是感染情况。\n分泌物细菌培养：细菌培养及药敏试验可以指导选用敏感抗菌素控制感染。\n\nClass: disease-detail-card\nID: \n文本内容: 治疗"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎要去看哪个科？",
+        "answer": "耳鼻咽喉科。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎有哪些治疗方法？",
+        "answer": "全身使用敏感抗生素控制感染。\n早期脓肿未形成时可做局部理疗，促进炎症消退。\n脓肿形成，宜在麻醉下，沿耳轮内侧的舟状窝作半圆形切开，充分暴露脓腔，清除脓液，刮除肉芽组织，切除坏死软骨。如果能保存耳轮部位的软骨，可避免日后耳廓畸形。术中可用敏感的抗菌素溶液彻底冲洗术腔。\n手术完毕将皮肤贴回创面，放置引流条，不缝合，防止术后出血形成血肿或者日后机化收缩，然后用纱布适当加压包扎，每日换药。\n如果严重畸形有碍外貌时，可整形修复术。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎能自己好吗？",
+        "answer": "不会自己好，病情发展快，还是建议尽早就医。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎的治疗药物有哪些常见副作用？",
+        "answer": "药物包括抗菌素，抗菌素服用后可能会出现胃肠道不适（包括腹泻、胃部不适、恶心、呕吐），过敏，也可能会对肝肾功能造成影响。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎治疗后有没有后遗症？",
+        "answer": "就诊处理不及时，病变范围扩大，可能会有耳廓畸形的后遗症。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎需要复查吗？",
+        "answer": "根据医嘱最好去医院耳鼻喉科医生处复诊，各个症状消退以后就表示治愈。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎能彻底治愈吗？",
+        "answer": "采取正规治疗，可完全治愈。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎治疗后会复发吗？复发了怎么办？",
+        "answer": "有可能会复发的，如果发现复发了，及早并及时医院就诊治疗。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 耳廓化脓性软骨膜炎要去看哪个科？",
+        "answer": "耳鼻咽喉科。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎有哪些治疗方法？",
+        "answer": "全身使用敏感抗生素控制感染。\n早期脓肿未形成时可做局部理疗，促进炎症消退。\n脓肿形成，宜在麻醉下，沿耳轮内侧的舟状窝作半圆形切开，充分暴露脓腔，清除脓液，刮除肉芽组织，切除坏死软骨。如果能保存耳轮部位的软骨，可避免日后耳廓畸形。术中可用敏感的抗菌素溶液彻底冲洗术腔。\n手术完毕将皮肤贴回创面，放置引流条，不缝合，防止术后出血形成血肿或者日后机化收缩，然后用纱布适当加压包扎，每日换药。\n如果严重畸形有碍外貌时，可整形修复术。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎能自己好吗？",
+        "answer": "不会自己好，病情发展快，还是建议尽早就医。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎的治疗药物有哪些常见副作用？",
+        "answer": "药物包括抗菌素，抗菌素服用后可能会出现胃肠道不适（包括腹泻、胃部不适、恶心、呕吐），过敏，也可能会对肝肾功能造成影响。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎治疗后有没有后遗症？",
+        "answer": "就诊处理不及时，病变范围扩大，可能会有耳廓畸形的后遗症。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎需要复查吗？",
+        "answer": "根据医嘱最好去医院耳鼻喉科医生处复诊，各个症状消退以后就表示治愈。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎能彻底治愈吗？",
+        "answer": "采取正规治疗，可完全治愈。"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎治疗后会复发吗？复发了怎么办？",
+        "answer": "有可能会复发的，如果发现复发了，及早并及时医院就诊治疗。\n\nClass: disease-detail-card\nID: \n文本内容: 生活"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎患者在饮食上要注意什么？",
+        "answer": "饮食无特殊注意事项，正常饮食即可。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 耳廓化脓性软骨膜炎患者在饮食上要注意什么？",
+        "answer": "饮食无特殊注意事项，正常饮食即可。\n\nClass: disease-detail-card\nID: \n文本内容: 预防"
+      },
+      {
+        "question": "耳廓化脓性软骨膜炎可以预防吗？怎么预防？",
+        "answer": "可以预防，在耳廓处进行耳针治疗、耳部手术操作时，应严格消毒、避免损伤软骨，及时处理耳廓外伤，彻底清创，严防感染。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 耳廓化脓性软骨膜炎可以预防吗？怎么预防？",
+        "answer": "可以预防，在耳廓处进行耳针治疗、耳部手术操作时，应严格消毒、避免损伤软骨，及时处理耳廓外伤，彻底清创，严防感染。\n\nClass: treat-card\nID: \n文本内容: 就诊\n医生推荐\n查看更多\n王琦 主治医师\n浙江大学医学院附属第二医院\n咽喉科\n4.96\n133月回答\n毕业于浙江大学 擅长耳鼻喉科常规疾病 主攻喉早癌及癌前病变。详回每位患者 因手术门诊 迟复为歉 但不复您的等待。\n问医生 ¥35\n徐媚 主治医师\n南京军区第八一医院\n耳鼻咽喉科\n5.00\n21月回答\n毕业于南京医科大学，对鼾症、耳鸣、耳聋、中耳炎；过敏性鼻炎、鼻窦炎；咽喉炎、声带息肉、喉癌、鼻咽癌等疾病有丰富的诊疗经验\n问医生 ¥99\n郑龙翔 主治医师\n福建医科大学附属协和医院\n耳鼻咽喉科\n5.00\n107月回答\n本人2012年硕士毕业，目前就职于福州某知名三甲医院耳鼻咽喉头颈外科，主治医师，熟悉耳鼻咽喉头颈外科常见病及多发病诊疗\n问医生 ¥38\n推荐科室\n耳鼻咽喉科\n复旦大学附属眼耳鼻喉科医院\n上海市徐汇区汾阳路83号；分部地址：宝庆路19号 ；浦江院区：江月路2600号\n三级甲等\n首都医科大学附属北京同仁医院\n北京市东城区东交民巷1号\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n\nClass: treat-card-title\nID: \n文本内容: 就诊\n\nClass: treat-card-block\nID: \n文本内容: 医生推荐\n查看更多\n王琦 主治医师\n浙江大学医学院附属第二医院\n咽喉科\n4.96\n133月回答\n毕业于浙江大学 擅长耳鼻喉科常规疾病 主攻喉早癌及癌前病变。详回每位患者 因手术门诊 迟复为歉 但不复您的等待。\n问医生 ¥35\n徐媚 主治医师\n南京军区第八一医院\n耳鼻咽喉科\n5.00\n21月回答\n毕业于南京医科大学，对鼾症、耳鸣、耳聋、中耳炎；过敏性鼻炎、鼻窦炎；咽喉炎、声带息肉、喉癌、鼻咽癌等疾病有丰富的诊疗经验\n问医生 ¥99\n郑龙翔 主治医师\n福建医科大学附属协和医院\n耳鼻咽喉科\n5.00\n107月回答\n本人2012年硕士毕业，目前就职于福州某知名三甲医院耳鼻咽喉头颈外科，主治医师，熟悉耳鼻咽喉头颈外科常见病及多发病诊疗\n问医生 ¥38\n\nClass: treat-card-block-desc doctor\nID: \n文本内容: 医生推荐\n查看更多\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 医生推荐\n\nClass: treat-card-block-cards common\nID: \n文本内容: 王琦 主治医师\n浙江大学医学院附属第二医院\n咽喉科\n4.96\n133月回答\n毕业于浙江大学 擅长耳鼻喉科常规疾病 主攻喉早癌及癌前病变。详回每位患者 因手术门诊 迟复为歉 但不复您的等待。\n问医生 ¥35\n徐媚 主治医师\n南京军区第八一医院\n耳鼻咽喉科\n5.00\n21月回答\n毕业于南京医科大学，对鼾症、耳鸣、耳聋、中耳炎；过敏性鼻炎、鼻窦炎；咽喉炎、声带息肉、喉癌、鼻咽癌等疾病有丰富的诊疗经验\n问医生 ¥99\n郑龙翔 主治医师\n福建医科大学附属协和医院\n耳鼻咽喉科\n5.00\n107月回答\n本人2012年硕士毕业，目前就职于福州某知名三甲医院耳鼻咽喉头颈外科，主治医师，熟悉耳鼻咽喉头颈外科常见病及多发病诊疗\n问医生 ¥38\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 王琦 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 浙江大学医学院附属第二医院\n\nClass: doctor-card-section\nID: \n文本内容: 咽喉科\n\nClass: doctor-card-data\nID: \n文本内容: 4.96\n133月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 4.96\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 4.96\n\nClass: doctor-card-data-reply\nID: \n文本内容: 133月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 毕业于浙江大学 擅长耳鼻喉科常规疾病 主攻喉早癌及癌前病变。详回每位患者 因手术门诊 迟复为歉 但不复您的等待。\n问医生 ¥35\n\nClass: doctor-card-desc\nID: \n文本内容: 毕业于浙江大学 擅长耳鼻喉科常规疾病 主攻喉早癌及癌前病变。详回每位患者 因手术门诊 迟复为歉 但不复您的等待。\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 徐媚 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 南京军区第八一医院\n\nClass: doctor-card-section\nID: \n文本内容: 耳鼻咽喉科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n21月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 21月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 毕业于南京医科大学，对鼾症、耳鸣、耳聋、中耳炎；过敏性鼻炎、鼻窦炎；咽喉炎、声带息肉、喉癌、鼻咽癌等疾病有丰富的诊疗经验\n问医生 ¥99\n\nClass: doctor-card-desc\nID: \n文本内容: 毕业于南京医科大学，对鼾症、耳鸣、耳聋、中耳炎；过敏性鼻炎、鼻窦炎；咽喉炎、声带息肉、喉癌、鼻咽癌等疾病有丰富的诊疗经验\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 郑龙翔 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 福建医科大学附属协和医院\n\nClass: doctor-card-section\nID: \n文本内容: 耳鼻咽喉科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n107月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 107月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 本人2012年硕士毕业，目前就职于福州某知名三甲医院耳鼻咽喉头颈外科，主治医师，熟悉耳鼻咽喉头颈外科常见病及多发病诊疗\n问医生 ¥38\n\nClass: doctor-card-desc\nID: \n文本内容: 本人2012年硕士毕业，目前就职于福州某知名三甲医院耳鼻咽喉头颈外科，主治医师，熟悉耳鼻咽喉头颈外科常见病及多发病诊疗\n\nClass: treat-card-block\nID: \n文本内容: 推荐科室\n耳鼻咽喉科\n复旦大学附属眼耳鼻喉科医院\n上海市徐汇区汾阳路83号；分部地址：宝庆路19号 ；浦江院区：江月路2600号\n三级甲等\n首都医科大学附属北京同仁医院\n北京市东城区东交民巷1号\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n\nClass: treat-card-block-desc\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-sub\nID: \n文本内容: 耳鼻咽喉科\n\nClass: treat-card-block-cards hospital\nID: \n文本内容: 复旦大学附属眼耳鼻喉科医院\n上海市徐汇区汾阳路83号；分部地址：宝庆路19号 ；浦江院区：江月路2600号\n三级甲等\n首都医科大学附属北京同仁医院\n北京市东城区东交民巷1号\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 复旦大学附属眼耳鼻喉科医院\n上海市徐汇区汾阳路83号；分部地址：宝庆路19号 ；浦江院区：江月路2600号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 上海市徐汇区汾阳路83号；分部地址：宝庆路19号 ；浦江院区：江月路2600号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 首都医科大学附属北京同仁医院\n北京市东城区东交民巷1号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市东城区东交民巷1号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市海淀区复兴路28号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: navigator\nID: \n文本内容: 简介"
+      }
+    ]
+  }
+}

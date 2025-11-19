@@ -1,0 +1,139 @@
+{
+  "disease_name": "咬伤和蛰伤",
+  "sections": {
+    "简介": [
+      {
+        "question": "咬伤是指什么病？",
+        "answer": "很多动物（包括人类）都会在受到惊吓或被激怒时发生撕咬。咬伤的程度可轻可重，轻者仅有表皮擦伤，重者可有很深很大的伤口。"
+      },
+      {
+        "question": "蛰伤是指什么病？",
+        "answer": "一些昆虫带有毒刺，毒刺刺入人体引起反应（红斑、瘙痒、风团）。\n有时可通过毒刺排放毒液，毒液的毒性有轻有重，轻者仅引起轻微的皮肤反应，重者可危及生命。而且，毒液还可以引起某些人发生严重的过敏反应，引起休克、死亡。"
+      }
+    ],
+    "症状": [
+      {
+        "question": "咬伤和蛰伤会有什么表现？",
+        "answer": "可以点击具体疾病查看：蜂蛰伤、蝎蜇伤、蛇咬伤、蜘蛛咬伤、蜈蚣咬伤、猫抓伤和咬伤、动物和人咬伤。\n或直接搜索您关注的问题，了解更多详情。"
+      }
+    ],
+    "病因": [
+      {
+        "question": "咬伤和蛰伤发生的原因是什么？",
+        "answer": "咬伤通常是受到各种动物攻击所致，常见家养宠物、饲养和野生动物咬伤（比如毒蛇）等，也包括人咬伤。\n蜇伤一般是受到昆虫、动物等各种生物攻击所致，常见的有蜜蜂、马蜂、蝎子、水母等。"
+      }
+    ],
+    "诊断": [
+      {
+        "question": "咬伤和蛰伤怎么诊断？",
+        "answer": "医生通过询问病史、症状和进行查体，就可以诊断大多数的咬伤和蛰伤。\n当伤口较深时，医生可能会建议 X 线或其他影像检查，以便寻找有无牙齿或其他异物隐藏在伤口中。"
+      }
+    ],
+    "治疗": [
+      {
+        "question": "咬伤和蛰伤后有哪些普遍适用的处理方法？",
+        "answer": "尽快彻底地清理伤口，进行适当的伤口护理，伤后早期通常冰敷。"
+      },
+      {
+        "question": "被动物咬到颌面部、口腔是不是比较严重？",
+        "answer": "一般来说是这样，因为这些部位组织结构比较复杂、血供丰富，处理起来相对比较棘手，另外留下疤痕的话，对患者以后的生活质量印象较大。\n还有，如果是携带狂犬病毒的动物咬伤了患者的头面部，使患者感染狂犬病的话，潜伏期比其他部位的咬伤要短。动物咬伤如果发生在头面部的话，一定要尽快去医院治疗。"
+      }
+    ],
+    "生活": [
+      {
+        "question": "被蜂蜇伤、蚊叮咬者，涂尿液、白酒有用吗？",
+        "answer": "不同人的尿液成分不同，被蛰伤后不要随便涂尿液。医用酒精可以消毒，但不代表白酒可以消毒，如果身边没有更好的药，可以适量涂抹白酒。"
+      }
+    ],
+    "预防": [
+      {
+        "question": "怎样预防婴儿被咬伤或蛰伤？",
+        "answer": "清除家里的昆虫。\n睡觉的地方用蚊帐遮挡。\n适当采取驱虫措施（可根据说明选用市售驱虫剂）。点击查看：驱蚊产品、灭蚁药。"
+      }
+    ],
+    "就诊": [
+      {
+        "question": "Class: navigator-items-block",
+        "answer": "ID: \n文本内容: 简介\n\nClass: label common-text-link\nID: \n文本内容: 简介\n\nClass: navigator-items-block\nID: \n文本内容: 症状\n\nClass: label common-text-link\nID: \n文本内容: 症状\n\nClass: navigator-items-block\nID: \n文本内容: 病因\n\nClass: label common-text-link\nID: \n文本内容: 病因\n\nClass: navigator-items-block\nID: \n文本内容: 诊断\n\nClass: label common-text-link\nID: \n文本内容: 诊断\n\nClass: navigator-items-block\nID: \n文本内容: 治疗\n\nClass: label common-text-link\nID: \n文本内容: 治疗\n\nClass: navigator-items-block\nID: \n文本内容: 生活\n\nClass: label common-text-link\nID: \n文本内容: 生活\n\nClass: navigator-items-block\nID: \n文本内容: 预防\n\nClass: label common-text-link\nID: \n文本内容: 预防\n\nClass: navigator-items-block\nID: \n文本内容: 就诊\n\nClass: label common-text-link\nID: \n文本内容: 就诊\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ],
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 简介\n\nClass: common-tag-content\nID: \n文本内容: 简介\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 症状\n\nClass: common-tag-content\nID: \n文本内容: 症状\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 病因\n\nClass: common-tag-content\nID: \n文本内容: 病因\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 诊断\n\nClass: common-tag-content\nID: \n文本内容: 诊断\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 治疗\n\nClass: common-tag-content\nID: \n文本内容: 治疗\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 生活\n\nClass: common-tag-content\nID: \n文本内容: 生活\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 预防\n\nClass: common-tag-content\nID: \n文本内容: 预防\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊\n\nClass: common-tag-content\nID: \n文本内容: 就诊\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 简介"
+      },
+      {
+        "question": "咬伤是指什么病？",
+        "answer": "很多动物（包括人类）都会在受到惊吓或被激怒时发生撕咬。咬伤的程度可轻可重，轻者仅有表皮擦伤，重者可有很深很大的伤口。"
+      },
+      {
+        "question": "蛰伤是指什么病？",
+        "answer": "一些昆虫带有毒刺，毒刺刺入人体引起反应（红斑、瘙痒、风团）。\n有时可通过毒刺排放毒液，毒液的毒性有轻有重，轻者仅引起轻微的皮肤反应，重者可危及生命。而且，毒液还可以引起某些人发生严重的过敏反应，引起休克、死亡。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 咬伤是指什么病？",
+        "answer": "很多动物（包括人类）都会在受到惊吓或被激怒时发生撕咬。咬伤的程度可轻可重，轻者仅有表皮擦伤，重者可有很深很大的伤口。"
+      },
+      {
+        "question": "蛰伤是指什么病？",
+        "answer": "一些昆虫带有毒刺，毒刺刺入人体引起反应（红斑、瘙痒、风团）。\n有时可通过毒刺排放毒液，毒液的毒性有轻有重，轻者仅引起轻微的皮肤反应，重者可危及生命。而且，毒液还可以引起某些人发生严重的过敏反应，引起休克、死亡。\n\nClass: disease-detail-card\nID: \n文本内容: 症状"
+      },
+      {
+        "question": "咬伤和蛰伤会有什么表现？",
+        "answer": "可以点击具体疾病查看：蜂蛰伤、蝎蜇伤、蛇咬伤、蜘蛛咬伤、蜈蚣咬伤、猫抓伤和咬伤、动物和人咬伤。\n或直接搜索您关注的问题，了解更多详情。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 咬伤和蛰伤会有什么表现？",
+        "answer": "可以点击具体疾病查看：蜂蛰伤、蝎蜇伤、蛇咬伤、蜘蛛咬伤、蜈蚣咬伤、猫抓伤和咬伤、动物和人咬伤。\n或直接搜索您关注的问题，了解更多详情。\n\nClass: disease-detail-card\nID: \n文本内容: 病因"
+      },
+      {
+        "question": "咬伤和蛰伤发生的原因是什么？",
+        "answer": "咬伤通常是受到各种动物攻击所致，常见家养宠物、饲养和野生动物咬伤（比如毒蛇）等，也包括人咬伤。\n蜇伤一般是受到昆虫、动物等各种生物攻击所致，常见的有蜜蜂、马蜂、蝎子、水母等。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 咬伤和蛰伤发生的原因是什么？",
+        "answer": "咬伤通常是受到各种动物攻击所致，常见家养宠物、饲养和野生动物咬伤（比如毒蛇）等，也包括人咬伤。\n蜇伤一般是受到昆虫、动物等各种生物攻击所致，常见的有蜜蜂、马蜂、蝎子、水母等。\n\nClass: disease-detail-card\nID: \n文本内容: 诊断"
+      },
+      {
+        "question": "咬伤和蛰伤怎么诊断？",
+        "answer": "医生通过询问病史、症状和进行查体，就可以诊断大多数的咬伤和蛰伤。\n当伤口较深时，医生可能会建议 X 线或其他影像检查，以便寻找有无牙齿或其他异物隐藏在伤口中。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 咬伤和蛰伤怎么诊断？",
+        "answer": "医生通过询问病史、症状和进行查体，就可以诊断大多数的咬伤和蛰伤。\n当伤口较深时，医生可能会建议 X 线或其他影像检查，以便寻找有无牙齿或其他异物隐藏在伤口中。\n\nClass: disease-detail-card\nID: \n文本内容: 治疗"
+      },
+      {
+        "question": "咬伤和蛰伤后有哪些普遍适用的处理方法？",
+        "answer": "尽快彻底地清理伤口，进行适当的伤口护理，伤后早期通常冰敷。"
+      },
+      {
+        "question": "被动物咬到颌面部、口腔是不是比较严重？",
+        "answer": "一般来说是这样，因为这些部位组织结构比较复杂、血供丰富，处理起来相对比较棘手，另外留下疤痕的话，对患者以后的生活质量印象较大。\n还有，如果是携带狂犬病毒的动物咬伤了患者的头面部，使患者感染狂犬病的话，潜伏期比其他部位的咬伤要短。动物咬伤如果发生在头面部的话，一定要尽快去医院治疗。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 咬伤和蛰伤后有哪些普遍适用的处理方法？",
+        "answer": "尽快彻底地清理伤口，进行适当的伤口护理，伤后早期通常冰敷。"
+      },
+      {
+        "question": "被动物咬到颌面部、口腔是不是比较严重？",
+        "answer": "一般来说是这样，因为这些部位组织结构比较复杂、血供丰富，处理起来相对比较棘手，另外留下疤痕的话，对患者以后的生活质量印象较大。\n还有，如果是携带狂犬病毒的动物咬伤了患者的头面部，使患者感染狂犬病的话，潜伏期比其他部位的咬伤要短。动物咬伤如果发生在头面部的话，一定要尽快去医院治疗。\n\nClass: disease-detail-card\nID: \n文本内容: 生活"
+      },
+      {
+        "question": "被蜂蜇伤、蚊叮咬者，涂尿液、白酒有用吗？",
+        "answer": "不同人的尿液成分不同，被蛰伤后不要随便涂尿液。医用酒精可以消毒，但不代表白酒可以消毒，如果身边没有更好的药，可以适量涂抹白酒。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 被蜂蜇伤、蚊叮咬者，涂尿液、白酒有用吗？",
+        "answer": "不同人的尿液成分不同，被蛰伤后不要随便涂尿液。医用酒精可以消毒，但不代表白酒可以消毒，如果身边没有更好的药，可以适量涂抹白酒。\n\nClass: disease-detail-card\nID: \n文本内容: 预防"
+      },
+      {
+        "question": "怎样预防婴儿被咬伤或蛰伤？",
+        "answer": "清除家里的昆虫。\n睡觉的地方用蚊帐遮挡。\n适当采取驱虫措施（可根据说明选用市售驱虫剂）。点击查看：驱蚊产品、灭蚁药。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 怎样预防婴儿被咬伤或蛰伤？",
+        "answer": "清除家里的昆虫。\n睡觉的地方用蚊帐遮挡。\n适当采取驱虫措施（可根据说明选用市售驱虫剂）。点击查看：驱蚊产品、灭蚁药。\n\nClass: treat-card\nID: \n文本内容: 就诊\n医生推荐\n查看更多\n王萌炜 副主任医师\n中国医科大学附属第四医院\n急诊科\n5.00\n53月回答\n医学硕士，已工作27年，擅长常见疾病处理，慢性疾病预防，精通急危重疾病抢救，救治生命无数，有任何情况等等都可以向我咨询。\n问医生 ¥79\n王鑫 主治医师\n中国医科大学附属第一医院\n体检科\n5.00\n24月回答\n本人心血管内科博士毕业，主治医师，擅长冠心病、高血压等常见疾病预防诊治，并有多年体检中心工作经验，擅长体检项目选择和咨询\n问医生 ¥49\n吴杰 副主任医师\n复旦大学附属中山医院\n皮肤性病科\n5.00\n299月回答\n复旦大学医学博士，顶级三甲医院一线临床专家，专注皮肤病与性病20余年。微信医道西游漫画科普主创，抖音小爱医生直播间主播。\n问医生 ¥80\n推荐科室\n皮肤科\n复旦大学附属华山医院\n上海市乌鲁木齐中路12号、华山路433号、吴中东路518号、浦东新区红枫路525号、闵行区金光路958号、江苏路796号、宝山区陆翔路108号、同望路55号\n三级甲等\n中国医学科学院皮肤病医院\n江苏省南京市蒋王庙街12号\n三级甲等\n空军军医大学西京医院\n陕西省西安市新城区长乐西路127号\n三级甲等\n北京大学第一医院\n北京市西城区西什库大街8号\n三级甲等\n\nClass: treat-card-title\nID: \n文本内容: 就诊\n\nClass: treat-card-block\nID: \n文本内容: 医生推荐\n查看更多\n王萌炜 副主任医师\n中国医科大学附属第四医院\n急诊科\n5.00\n53月回答\n医学硕士，已工作27年，擅长常见疾病处理，慢性疾病预防，精通急危重疾病抢救，救治生命无数，有任何情况等等都可以向我咨询。\n问医生 ¥79\n王鑫 主治医师\n中国医科大学附属第一医院\n体检科\n5.00\n24月回答\n本人心血管内科博士毕业，主治医师，擅长冠心病、高血压等常见疾病预防诊治，并有多年体检中心工作经验，擅长体检项目选择和咨询\n问医生 ¥49\n吴杰 副主任医师\n复旦大学附属中山医院\n皮肤性病科\n5.00\n299月回答\n复旦大学医学博士，顶级三甲医院一线临床专家，专注皮肤病与性病20余年。微信医道西游漫画科普主创，抖音小爱医生直播间主播。\n问医生 ¥80\n\nClass: treat-card-block-desc doctor\nID: \n文本内容: 医生推荐\n查看更多\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 医生推荐\n\nClass: treat-card-block-cards common\nID: \n文本内容: 王萌炜 副主任医师\n中国医科大学附属第四医院\n急诊科\n5.00\n53月回答\n医学硕士，已工作27年，擅长常见疾病处理，慢性疾病预防，精通急危重疾病抢救，救治生命无数，有任何情况等等都可以向我咨询。\n问医生 ¥79\n王鑫 主治医师\n中国医科大学附属第一医院\n体检科\n5.00\n24月回答\n本人心血管内科博士毕业，主治医师，擅长冠心病、高血压等常见疾病预防诊治，并有多年体检中心工作经验，擅长体检项目选择和咨询\n问医生 ¥49\n吴杰 副主任医师\n复旦大学附属中山医院\n皮肤性病科\n5.00\n299月回答\n复旦大学医学博士，顶级三甲医院一线临床专家，专注皮肤病与性病20余年。微信医道西游漫画科普主创，抖音小爱医生直播间主播。\n问医生 ¥80\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 王萌炜 副主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 中国医科大学附属第四医院\n\nClass: doctor-card-section\nID: \n文本内容: 急诊科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n53月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 53月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 医学硕士，已工作27年，擅长常见疾病处理，慢性疾病预防，精通急危重疾病抢救，救治生命无数，有任何情况等等都可以向我咨询。\n问医生 ¥79\n\nClass: doctor-card-desc\nID: \n文本内容: 医学硕士，已工作27年，擅长常见疾病处理，慢性疾病预防，精通急危重疾病抢救，救治生命无数，有任何情况等等都可以向我咨询。\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 王鑫 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 中国医科大学附属第一医院\n\nClass: doctor-card-section\nID: \n文本内容: 体检科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n24月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 24月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 本人心血管内科博士毕业，主治医师，擅长冠心病、高血压等常见疾病预防诊治，并有多年体检中心工作经验，擅长体检项目选择和咨询\n问医生 ¥49\n\nClass: doctor-card-desc\nID: \n文本内容: 本人心血管内科博士毕业，主治医师，擅长冠心病、高血压等常见疾病预防诊治，并有多年体检中心工作经验，擅长体检项目选择和咨询\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 吴杰 副主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 复旦大学附属中山医院\n\nClass: doctor-card-section\nID: \n文本内容: 皮肤性病科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n299月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 299月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 复旦大学医学博士，顶级三甲医院一线临床专家，专注皮肤病与性病20余年。微信医道西游漫画科普主创，抖音小爱医生直播间主播。\n问医生 ¥80\n\nClass: doctor-card-desc\nID: \n文本内容: 复旦大学医学博士，顶级三甲医院一线临床专家，专注皮肤病与性病20余年。微信医道西游漫画科普主创，抖音小爱医生直播间主播。\n\nClass: treat-card-block\nID: \n文本内容: 推荐科室\n皮肤科\n复旦大学附属华山医院\n上海市乌鲁木齐中路12号、华山路433号、吴中东路518号、浦东新区红枫路525号、闵行区金光路958号、江苏路796号、宝山区陆翔路108号、同望路55号\n三级甲等\n中国医学科学院皮肤病医院\n江苏省南京市蒋王庙街12号\n三级甲等\n空军军医大学西京医院\n陕西省西安市新城区长乐西路127号\n三级甲等\n北京大学第一医院\n北京市西城区西什库大街8号\n三级甲等\n\nClass: treat-card-block-desc\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-sub\nID: \n文本内容: 皮肤科\n\nClass: treat-card-block-cards hospital\nID: \n文本内容: 复旦大学附属华山医院\n上海市乌鲁木齐中路12号、华山路433号、吴中东路518号、浦东新区红枫路525号、闵行区金光路958号、江苏路796号、宝山区陆翔路108号、同望路55号\n三级甲等\n中国医学科学院皮肤病医院\n江苏省南京市蒋王庙街12号\n三级甲等\n空军军医大学西京医院\n陕西省西安市新城区长乐西路127号\n三级甲等\n北京大学第一医院\n北京市西城区西什库大街8号\n三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 复旦大学附属华山医院\n上海市乌鲁木齐中路12号、华山路433号、吴中东路518号、浦东新区红枫路525号、闵行区金光路958号、江苏路796号、宝山区陆翔路108号、同望路55号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 上海市乌鲁木齐中路12号、华山路433号、吴中东路518号、浦东新区红枫路525号、闵行区金光路958号、江苏路796号、宝山区陆翔路108号、同望路55号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 中国医学科学院皮肤病医院\n江苏省南京市蒋王庙街12号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 江苏省南京市蒋王庙街12号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 空军军医大学西京医院\n陕西省西安市新城区长乐西路127号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 陕西省西安市新城区长乐西路127号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 北京大学第一医院\n北京市西城区西什库大街8号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市西城区西什库大街8号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: navigator\nID: \n文本内容: 简介"
+      }
+    ]
+  }
+}

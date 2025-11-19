@@ -1,0 +1,202 @@
+{
+  "disease_name": "蜘蛛咬伤",
+  "sections": {
+    "简介": [
+      {
+        "question": "蜘蛛会主动咬人吗？",
+        "answer": "蜘蛛种类较多，一般的蜘蛛不会主动攻击人类，只有极少数蜘蛛攻击人类。"
+      },
+      {
+        "question": "蜘蛛都有毒吗？",
+        "answer": "几乎所有蜘蛛都有毒，但大多数蜘蛛的毒牙对人类没有威胁，有些蜘蛛可以分泌剧毒毒液，比如黑寡妇、褐色蜘蛛。"
+      },
+      {
+        "question": "剧毒蜘蛛在外貌上都有哪些特点？",
+        "answer": "一般情况下剧毒蜘蛛比较少见，如果看到形态稀奇古怪（颜色较深或多种颜色、体型特殊）的蜘蛛，有毒的可能性较大，尽量避免接触。"
+      }
+    ],
+    "症状": [
+      {
+        "question": "被「黑寡妇」蜘蛛咬伤后会有什么症状？",
+        "answer": "通常会有针刺感，然后出现咬伤区域的钝痛，可伴麻木感。严重者可出现腹部、肩部、背部和胸部的疼痛，还可出现肌肉僵直。\n有些人还会出现恶心、呕吐、出汗、焦虑不安的感觉、头痛、眼睑下垂和水肿、皮疹和瘙痒，严重者还会有呼吸困难、流口水和肢体无力。"
+      },
+      {
+        "question": "被毒蜘蛛咬伤会死吗？",
+        "answer": "一般情况下成人被毒蜘蛛咬伤，治疗及时不会致命。有些剧毒蜘蛛（黑寡妇毒蛛、狼蛛等）咬伤小孩或老人，可能会引起致命的并发症（溶血性贫血、血小板减少等），应引起重视。"
+      },
+      {
+        "question": "蜘蛛咬伤了孩子，会留下后遗症吗？",
+        "answer": "根据孩子的症状来判断是否会有后遗症（如发热时间过长没有及时退热、抽搐较剧烈而没有及时治疗），如果治疗及时一般不会有严重的后遗症。"
+      }
+    ],
+    "病因": [
+      {
+        "description": "无。"
+      }
+    ],
+    "诊断": [
+      {
+        "question": "蜘蛛咬伤后怎么判断是不是被毒蜘蛛咬了？",
+        "answer": "被有毒的蜘蛛咬伤后，患处可有疼痛及烧灼感，皮肤明显红肿并有迅速扩散的趋势，此时应怀疑蜘蛛有毒。"
+      },
+      {
+        "question": "如果身上发现一个蜘蛛，皮肤发红了，是被蜘蛛咬了吗？",
+        "answer": "仔细观察皮肤，看看有没有咬伤的痕迹（小红点）。\n中国国内的蜘蛛一般不蜇人，如果患处皮肤发红，也可能是过敏反应。如果是小孩子被咬，建议及时就诊，免除疑虑。"
+      },
+      {
+        "question": "蜘蛛咬伤可以根据咬痕来判断是哪种蜘蛛咬伤的吗？",
+        "answer": "很难。\n因此，被蜘蛛咬伤时最好能捉住蜘蛛带给医生辨认。黑寡妇蜘蛛腹部有一个红色或橙色的沙漏状标记，褐色蜘蛛背部有一个小提琴状的标记。然而在实际中，很难抓住咬人的蜘蛛。"
+      }
+    ],
+    "治疗": [
+      {
+        "question": "蜘蛛咬伤后要就医吗？",
+        "answer": "我国分布的大多数蜘蛛无毒性。被有毒的蜘蛛咬伤后，皮肤明显红肿并迅速扩散，应立即就医，切莫延误。"
+      },
+      {
+        "question": "如果是被「黑寡妇」蜘蛛咬伤了要怎么处理？",
+        "answer": "缓解肌肉疼痛和痉挛：可用苯二氮卓类药物和阿片类药物。\n抗蛇毒血清：可用于中重度的中毒。"
+      },
+      {
+        "question": "如果是被「黑寡妇」蜘蛛咬伤了需要住院吗？",
+        "answer": "有些人需要住院治疗：\n16 岁以下的儿童，或 60 岁以上的老人；\n有高血压、心脏病等基础疾病的人；\n咬伤严重的患者，这类患者常有肌肉僵直、呼吸困难、流口水和肢体无力等症状。"
+      }
+    ],
+    "生活": [
+      {
+        "question": "蜘蛛咬伤后如何处理？",
+        "answer": "被一般的蜘蛛咬伤后，可以自己做些紧急处理：\n清洁伤口。\n冰敷减轻疼痛，可用薄布裹住冰块或碎冰冰敷，不要直接把冰块放在皮肤上以免冻伤。\n抬高伤口。"
+      }
+    ],
+    "预防": [
+      {
+        "question": "蜘蛛咬伤如何预防？",
+        "answer": "预防蜘蛛咬伤最好的办法是避免与蜘蛛的接触，定时打扫，及时清除家中的蜘蛛网。\n野外工作时做好防护准备。\n野外游玩时尽量避免触碰蜘蛛网及蜘蛛。"
+      }
+    ],
+    "就诊": [
+      {
+        "question": "Class: navigator-items-block",
+        "answer": "ID: \n文本内容: 简介\n\nClass: label common-text-link\nID: \n文本内容: 简介\n\nClass: navigator-items-block\nID: \n文本内容: 症状\n\nClass: label common-text-link\nID: \n文本内容: 症状\n\nClass: navigator-items-block\nID: \n文本内容: 病因\n\nClass: label common-text-link\nID: \n文本内容: 病因\n\nClass: navigator-items-block\nID: \n文本内容: 诊断\n\nClass: label common-text-link\nID: \n文本内容: 诊断\n\nClass: navigator-items-block\nID: \n文本内容: 治疗\n\nClass: label common-text-link\nID: \n文本内容: 治疗\n\nClass: navigator-items-block\nID: \n文本内容: 生活\n\nClass: label common-text-link\nID: \n文本内容: 生活\n\nClass: navigator-items-block\nID: \n文本内容: 预防\n\nClass: label common-text-link\nID: \n文本内容: 预防\n\nClass: navigator-items-block\nID: \n文本内容: 就诊\n\nClass: label common-text-link\nID: \n文本内容: 就诊\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ],
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 简介\n\nClass: common-tag-content\nID: \n文本内容: 简介\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 症状\n\nClass: common-tag-content\nID: \n文本内容: 症状\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 病因\n\nClass: common-tag-content\nID: \n文本内容: 病因\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 诊断\n\nClass: common-tag-content\nID: \n文本内容: 诊断\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 治疗\n\nClass: common-tag-content\nID: \n文本内容: 治疗\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 生活\n\nClass: common-tag-content\nID: \n文本内容: 生活\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 预防\n\nClass: common-tag-content\nID: \n文本内容: 预防\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊\n\nClass: common-tag-content\nID: \n文本内容: 就诊\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 简介"
+      },
+      {
+        "question": "蜘蛛会主动咬人吗？",
+        "answer": "蜘蛛种类较多，一般的蜘蛛不会主动攻击人类，只有极少数蜘蛛攻击人类。"
+      },
+      {
+        "question": "蜘蛛都有毒吗？",
+        "answer": "几乎所有蜘蛛都有毒，但大多数蜘蛛的毒牙对人类没有威胁，有些蜘蛛可以分泌剧毒毒液，比如黑寡妇、褐色蜘蛛。"
+      },
+      {
+        "question": "剧毒蜘蛛在外貌上都有哪些特点？",
+        "answer": "一般情况下剧毒蜘蛛比较少见，如果看到形态稀奇古怪（颜色较深或多种颜色、体型特殊）的蜘蛛，有毒的可能性较大，尽量避免接触。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 蜘蛛会主动咬人吗？",
+        "answer": "蜘蛛种类较多，一般的蜘蛛不会主动攻击人类，只有极少数蜘蛛攻击人类。"
+      },
+      {
+        "question": "蜘蛛都有毒吗？",
+        "answer": "几乎所有蜘蛛都有毒，但大多数蜘蛛的毒牙对人类没有威胁，有些蜘蛛可以分泌剧毒毒液，比如黑寡妇、褐色蜘蛛。"
+      },
+      {
+        "question": "剧毒蜘蛛在外貌上都有哪些特点？",
+        "answer": "一般情况下剧毒蜘蛛比较少见，如果看到形态稀奇古怪（颜色较深或多种颜色、体型特殊）的蜘蛛，有毒的可能性较大，尽量避免接触。\n\nClass: disease-detail-card\nID: \n文本内容: 症状"
+      },
+      {
+        "question": "被「黑寡妇」蜘蛛咬伤后会有什么症状？",
+        "answer": "通常会有针刺感，然后出现咬伤区域的钝痛，可伴麻木感。严重者可出现腹部、肩部、背部和胸部的疼痛，还可出现肌肉僵直。\n有些人还会出现恶心、呕吐、出汗、焦虑不安的感觉、头痛、眼睑下垂和水肿、皮疹和瘙痒，严重者还会有呼吸困难、流口水和肢体无力。"
+      },
+      {
+        "question": "被毒蜘蛛咬伤会死吗？",
+        "answer": "一般情况下成人被毒蜘蛛咬伤，治疗及时不会致命。有些剧毒蜘蛛（黑寡妇毒蛛、狼蛛等）咬伤小孩或老人，可能会引起致命的并发症（溶血性贫血、血小板减少等），应引起重视。"
+      },
+      {
+        "question": "蜘蛛咬伤了孩子，会留下后遗症吗？",
+        "answer": "根据孩子的症状来判断是否会有后遗症（如发热时间过长没有及时退热、抽搐较剧烈而没有及时治疗），如果治疗及时一般不会有严重的后遗症。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 被「黑寡妇」蜘蛛咬伤后会有什么症状？",
+        "answer": "通常会有针刺感，然后出现咬伤区域的钝痛，可伴麻木感。严重者可出现腹部、肩部、背部和胸部的疼痛，还可出现肌肉僵直。\n有些人还会出现恶心、呕吐、出汗、焦虑不安的感觉、头痛、眼睑下垂和水肿、皮疹和瘙痒，严重者还会有呼吸困难、流口水和肢体无力。"
+      },
+      {
+        "question": "被毒蜘蛛咬伤会死吗？",
+        "answer": "一般情况下成人被毒蜘蛛咬伤，治疗及时不会致命。有些剧毒蜘蛛（黑寡妇毒蛛、狼蛛等）咬伤小孩或老人，可能会引起致命的并发症（溶血性贫血、血小板减少等），应引起重视。"
+      },
+      {
+        "question": "蜘蛛咬伤了孩子，会留下后遗症吗？",
+        "answer": "根据孩子的症状来判断是否会有后遗症（如发热时间过长没有及时退热、抽搐较剧烈而没有及时治疗），如果治疗及时一般不会有严重的后遗症。\n\nClass: disease-detail-card\nID: \n文本内容: 病因\n无。\n\nClass: html-parse tag-html\nID: \n文本内容: 无。\n\nClass: disease-detail-card\nID: \n文本内容: 诊断"
+      },
+      {
+        "question": "蜘蛛咬伤后怎么判断是不是被毒蜘蛛咬了？",
+        "answer": "被有毒的蜘蛛咬伤后，患处可有疼痛及烧灼感，皮肤明显红肿并有迅速扩散的趋势，此时应怀疑蜘蛛有毒。"
+      },
+      {
+        "question": "如果身上发现一个蜘蛛，皮肤发红了，是被蜘蛛咬了吗？",
+        "answer": "仔细观察皮肤，看看有没有咬伤的痕迹（小红点）。\n中国国内的蜘蛛一般不蜇人，如果患处皮肤发红，也可能是过敏反应。如果是小孩子被咬，建议及时就诊，免除疑虑。"
+      },
+      {
+        "question": "蜘蛛咬伤可以根据咬痕来判断是哪种蜘蛛咬伤的吗？",
+        "answer": "很难。\n因此，被蜘蛛咬伤时最好能捉住蜘蛛带给医生辨认。黑寡妇蜘蛛腹部有一个红色或橙色的沙漏状标记，褐色蜘蛛背部有一个小提琴状的标记。然而在实际中，很难抓住咬人的蜘蛛。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 蜘蛛咬伤后怎么判断是不是被毒蜘蛛咬了？",
+        "answer": "被有毒的蜘蛛咬伤后，患处可有疼痛及烧灼感，皮肤明显红肿并有迅速扩散的趋势，此时应怀疑蜘蛛有毒。"
+      },
+      {
+        "question": "如果身上发现一个蜘蛛，皮肤发红了，是被蜘蛛咬了吗？",
+        "answer": "仔细观察皮肤，看看有没有咬伤的痕迹（小红点）。\n中国国内的蜘蛛一般不蜇人，如果患处皮肤发红，也可能是过敏反应。如果是小孩子被咬，建议及时就诊，免除疑虑。"
+      },
+      {
+        "question": "蜘蛛咬伤可以根据咬痕来判断是哪种蜘蛛咬伤的吗？",
+        "answer": "很难。\n因此，被蜘蛛咬伤时最好能捉住蜘蛛带给医生辨认。黑寡妇蜘蛛腹部有一个红色或橙色的沙漏状标记，褐色蜘蛛背部有一个小提琴状的标记。然而在实际中，很难抓住咬人的蜘蛛。\n\nClass: disease-detail-card\nID: \n文本内容: 治疗"
+      },
+      {
+        "question": "蜘蛛咬伤后要就医吗？",
+        "answer": "我国分布的大多数蜘蛛无毒性。被有毒的蜘蛛咬伤后，皮肤明显红肿并迅速扩散，应立即就医，切莫延误。"
+      },
+      {
+        "question": "如果是被「黑寡妇」蜘蛛咬伤了要怎么处理？",
+        "answer": "缓解肌肉疼痛和痉挛：可用苯二氮卓类药物和阿片类药物。\n抗蛇毒血清：可用于中重度的中毒。"
+      },
+      {
+        "question": "如果是被「黑寡妇」蜘蛛咬伤了需要住院吗？",
+        "answer": "有些人需要住院治疗：\n16 岁以下的儿童，或 60 岁以上的老人；\n有高血压、心脏病等基础疾病的人；\n咬伤严重的患者，这类患者常有肌肉僵直、呼吸困难、流口水和肢体无力等症状。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 蜘蛛咬伤后要就医吗？",
+        "answer": "我国分布的大多数蜘蛛无毒性。被有毒的蜘蛛咬伤后，皮肤明显红肿并迅速扩散，应立即就医，切莫延误。"
+      },
+      {
+        "question": "如果是被「黑寡妇」蜘蛛咬伤了要怎么处理？",
+        "answer": "缓解肌肉疼痛和痉挛：可用苯二氮卓类药物和阿片类药物。\n抗蛇毒血清：可用于中重度的中毒。"
+      },
+      {
+        "question": "如果是被「黑寡妇」蜘蛛咬伤了需要住院吗？",
+        "answer": "有些人需要住院治疗：\n16 岁以下的儿童，或 60 岁以上的老人；\n有高血压、心脏病等基础疾病的人；\n咬伤严重的患者，这类患者常有肌肉僵直、呼吸困难、流口水和肢体无力等症状。\n\nClass: disease-detail-card\nID: \n文本内容: 生活"
+      },
+      {
+        "question": "蜘蛛咬伤后如何处理？",
+        "answer": "被一般的蜘蛛咬伤后，可以自己做些紧急处理：\n清洁伤口。\n冰敷减轻疼痛，可用薄布裹住冰块或碎冰冰敷，不要直接把冰块放在皮肤上以免冻伤。\n抬高伤口。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 蜘蛛咬伤后如何处理？",
+        "answer": "被一般的蜘蛛咬伤后，可以自己做些紧急处理：\n清洁伤口。\n冰敷减轻疼痛，可用薄布裹住冰块或碎冰冰敷，不要直接把冰块放在皮肤上以免冻伤。\n抬高伤口。\n\nClass: disease-detail-card\nID: \n文本内容: 预防"
+      },
+      {
+        "question": "蜘蛛咬伤如何预防？",
+        "answer": "预防蜘蛛咬伤最好的办法是避免与蜘蛛的接触，定时打扫，及时清除家中的蜘蛛网。\n野外工作时做好防护准备。\n野外游玩时尽量避免触碰蜘蛛网及蜘蛛。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 蜘蛛咬伤如何预防？",
+        "answer": "预防蜘蛛咬伤最好的办法是避免与蜘蛛的接触，定时打扫，及时清除家中的蜘蛛网。\n野外工作时做好防护准备。\n野外游玩时尽量避免触碰蜘蛛网及蜘蛛。\n\nClass: treat-card\nID: \n文本内容: 就诊\n医生推荐\n查看更多\n李锦 主治医师\n南京大学医学院附属金陵医院\n皮肤科\n5.00\n668月回答\n擅长痤疮，皮肤美容，激光治疗，甲真菌病，足癣股癣，皮肤瘙痒，荨麻疹，带状疱疹，湿疹，疣，银屑病，性传播疾病等常见病诊治。\n问医生 ¥79\n潘春晨 副主任医师\n中国科学技术大学附属第一医院\n耳鼻咽喉科\n5.00\n365月回答\n华中科大博士，丁香妈妈科普作者，审核专家，21年最受欢迎医生，20年年度之星，19年好评最高医生，18年最佳服务医生。\n问医生 ¥99\n张光峰 副主任医师\n广东省人民医院\n风湿科\n5.00\n142月回答\n医学博士，加拿大Western University访问学者。\n问医生 ¥99\n推荐科室\n皮肤科\n中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n四川大学华西医院\n四川省成都市武侯区国学巷37号\n三级甲等\n上海交通大学医学院附属仁济医院\n上海市黄浦区山东中路145号\n三级甲等\n\nClass: treat-card-title\nID: \n文本内容: 就诊\n\nClass: treat-card-block\nID: \n文本内容: 医生推荐\n查看更多\n李锦 主治医师\n南京大学医学院附属金陵医院\n皮肤科\n5.00\n668月回答\n擅长痤疮，皮肤美容，激光治疗，甲真菌病，足癣股癣，皮肤瘙痒，荨麻疹，带状疱疹，湿疹，疣，银屑病，性传播疾病等常见病诊治。\n问医生 ¥79\n潘春晨 副主任医师\n中国科学技术大学附属第一医院\n耳鼻咽喉科\n5.00\n365月回答\n华中科大博士，丁香妈妈科普作者，审核专家，21年最受欢迎医生，20年年度之星，19年好评最高医生，18年最佳服务医生。\n问医生 ¥99\n张光峰 副主任医师\n广东省人民医院\n风湿科\n5.00\n142月回答\n医学博士，加拿大Western University访问学者。\n问医生 ¥99\n\nClass: treat-card-block-desc doctor\nID: \n文本内容: 医生推荐\n查看更多\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 医生推荐\n\nClass: treat-card-block-cards common\nID: \n文本内容: 李锦 主治医师\n南京大学医学院附属金陵医院\n皮肤科\n5.00\n668月回答\n擅长痤疮，皮肤美容，激光治疗，甲真菌病，足癣股癣，皮肤瘙痒，荨麻疹，带状疱疹，湿疹，疣，银屑病，性传播疾病等常见病诊治。\n问医生 ¥79\n潘春晨 副主任医师\n中国科学技术大学附属第一医院\n耳鼻咽喉科\n5.00\n365月回答\n华中科大博士，丁香妈妈科普作者，审核专家，21年最受欢迎医生，20年年度之星，19年好评最高医生，18年最佳服务医生。\n问医生 ¥99\n张光峰 副主任医师\n广东省人民医院\n风湿科\n5.00\n142月回答\n医学博士，加拿大Western University访问学者。\n问医生 ¥99\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 李锦 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 南京大学医学院附属金陵医院\n\nClass: doctor-card-section\nID: \n文本内容: 皮肤科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n668月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 668月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 擅长痤疮，皮肤美容，激光治疗，甲真菌病，足癣股癣，皮肤瘙痒，荨麻疹，带状疱疹，湿疹，疣，银屑病，性传播疾病等常见病诊治。\n问医生 ¥79\n\nClass: doctor-card-desc\nID: \n文本内容: 擅长痤疮，皮肤美容，激光治疗，甲真菌病，足癣股癣，皮肤瘙痒，荨麻疹，带状疱疹，湿疹，疣，银屑病，性传播疾病等常见病诊治。\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 潘春晨 副主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 中国科学技术大学附属第一医院\n\nClass: doctor-card-section\nID: \n文本内容: 耳鼻咽喉科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n365月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 365月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 华中科大博士，丁香妈妈科普作者，审核专家，21年最受欢迎医生，20年年度之星，19年好评最高医生，18年最佳服务医生。\n问医生 ¥99\n\nClass: doctor-card-desc\nID: \n文本内容: 华中科大博士，丁香妈妈科普作者，审核专家，21年最受欢迎医生，20年年度之星，19年好评最高医生，18年最佳服务医生。\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 张光峰 副主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 广东省人民医院\n\nClass: doctor-card-section\nID: \n文本内容: 风湿科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n142月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 142月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 医学博士，加拿大Western University访问学者。\n问医生 ¥99\n\nClass: doctor-card-desc\nID: \n文本内容: 医学博士，加拿大Western University访问学者。\n\nClass: treat-card-block\nID: \n文本内容: 推荐科室\n皮肤科\n中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n四川大学华西医院\n四川省成都市武侯区国学巷37号\n三级甲等\n上海交通大学医学院附属仁济医院\n上海市黄浦区山东中路145号\n三级甲等\n\nClass: treat-card-block-desc\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-sub\nID: \n文本内容: 皮肤科\n\nClass: treat-card-block-cards hospital\nID: \n文本内容: 中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n四川大学华西医院\n四川省成都市武侯区国学巷37号\n三级甲等\n上海交通大学医学院附属仁济医院\n上海市黄浦区山东中路145号\n三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市海淀区复兴路28号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 四川大学华西医院\n四川省成都市武侯区国学巷37号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 四川省成都市武侯区国学巷37号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 上海交通大学医学院附属仁济医院\n上海市黄浦区山东中路145号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 上海市黄浦区山东中路145号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: navigator\nID: \n文本内容: 简介"
+      }
+    ]
+  }
+}

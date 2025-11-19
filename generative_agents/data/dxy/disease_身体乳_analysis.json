@@ -1,0 +1,69 @@
+{
+  "disease_name": "身体乳",
+  "sections": {
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 内容\n\nClass: common-tag-content\nID: \n文本内容: 内容\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊\n\nClass: common-tag-content\nID: \n文本内容: 就诊\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 内容"
+      },
+      {
+        "description": "身体乳如何挑选？"
+      },
+      {
+        "question": "身体乳 | 干燥起皮如何挑选？",
+        "answer": "想要保湿效果好，选择添加 「封闭剂」 成分的身体乳，如凡士林、矿物油、羊毛脂等。\n如果想要肤感不那么黏腻，更加推荐含有 「润肤剂」 为主的身体乳，比如角鲨烷、霍霍巴油、神经酰胺。\n它们成分与皮肤油脂相似，且也有较强的保湿力。\n神经酰胺作为构成皮肤角质层细胞间质的成分，补充它可以强韧皮肤屏障功能，有效缓解干燥。"
+      },
+      {
+        "question": "身体乳 | 鸡皮痘痘如何挑选？",
+        "answer": "成分\n适当选用含有水杨酸等控油成分的身体乳，如含有 2% 果酸或 0.5%~2% 水杨酸的身体乳。\n可以去角质，保持皮肤的滋润清爽，减少身上长痘概率。\n形态\n可以考虑滚珠身体乳或喷雾身体乳等形式的产品，相比于传统身体乳来说更容易控制用量，并且更加轻薄，不容易有粘腻感。\n乳化体系\n选择 「水包油」乳化体系的身体乳，保湿的同时，保证清新的肤感。"
+      },
+      {
+        "question": "身体乳 | 提亮肤色如何挑选？",
+        "answer": "美白类型的身体乳中，多会添加维生素 C 、烟酰胺、传明酸、熊果苷等美白成分。\n它们可以阻断、减少黑色素的生成和沉积，加快黑色素代谢，从而达到焕白皮肤的效果。\n但这类美白成分对皮肤的耐受度有较高的要求，需要从低浓度开始慢慢尝试。\n添加果酸、水杨酸等酸性成分的身体乳，有疏通毛孔、去角质的作用，使皮肤变得光滑和美白。\n果酸浓度至少达到 2%, 水杨酸浓度在 0.5%~2%。\n常见的果酸包括乙醇酸、乳酸、杏仁酸、柠檬酸、苹果酸等。"
+      },
+      {
+        "question": "身体乳 | 敏感修护如何挑选？",
+        "answer": "成分认准神经酰胺、泛醇，还要注意温和不刺激。"
+      },
+      {
+        "description": "有什么好用的身体乳推荐？"
+      },
+      {
+        "question": "虽然知道了挑选原则，但还不知道要买哪一款身体乳？",
+        "answer": "我们收集了 3529 份问卷，扒了 66 款大家都在用的身体乳，推荐 7 款宝藏产品。\n点击下方卡片，立刻获取清单👇\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "description": "文本内容: 身体乳如何挑选？"
+      },
+      {
+        "question": "身体乳 | 干燥起皮如何挑选？",
+        "answer": "想要保湿效果好，选择添加 「封闭剂」 成分的身体乳，如凡士林、矿物油、羊毛脂等。\n如果想要肤感不那么黏腻，更加推荐含有 「润肤剂」 为主的身体乳，比如角鲨烷、霍霍巴油、神经酰胺。\n它们成分与皮肤油脂相似，且也有较强的保湿力。\n神经酰胺作为构成皮肤角质层细胞间质的成分，补充它可以强韧皮肤屏障功能，有效缓解干燥。"
+      },
+      {
+        "question": "身体乳 | 鸡皮痘痘如何挑选？",
+        "answer": "成分\n适当选用含有水杨酸等控油成分的身体乳，如含有 2% 果酸或 0.5%~2% 水杨酸的身体乳。\n可以去角质，保持皮肤的滋润清爽，减少身上长痘概率。\n形态\n可以考虑滚珠身体乳或喷雾身体乳等形式的产品，相比于传统身体乳来说更容易控制用量，并且更加轻薄，不容易有粘腻感。\n乳化体系\n选择 「水包油」乳化体系的身体乳，保湿的同时，保证清新的肤感。"
+      },
+      {
+        "question": "身体乳 | 提亮肤色如何挑选？",
+        "answer": "美白类型的身体乳中，多会添加维生素 C 、烟酰胺、传明酸、熊果苷等美白成分。\n它们可以阻断、减少黑色素的生成和沉积，加快黑色素代谢，从而达到焕白皮肤的效果。\n但这类美白成分对皮肤的耐受度有较高的要求，需要从低浓度开始慢慢尝试。\n添加果酸、水杨酸等酸性成分的身体乳，有疏通毛孔、去角质的作用，使皮肤变得光滑和美白。\n果酸浓度至少达到 2%, 水杨酸浓度在 0.5%~2%。\n常见的果酸包括乙醇酸、乳酸、杏仁酸、柠檬酸、苹果酸等。"
+      },
+      {
+        "question": "身体乳 | 敏感修护如何挑选？",
+        "answer": "成分认准神经酰胺、泛醇，还要注意温和不刺激。"
+      },
+      {
+        "description": "有什么好用的身体乳推荐？"
+      },
+      {
+        "question": "虽然知道了挑选原则，但还不知道要买哪一款身体乳？",
+        "answer": "我们收集了 3529 份问卷，扒了 66 款大家都在用的身体乳，推荐 7 款宝藏产品。\n点击下方卡片，立刻获取清单👇\n\nClass: treat-card\nID: \n文本内容: 就诊\n医生推荐\n查看更多\n张志斌 副主任医师\n山西省儿童医院\n小儿外科\n4.90\n125月回答\n儿外科副主任医师，硕士研究生，工作十余年，擅长儿外科相关疾病的诊治。\n问医生 ¥69\n费强 主治医师\n浙江大学医学院附属儿童医院\n小儿内科\n5.00\n827月回答\n各种儿科常见疾病\n问医生 ¥69\n王森分 主治医师\n深圳市儿童医院\n小儿皮肤科\n5.00\n600月回答\n国内少有的儿童皮肤疾病专业的医学硕士，师从北京儿童医院知名儿童皮肤病专家，擅长儿童皮肤疾病的诊治。\n问医生 ¥119\n推荐科室\n皮肤科\n复旦大学附属华山医院\n上海市乌鲁木齐中路12号、华山路433号、吴中东路518号、浦东新区红枫路525号、闵行区金光路958号、江苏路796号、宝山区陆翔路108号、同望路55号\n三级甲等\n中国医学科学院皮肤病医院\n江苏省南京市蒋王庙街12号\n三级甲等\n空军军医大学西京医院\n陕西省西安市新城区长乐西路127号\n三级甲等\n北京大学第一医院\n北京市西城区西什库大街8号\n三级甲等\n\nClass: treat-card-title\nID: \n文本内容: 就诊\n\nClass: treat-card-block\nID: \n文本内容: 医生推荐\n查看更多\n张志斌 副主任医师\n山西省儿童医院\n小儿外科\n4.90\n125月回答\n儿外科副主任医师，硕士研究生，工作十余年，擅长儿外科相关疾病的诊治。\n问医生 ¥69\n费强 主治医师\n浙江大学医学院附属儿童医院\n小儿内科\n5.00\n827月回答\n各种儿科常见疾病\n问医生 ¥69\n王森分 主治医师\n深圳市儿童医院\n小儿皮肤科\n5.00\n600月回答\n国内少有的儿童皮肤疾病专业的医学硕士，师从北京儿童医院知名儿童皮肤病专家，擅长儿童皮肤疾病的诊治。\n问医生 ¥119\n\nClass: treat-card-block-desc doctor\nID: \n文本内容: 医生推荐\n查看更多\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 医生推荐\n\nClass: treat-card-block-cards common\nID: \n文本内容: 张志斌 副主任医师\n山西省儿童医院\n小儿外科\n4.90\n125月回答\n儿外科副主任医师，硕士研究生，工作十余年，擅长儿外科相关疾病的诊治。\n问医生 ¥69\n费强 主治医师\n浙江大学医学院附属儿童医院\n小儿内科\n5.00\n827月回答\n各种儿科常见疾病\n问医生 ¥69\n王森分 主治医师\n深圳市儿童医院\n小儿皮肤科\n5.00\n600月回答\n国内少有的儿童皮肤疾病专业的医学硕士，师从北京儿童医院知名儿童皮肤病专家，擅长儿童皮肤疾病的诊治。\n问医生 ¥119\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 张志斌 副主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 山西省儿童医院\n\nClass: doctor-card-section\nID: \n文本内容: 小儿外科\n\nClass: doctor-card-data\nID: \n文本内容: 4.90\n125月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 4.90\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 4.90\n\nClass: doctor-card-data-reply\nID: \n文本内容: 125月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 儿外科副主任医师，硕士研究生，工作十余年，擅长儿外科相关疾病的诊治。\n问医生 ¥69\n\nClass: doctor-card-desc\nID: \n文本内容: 儿外科副主任医师，硕士研究生，工作十余年，擅长儿外科相关疾病的诊治。\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 费强 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 浙江大学医学院附属儿童医院\n\nClass: doctor-card-section\nID: \n文本内容: 小儿内科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n827月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 827月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 各种儿科常见疾病\n问医生 ¥69\n\nClass: doctor-card-desc\nID: \n文本内容: 各种儿科常见疾病\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 王森分 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 深圳市儿童医院\n\nClass: doctor-card-section\nID: \n文本内容: 小儿皮肤科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n600月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 600月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 国内少有的儿童皮肤疾病专业的医学硕士，师从北京儿童医院知名儿童皮肤病专家，擅长儿童皮肤疾病的诊治。\n问医生 ¥119\n\nClass: doctor-card-desc\nID: \n文本内容: 国内少有的儿童皮肤疾病专业的医学硕士，师从北京儿童医院知名儿童皮肤病专家，擅长儿童皮肤疾病的诊治。\n\nClass: treat-card-block\nID: \n文本内容: 推荐科室\n皮肤科\n复旦大学附属华山医院\n上海市乌鲁木齐中路12号、华山路433号、吴中东路518号、浦东新区红枫路525号、闵行区金光路958号、江苏路796号、宝山区陆翔路108号、同望路55号\n三级甲等\n中国医学科学院皮肤病医院\n江苏省南京市蒋王庙街12号\n三级甲等\n空军军医大学西京医院\n陕西省西安市新城区长乐西路127号\n三级甲等\n北京大学第一医院\n北京市西城区西什库大街8号\n三级甲等\n\nClass: treat-card-block-desc\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-sub\nID: \n文本内容: 皮肤科\n\nClass: treat-card-block-cards hospital\nID: \n文本内容: 复旦大学附属华山医院\n上海市乌鲁木齐中路12号、华山路433号、吴中东路518号、浦东新区红枫路525号、闵行区金光路958号、江苏路796号、宝山区陆翔路108号、同望路55号\n三级甲等\n中国医学科学院皮肤病医院\n江苏省南京市蒋王庙街12号\n三级甲等\n空军军医大学西京医院\n陕西省西安市新城区长乐西路127号\n三级甲等\n北京大学第一医院\n北京市西城区西什库大街8号\n三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 复旦大学附属华山医院\n上海市乌鲁木齐中路12号、华山路433号、吴中东路518号、浦东新区红枫路525号、闵行区金光路958号、江苏路796号、宝山区陆翔路108号、同望路55号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 上海市乌鲁木齐中路12号、华山路433号、吴中东路518号、浦东新区红枫路525号、闵行区金光路958号、江苏路796号、宝山区陆翔路108号、同望路55号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 中国医学科学院皮肤病医院\n江苏省南京市蒋王庙街12号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 江苏省南京市蒋王庙街12号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 空军军医大学西京医院\n陕西省西安市新城区长乐西路127号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 陕西省西安市新城区长乐西路127号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 北京大学第一医院\n北京市西城区西什库大街8号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市西城区西什库大街8号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: navigator\nID: \n文本内容: 内容"
+      }
+    ],
+    "就诊": [
+      {
+        "question": "Class: navigator-items-block",
+        "answer": "ID: \n文本内容: 内容\n\nClass: label common-text-link\nID: \n文本内容: 内容\n\nClass: navigator-items-block\nID: \n文本内容: 就诊\n\nClass: label common-text-link\nID: \n文本内容: 就诊\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ]
+  }
+}

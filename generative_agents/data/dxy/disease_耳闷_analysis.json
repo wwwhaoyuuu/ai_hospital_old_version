@@ -1,0 +1,43 @@
+{
+  "disease_name": "耳闷",
+  "sections": {
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 症状表现\n\nClass: common-tag-content\nID: \n文本内容: 症状表现\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 缓解方式\n\nClass: common-tag-content\nID: \n文本内容: 缓解方式\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊判断\n\nClass: common-tag-content\nID: \n文本内容: 就诊判断\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 潜在疾病\n\nClass: common-tag-content\nID: \n文本内容: 潜在疾病\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 症状表现"
+      },
+      {
+        "question": "耳闷是什么症状？",
+        "answer": "耳闷就是耳部周围皮肤可有阻塞感，耳内闭塞或闷胀感。\n一般是各种耳部及相邻器官的疾病原因原因引起鼓膜两侧气压不平衡导致耳闷，按压耳屏后可暂时减轻。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 耳闷是什么症状？",
+        "answer": "耳闷就是耳部周围皮肤可有阻塞感，耳内闭塞或闷胀感。\n一般是各种耳部及相邻器官的疾病原因原因引起鼓膜两侧气压不平衡导致耳闷，按压耳屏后可暂时减轻。\n\nClass: disease-detail-card\nID: \n文本内容: 缓解方式"
+      },
+      {
+        "question": "耳闷应该怎么缓解或者减轻？",
+        "answer": "按压耳屏后可暂时减轻耳闷不适。\n只需要做吞咽、咀嚼、打哈欠等动作就可以了。\n可以试试咽鼓管充气法：\n简单来说，这个动作的要领，就是先吸一口气，然后捏住鼻子，鼓起腮帮，闭紧嘴巴，用力通过捏住的鼻孔向外呼气，可以达到冲开咽鼓管效果，感觉到耳闷症状瞬间好转。但是同样要注意，千万不要用力过猛，也不要时间太长，否则最坏的结果会是影响到脑部血流，产生晕眩的症状。\n需要注意的是，有严重感冒、鼻窦炎、中耳炎及耳部其他疾病的朋友，由于咽鼓管已经病理性水肿粘连，即使上述动作有时候也很难使其冲开，还是及时前往医院就诊，进一步明确病因。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 耳闷应该怎么缓解或者减轻？",
+        "answer": "按压耳屏后可暂时减轻耳闷不适。\n只需要做吞咽、咀嚼、打哈欠等动作就可以了。\n可以试试咽鼓管充气法：\n简单来说，这个动作的要领，就是先吸一口气，然后捏住鼻子，鼓起腮帮，闭紧嘴巴，用力通过捏住的鼻孔向外呼气，可以达到冲开咽鼓管效果，感觉到耳闷症状瞬间好转。但是同样要注意，千万不要用力过猛，也不要时间太长，否则最坏的结果会是影响到脑部血流，产生晕眩的症状。\n需要注意的是，有严重感冒、鼻窦炎、中耳炎及耳部其他疾病的朋友，由于咽鼓管已经病理性水肿粘连，即使上述动作有时候也很难使其冲开，还是及时前往医院就诊，进一步明确病因。\n\nClass: disease-detail-card\nID: \n文本内容: 就诊判断"
+      },
+      {
+        "question": "耳闷在什么情况下应该去医院？",
+        "answer": "患者耳闷伴有以下但不限于以下情况时，应积极前往医院就诊：\n伴随眼震、眩晕、耳鸣、听力下降；\n伴随耳痛、各种耳漏（浆液性耳漏、黏液性耳漏、水样耳漏、脓性耳漏、血性耳漏等）；\n伴随耳痛剧烈、耳廓牵拉痛、耳屏压痛；\n伴随耳内发痒、疼痛、流脓；\n伴随发热、畏寒、全身倦怠等。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 耳闷在什么情况下应该去医院？",
+        "answer": "患者耳闷伴有以下但不限于以下情况时，应积极前往医院就诊：\n伴随眼震、眩晕、耳鸣、听力下降；\n伴随耳痛、各种耳漏（浆液性耳漏、黏液性耳漏、水样耳漏、脓性耳漏、血性耳漏等）；\n伴随耳痛剧烈、耳廓牵拉痛、耳屏压痛；\n伴随耳内发痒、疼痛、流脓；\n伴随发热、畏寒、全身倦怠等。\n\nClass: disease-detail-card\nID: \n文本内容: 潜在疾病"
+      },
+      {
+        "question": "耳闷可能是哪些原因导致的？",
+        "answer": "各类中耳炎：分泌性中耳炎、急性中耳炎、慢性中耳炎等；\n梅尼埃病；\n耵聍栓塞；\n外耳道疾病或异物：外耳道异物、外耳道炎、外耳道疖及外耳道真菌病、外耳道胆脂瘤；\n大疱性鼓膜炎；\n突发性耳聋；\n前庭神经原炎；\n良性阵发性眩晕；\n椎—基底动脉供血不足；\n外耳道、中耳及内耳良恶性肿瘤（中耳癌）；\n鼻及鼻窦炎；\n耳气压伤、耳深水压伤。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 耳闷可能是哪些原因导致的？",
+        "answer": "各类中耳炎：分泌性中耳炎、急性中耳炎、慢性中耳炎等；\n梅尼埃病；\n耵聍栓塞；\n外耳道疾病或异物：外耳道异物、外耳道炎、外耳道疖及外耳道真菌病、外耳道胆脂瘤；\n大疱性鼓膜炎；\n突发性耳聋；\n前庭神经原炎；\n良性阵发性眩晕；\n椎—基底动脉供血不足；\n外耳道、中耳及内耳良恶性肿瘤（中耳癌）；\n鼻及鼻窦炎；\n耳气压伤、耳深水压伤。\n\nClass: navigator\nID: \n文本内容: 症状表现\n缓解方式\n就诊判断\n潜在疾病\n\nClass: navigator-items\nID: \n文本内容: 症状表现\n缓解方式\n就诊判断\n潜在疾病\n\nClass: navigator-items-block\nID: \n文本内容: 症状表现\n\nClass: label common-text-link\nID: \n文本内容: 症状表现\n\nClass: navigator-items-block\nID: \n文本内容: 缓解方式\n\nClass: label common-text-link\nID: \n文本内容: 缓解方式\n\nClass: navigator-items-block\nID: \n文本内容: 就诊判断\n\nClass: label common-text-link\nID: \n文本内容: 就诊判断\n\nClass: navigator-items-block\nID: \n文本内容: 潜在疾病\n\nClass: label common-text-link active\nID: \n文本内容: 潜在疾病\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ]
+  }
+}

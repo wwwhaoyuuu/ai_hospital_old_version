@@ -1,0 +1,41 @@
+{
+  "disease_name": "无创 DNA",
+  "sections": {
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 内容\n\nClass: common-tag-content\nID: \n文本内容: 内容\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊\n\nClass: common-tag-content\nID: \n文本内容: 就诊\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 内容"
+      },
+      {
+        "question": "怎么确定自己要不要做无创 DNA？",
+        "answer": "适合人群\n1. 血清学筛查结果显示为高风险；\n2. 有介入性产前诊断禁忌证者（如先兆流产、发热、出血倾向、慢性病原体感染活动期、孕妇 Rh 阴性血型等）；\n3. 孕 20 + 6 周以上，错过血清学筛查最佳时间，但要求评估 21 三体综合征、18 三体综合征、13 三体综合征风险者。\n不适合人群\n1. 孕周小于 12 周；\n2. 夫妇一方有明确的染色体异常；\n3. 1 年内接受过异体输血、移植手术、异体细胞治疗等；\n4. 胎儿超声检查提示有结构异常须进行产前诊断；\n5. 有基因遗传病家族史，或提示胎儿罹患基因病高风险；\n6. 孕期合并恶性肿瘤；\n7. 医师认为有明显影响结果准确性的其他情形。\n以上人群，建议直接进行是否符合产前诊断（羊水穿刺或脐带血穿刺）的评估。"
+      },
+      {
+        "question": "无创 DNA 怎么做？什么时候做？",
+        "answer": "检查时间\n检查的适宜孕周为 12～22 周 天。\n检查内容\n采取准妈妈的血液作为检测标本，完全不进入羊膜腔。\nNIPT 的作用是筛查胎儿的染色体是否存在异常，也就是筛查 21 三体综合征、18 三体综合征、13 三体综合征，从而预测胎儿患这三种综合征的风险。\n正常范围\n21 三体综合征：低风险\n18 三体综合征：低风险\n13 三体综合征：低风险"
+      },
+      {
+        "question": "无创 DNA 「高风险」怎么办？",
+        "answer": "NIPT 高风险，意味着胎儿患有染色体异常的风险升高，需要全面的超声评估、以及进行介入性产前诊断（羊水穿刺或脐血穿刺）。\n这样做是因为 NIPT 结果存在不准确性，所以不能替代产前诊断，更不能因为 NIPT 高风险而确诊并引产胎儿。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 怎么确定自己要不要做无创 DNA？",
+        "answer": "适合人群\n1. 血清学筛查结果显示为高风险；\n2. 有介入性产前诊断禁忌证者（如先兆流产、发热、出血倾向、慢性病原体感染活动期、孕妇 Rh 阴性血型等）；\n3. 孕 20 + 6 周以上，错过血清学筛查最佳时间，但要求评估 21 三体综合征、18 三体综合征、13 三体综合征风险者。\n不适合人群\n1. 孕周小于 12 周；\n2. 夫妇一方有明确的染色体异常；\n3. 1 年内接受过异体输血、移植手术、异体细胞治疗等；\n4. 胎儿超声检查提示有结构异常须进行产前诊断；\n5. 有基因遗传病家族史，或提示胎儿罹患基因病高风险；\n6. 孕期合并恶性肿瘤；\n7. 医师认为有明显影响结果准确性的其他情形。\n以上人群，建议直接进行是否符合产前诊断（羊水穿刺或脐带血穿刺）的评估。"
+      },
+      {
+        "question": "无创 DNA 怎么做？什么时候做？",
+        "answer": "检查时间\n检查的适宜孕周为 12～22 周 天。\n检查内容\n采取准妈妈的血液作为检测标本，完全不进入羊膜腔。\nNIPT 的作用是筛查胎儿的染色体是否存在异常，也就是筛查 21 三体综合征、18 三体综合征、13 三体综合征，从而预测胎儿患这三种综合征的风险。\n正常范围\n21 三体综合征：低风险\n18 三体综合征：低风险\n13 三体综合征：低风险"
+      },
+      {
+        "question": "无创 DNA 「高风险」怎么办？",
+        "answer": "NIPT 高风险，意味着胎儿患有染色体异常的风险升高，需要全面的超声评估、以及进行介入性产前诊断（羊水穿刺或脐血穿刺）。\n这样做是因为 NIPT 结果存在不准确性，所以不能替代产前诊断，更不能因为 NIPT 高风险而确诊并引产胎儿。\n\nClass: treat-card\nID: \n文本内容: 就诊\n医生推荐\n查看更多\n刘武 主治医师\n浙江大学医学院附属妇产科医院\n妇科\n4.95\n497月回答\n👨‍⚕️丁香医生审核专家 省级三甲医院，擅长hpv感染、妇科炎症、先兆流产、月经失调、避孕、子宫肌瘤、卵巢囊肿等。\n问医生 ¥69\n冯秀山 副主任医师\n福建医科大学附属协和医院\n妇科\n5.00\n198月回答\n福建医科大学附属协和医院妇产科副主任医师，博士、副教授。目前致力于肿瘤生殖医学，妇科肿瘤，妇科内分泌，生殖道感染的研究。\n问医生 ¥79\n翁若鹏 副主任医师\n浙江大学医学院附属妇产科医院\n妇科\n5.00\n243月回答\n丁香医生2017，2018，2019，2023年度之星，共回复超3万个妇产科问题，精准孕产指导，各类问题咨询\n问医生 ¥99\n\nClass: treat-card-title\nID: \n文本内容: 就诊\n\nClass: treat-card-block\nID: \n文本内容: 医生推荐\n查看更多\n刘武 主治医师\n浙江大学医学院附属妇产科医院\n妇科\n4.95\n497月回答\n👨‍⚕️丁香医生审核专家 省级三甲医院，擅长hpv感染、妇科炎症、先兆流产、月经失调、避孕、子宫肌瘤、卵巢囊肿等。\n问医生 ¥69\n冯秀山 副主任医师\n福建医科大学附属协和医院\n妇科\n5.00\n198月回答\n福建医科大学附属协和医院妇产科副主任医师，博士、副教授。目前致力于肿瘤生殖医学，妇科肿瘤，妇科内分泌，生殖道感染的研究。\n问医生 ¥79\n翁若鹏 副主任医师\n浙江大学医学院附属妇产科医院\n妇科\n5.00\n243月回答\n丁香医生2017，2018，2019，2023年度之星，共回复超3万个妇产科问题，精准孕产指导，各类问题咨询\n问医生 ¥99\n\nClass: treat-card-block-desc doctor\nID: \n文本内容: 医生推荐\n查看更多\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 医生推荐\n\nClass: treat-card-block-cards common\nID: \n文本内容: 刘武 主治医师\n浙江大学医学院附属妇产科医院\n妇科\n4.95\n497月回答\n👨‍⚕️丁香医生审核专家 省级三甲医院，擅长hpv感染、妇科炎症、先兆流产、月经失调、避孕、子宫肌瘤、卵巢囊肿等。\n问医生 ¥69\n冯秀山 副主任医师\n福建医科大学附属协和医院\n妇科\n5.00\n198月回答\n福建医科大学附属协和医院妇产科副主任医师，博士、副教授。目前致力于肿瘤生殖医学，妇科肿瘤，妇科内分泌，生殖道感染的研究。\n问医生 ¥79\n翁若鹏 副主任医师\n浙江大学医学院附属妇产科医院\n妇科\n5.00\n243月回答\n丁香医生2017，2018，2019，2023年度之星，共回复超3万个妇产科问题，精准孕产指导，各类问题咨询\n问医生 ¥99\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 刘武 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 浙江大学医学院附属妇产科医院\n\nClass: doctor-card-section\nID: \n文本内容: 妇科\n\nClass: doctor-card-data\nID: \n文本内容: 4.95\n497月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 4.95\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 4.95\n\nClass: doctor-card-data-reply\nID: \n文本内容: 497月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 👨‍⚕️丁香医生审核专家 省级三甲医院，擅长hpv感染、妇科炎症、先兆流产、月经失调、避孕、子宫肌瘤、卵巢囊肿等。\n问医生 ¥69\n\nClass: doctor-card-desc\nID: \n文本内容: 👨‍⚕️丁香医生审核专家 省级三甲医院，擅长hpv感染、妇科炎症、先兆流产、月经失调、避孕、子宫肌瘤、卵巢囊肿等。\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 冯秀山 副主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 福建医科大学附属协和医院\n\nClass: doctor-card-section\nID: \n文本内容: 妇科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n198月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 198月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 福建医科大学附属协和医院妇产科副主任医师，博士、副教授。目前致力于肿瘤生殖医学，妇科肿瘤，妇科内分泌，生殖道感染的研究。\n问医生 ¥79\n\nClass: doctor-card-desc\nID: \n文本内容: 福建医科大学附属协和医院妇产科副主任医师，博士、副教授。目前致力于肿瘤生殖医学，妇科肿瘤，妇科内分泌，生殖道感染的研究。\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 翁若鹏 副主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 浙江大学医学院附属妇产科医院\n\nClass: doctor-card-section\nID: \n文本内容: 妇科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n243月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 243月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 丁香医生2017，2018，2019，2023年度之星，共回复超3万个妇产科问题，精准孕产指导，各类问题咨询\n问医生 ¥99\n\nClass: doctor-card-desc\nID: \n文本内容: 丁香医生2017，2018，2019，2023年度之星，共回复超3万个妇产科问题，精准孕产指导，各类问题咨询\n\nClass: navigator\nID: \n文本内容: 内容"
+      }
+    ],
+    "就诊": [
+      {
+        "question": "Class: navigator-items-block",
+        "answer": "ID: \n文本内容: 内容\n\nClass: label common-text-link\nID: \n文本内容: 内容\n\nClass: navigator-items-block\nID: \n文本内容: 就诊\n\nClass: label common-text-link\nID: \n文本内容: 就诊\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ]
+  }
+}

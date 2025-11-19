@@ -1,0 +1,51 @@
+{
+  "disease_name": "婴儿枕秃",
+  "sections": {
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 症状表现\n\nClass: common-tag-content\nID: \n文本内容: 症状表现\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 缓解方式\n\nClass: common-tag-content\nID: \n文本内容: 缓解方式\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊判断\n\nClass: common-tag-content\nID: \n文本内容: 就诊判断\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 潜在疾病\n\nClass: common-tag-content\nID: \n文本内容: 潜在疾病\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 症状表现"
+      },
+      {
+        "question": "婴儿枕秃是什么？",
+        "answer": "枕秃是孩子换发导致的一种生理现象，就是我们常见的刚出生几个月的婴儿，后脑勺与床接触的部位那一圈头发稀少或没有的现象。\n枕秃的发生与婴儿的生理性换毛有关。胎发的换毛顺序一般是先前额和头顶，再到头部两侧，最后才到后脑枕部，而婴儿在子宫腔里已经开始换毛，等出生后过 2～3 个月正好换到枕部，于是就出现了枕秃。但有的孩子胎毛脱落了新发也在长，所以枕秃现象并不明显。\n请注意：婴儿不会因为枕秃而出现不适。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 婴儿枕秃是什么？",
+        "answer": "枕秃是孩子换发导致的一种生理现象，就是我们常见的刚出生几个月的婴儿，后脑勺与床接触的部位那一圈头发稀少或没有的现象。\n枕秃的发生与婴儿的生理性换毛有关。胎发的换毛顺序一般是先前额和头顶，再到头部两侧，最后才到后脑枕部，而婴儿在子宫腔里已经开始换毛，等出生后过 2～3 个月正好换到枕部，于是就出现了枕秃。但有的孩子胎毛脱落了新发也在长，所以枕秃现象并不明显。\n请注意：婴儿不会因为枕秃而出现不适。\n\nClass: disease-detail-card\nID: \n文本内容: 缓解方式"
+      },
+      {
+        "question": "婴儿枕秃怎么缓解？",
+        "answer": "枕秃是生理性现象，只是小孩子换头发造成，无需用药。这种现状一般在 1 岁前可消失，少数孩子可能会持续到 2～3 岁。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 婴儿枕秃怎么缓解？",
+        "answer": "枕秃是生理性现象，只是小孩子换头发造成，无需用药。这种现状一般在 1 岁前可消失，少数孩子可能会持续到 2～3 岁。\n\nClass: disease-detail-card\nID: \n文本内容: 就诊判断"
+      },
+      {
+        "question": "婴儿枕秃什么情况下应该前往医院就诊？",
+        "answer": "枕秃是孩子换发导致的生理现象而不是什么疾病，和缺钙无关。如果仅仅是枕秃而没有别的症状，就根本不需要上医院，更不需去验血、拍片、查骨密度什么的。\n如果伴有牙齿、指甲、皮肤、身高、体重异常，或除了脑后位置，其他部分有明显脱发或其他异常，建议去医院就诊。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 婴儿枕秃什么情况下应该前往医院就诊？",
+        "answer": "枕秃是孩子换发导致的生理现象而不是什么疾病，和缺钙无关。如果仅仅是枕秃而没有别的症状，就根本不需要上医院，更不需去验血、拍片、查骨密度什么的。\n如果伴有牙齿、指甲、皮肤、身高、体重异常，或除了脑后位置，其他部分有明显脱发或其他异常，建议去医院就诊。\n\nClass: disease-detail-card\nID: \n文本内容: 潜在疾病"
+      },
+      {
+        "question": "婴儿枕秃可能是哪些原因导致的？",
+        "answer": "枕秃是孩子换发导致的生理现象，与婴儿的生理性换毛有关。枕秃与缺钙无关，出汗所致后脑勺与床的摩擦也不是主要因素，只是促进因素。"
+      },
+      {
+        "question": "婴儿枕秃是不是缺钙？",
+        "answer": "不是缺钙，是生理性换毛，属于正常现象。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 婴儿枕秃可能是哪些原因导致的？",
+        "answer": "枕秃是孩子换发导致的生理现象，与婴儿的生理性换毛有关。枕秃与缺钙无关，出汗所致后脑勺与床的摩擦也不是主要因素，只是促进因素。"
+      },
+      {
+        "question": "婴儿枕秃是不是缺钙？",
+        "answer": "不是缺钙，是生理性换毛，属于正常现象。\n\nClass: navigator\nID: \n文本内容: 症状表现\n缓解方式\n就诊判断\n潜在疾病\n\nClass: navigator-items\nID: \n文本内容: 症状表现\n缓解方式\n就诊判断\n潜在疾病\n\nClass: navigator-items-block\nID: \n文本内容: 症状表现\n\nClass: label common-text-link\nID: \n文本内容: 症状表现\n\nClass: navigator-items-block\nID: \n文本内容: 缓解方式\n\nClass: label common-text-link\nID: \n文本内容: 缓解方式\n\nClass: navigator-items-block\nID: \n文本内容: 就诊判断\n\nClass: label common-text-link\nID: \n文本内容: 就诊判断\n\nClass: navigator-items-block\nID: \n文本内容: 潜在疾病\n\nClass: label common-text-link\nID: \n文本内容: 潜在疾病\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ]
+  }
+}

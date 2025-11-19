@@ -1,0 +1,43 @@
+{
+  "disease_name": "副乳",
+  "sections": {
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 症状表现\n\nClass: common-tag-content\nID: \n文本内容: 症状表现\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 缓解方式\n\nClass: common-tag-content\nID: \n文本内容: 缓解方式\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊判断\n\nClass: common-tag-content\nID: \n文本内容: 就诊判断\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 潜在疾病\n\nClass: common-tag-content\nID: \n文本内容: 潜在疾病\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 症状表现"
+      },
+      {
+        "question": "副乳是什么？",
+        "answer": "正常乳房位于胸前浅面，约第 2 肋至第 6 肋水平，左右各一，由乳腺组织和乳头组成。副乳是指除正常乳房以外其他部位存在乳房组织，常见于腋前或者腋下，也可发生在乳腺发生线的其他部位，比如胸壁、腹部、腹股沟等部位。副乳的发生率大概在 2.5% 左右。副乳比正常乳房小，许多时候人们将其当成赘肉。可能出现副乳的部位见下图：\n\n男性和女性均可能发生副乳，而女性更加常见。依据副乳的发育程度，副乳可分为完全型和不完全型，完全型含有乳腺组织和乳头；不完全型有两种，一种含有乳腺组织但无乳头，一种不含乳腺组织仅有乳头。\n副乳的发生与原始乳腺退化异常有关。当新生儿出生时，除胸前一对正常乳房外，若还有其他原始乳腺尚未退化，则其将形成副乳。需要患者注意的是，副乳和正常乳房一样，都可能发生乳腺相关疾病，如乳腺增生、乳腺纤维瘤、乳腺癌等，需要引起足够的重视。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 副乳是什么？",
+        "answer": "正常乳房位于胸前浅面，约第 2 肋至第 6 肋水平，左右各一，由乳腺组织和乳头组成。副乳是指除正常乳房以外其他部位存在乳房组织，常见于腋前或者腋下，也可发生在乳腺发生线的其他部位，比如胸壁、腹部、腹股沟等部位。副乳的发生率大概在 2.5% 左右。副乳比正常乳房小，许多时候人们将其当成赘肉。可能出现副乳的部位见下图：\n\n男性和女性均可能发生副乳，而女性更加常见。依据副乳的发育程度，副乳可分为完全型和不完全型，完全型含有乳腺组织和乳头；不完全型有两种，一种含有乳腺组织但无乳头，一种不含乳腺组织仅有乳头。\n副乳的发生与原始乳腺退化异常有关。当新生儿出生时，除胸前一对正常乳房外，若还有其他原始乳腺尚未退化，则其将形成副乳。需要患者注意的是，副乳和正常乳房一样，都可能发生乳腺相关疾病，如乳腺增生、乳腺纤维瘤、乳腺癌等，需要引起足够的重视。\n\nClass: disease-detail-card\nID: \n文本内容: 缓解方式"
+      },
+      {
+        "question": "副乳怎么改善或治疗？",
+        "answer": "通常情况下大部分副乳不需要特殊治疗，保持健康的生活方式，避免经常挤压，定期自我查体即可。但如果患者自我感觉影响美观或担心癌变时，也可考虑手术切除。穿塑形内衣是没有用的。\n此外，需要患者注意的是，如果在此期间副乳出现疼痛不适、迅速变大、局部肿块、流液流脓、皮肤异常等情况时，患者应及时前往正规医院就诊，明确诊断并积极治疗。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 副乳怎么改善或治疗？",
+        "answer": "通常情况下大部分副乳不需要特殊治疗，保持健康的生活方式，避免经常挤压，定期自我查体即可。但如果患者自我感觉影响美观或担心癌变时，也可考虑手术切除。穿塑形内衣是没有用的。\n此外，需要患者注意的是，如果在此期间副乳出现疼痛不适、迅速变大、局部肿块、流液流脓、皮肤异常等情况时，患者应及时前往正规医院就诊，明确诊断并积极治疗。\n\nClass: disease-detail-card\nID: \n文本内容: 就诊判断"
+      },
+      {
+        "question": "副乳患者在什么情况下应该前往医院就诊？",
+        "answer": "副乳伴随以下症状和情况时，应立即前往医院就诊：\n引起不适症状，明显影响生活和工作；\n可触及的肿块；\n局部红、肿、热、痛；\n流液或流脓；\n局部皮肤异常；\n局部迅速长大。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 副乳患者在什么情况下应该前往医院就诊？",
+        "answer": "副乳伴随以下症状和情况时，应立即前往医院就诊：\n引起不适症状，明显影响生活和工作；\n可触及的肿块；\n局部红、肿、热、痛；\n流液或流脓；\n局部皮肤异常；\n局部迅速长大。\n\nClass: disease-detail-card\nID: \n文本内容: 潜在疾病"
+      },
+      {
+        "question": "副乳可能是哪些原因导致的？",
+        "answer": "人类乳腺的发育自胚胎时期就已经开始。胚胎形成 6 周时，从腋窝到腹股沟分布着两条乳腺发生线，两条线上长有 6～8 对原始乳腺；出生前除正常乳房外，其余乳腺组织均退化。如果这些多余的原始乳腺未能完全退化，则最终形成副乳。副乳是先天性的，与穿文胸的方式、年龄、身材等都无关。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 副乳可能是哪些原因导致的？",
+        "answer": "人类乳腺的发育自胚胎时期就已经开始。胚胎形成 6 周时，从腋窝到腹股沟分布着两条乳腺发生线，两条线上长有 6～8 对原始乳腺；出生前除正常乳房外，其余乳腺组织均退化。如果这些多余的原始乳腺未能完全退化，则最终形成副乳。副乳是先天性的，与穿文胸的方式、年龄、身材等都无关。\n\nClass: navigator\nID: \n文本内容: 症状表现\n缓解方式\n就诊判断\n潜在疾病\n\nClass: navigator-items\nID: \n文本内容: 症状表现\n缓解方式\n就诊判断\n潜在疾病\n\nClass: navigator-items-block\nID: \n文本内容: 症状表现\n\nClass: label common-text-link\nID: \n文本内容: 症状表现\n\nClass: navigator-items-block\nID: \n文本内容: 缓解方式\n\nClass: label common-text-link\nID: \n文本内容: 缓解方式\n\nClass: navigator-items-block\nID: \n文本内容: 就诊判断\n\nClass: label common-text-link\nID: \n文本内容: 就诊判断\n\nClass: navigator-items-block\nID: \n文本内容: 潜在疾病\n\nClass: label common-text-link\nID: \n文本内容: 潜在疾病\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ]
+  }
+}

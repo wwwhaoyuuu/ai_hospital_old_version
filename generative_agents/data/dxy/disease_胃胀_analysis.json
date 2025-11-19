@@ -1,0 +1,43 @@
+{
+  "disease_name": "胃胀",
+  "sections": {
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 症状表现\n\nClass: common-tag-content\nID: \n文本内容: 症状表现\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 缓解方式\n\nClass: common-tag-content\nID: \n文本内容: 缓解方式\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊判断\n\nClass: common-tag-content\nID: \n文本内容: 就诊判断\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 潜在疾病\n\nClass: common-tag-content\nID: \n文本内容: 潜在疾病\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 症状表现"
+      },
+      {
+        "question": "胃胀是什么？",
+        "answer": "胃胀即为胃区饱胀不适感，大众也可能称为「肚子胀」，胃胀主要位于左上腹，其发生可能和精神因素、饮食因素、腹部或全身性疾病、药物及外科手术等原因所致的消化道功能或器质性改变，进而引起胃排空减慢使人产生饱胀不适感，胃胀发作时间随病因的不同而不同，短则持续数小时后可自行缓解，慢性胃胀患者可能持续数月。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 胃胀是什么？",
+        "answer": "胃胀即为胃区饱胀不适感，大众也可能称为「肚子胀」，胃胀主要位于左上腹，其发生可能和精神因素、饮食因素、腹部或全身性疾病、药物及外科手术等原因所致的消化道功能或器质性改变，进而引起胃排空减慢使人产生饱胀不适感，胃胀发作时间随病因的不同而不同，短则持续数小时后可自行缓解，慢性胃胀患者可能持续数月。\n\nClass: disease-detail-card\nID: \n文本内容: 缓解方式"
+      },
+      {
+        "question": "胃胀怎么缓解？",
+        "answer": "停止继续摄入可产生饱胀感的饮食，可更换为宽松衣物，轻轻按摩胃胀不适处，或者适当活动如散步。\n若胃胀考虑与精神紧张焦虑或抑郁有关，可放松心情，发展新兴趣、听轻音乐或进行心理咨询疏导等方式放松心情，必要时可求助心理科医生给予抗焦虑抑郁药物辅助治疗；\n如为新近出现的短期胃胀症状，必要时可以经验性服用一些非处方药物，如益生菌、促胃动力药物等，帮助缓解不适。\n需要注意的是，如果胃胀症状存在时间较长，或者进行性加重，上述措施都不能缓解，或者停药就明显反复，需要及时前往医院就诊，进一步完善检查明确病因。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 胃胀怎么缓解？",
+        "answer": "停止继续摄入可产生饱胀感的饮食，可更换为宽松衣物，轻轻按摩胃胀不适处，或者适当活动如散步。\n若胃胀考虑与精神紧张焦虑或抑郁有关，可放松心情，发展新兴趣、听轻音乐或进行心理咨询疏导等方式放松心情，必要时可求助心理科医生给予抗焦虑抑郁药物辅助治疗；\n如为新近出现的短期胃胀症状，必要时可以经验性服用一些非处方药物，如益生菌、促胃动力药物等，帮助缓解不适。\n需要注意的是，如果胃胀症状存在时间较长，或者进行性加重，上述措施都不能缓解，或者停药就明显反复，需要及时前往医院就诊，进一步完善检查明确病因。\n\nClass: disease-detail-card\nID: \n文本内容: 就诊判断"
+      },
+      {
+        "question": "胃胀在什么情况下应往医院就诊？",
+        "answer": "当胃胀伴随下列但不局限于下列症状或情况时应往医院就诊：\n恶心伴呕吐大量未消化的食物；\n便血、黑便伴头晕及心率加快；\n全身皮肤黄染及巩膜黄染；\n剧烈腹痛伴肛门停止排便排气；\n不明原因的体重下降；\n症状持续数日至数月不能缓解。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 胃胀在什么情况下应往医院就诊？",
+        "answer": "当胃胀伴随下列但不局限于下列症状或情况时应往医院就诊：\n恶心伴呕吐大量未消化的食物；\n便血、黑便伴头晕及心率加快；\n全身皮肤黄染及巩膜黄染；\n剧烈腹痛伴肛门停止排便排气；\n不明原因的体重下降；\n症状持续数日至数月不能缓解。\n\nClass: disease-detail-card\nID: \n文本内容: 潜在疾病"
+      },
+      {
+        "question": "胃胀可能是哪些原因导致的？",
+        "answer": "胃胀可能和精神心理因素、腹部疾病、全身性疾病、食物药物及外科手术有关。\n精神心理因素：抑郁状态、焦虑状态等；\n腹部疾病：慢性胃炎、消化性溃疡、胃癌、嗜酸细胞性胃炎、幽门梗阻、胃轻瘫、功能性胃肠病、肠梗阻、肝硬化、肝癌、自身免疫性肝病、慢性肝炎、胆结石、胆道梗阻、胰腺癌、急性胰腺炎等；\n全身性疾病：系统性红斑狼疮、尿毒症、糖尿病等；\n药物：他汀类药物、阿卡波糖等；\n外科手术：胃肠相关手术、肝胆胰腺手术、其他腹腔内手术等。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 胃胀可能是哪些原因导致的？",
+        "answer": "胃胀可能和精神心理因素、腹部疾病、全身性疾病、食物药物及外科手术有关。\n精神心理因素：抑郁状态、焦虑状态等；\n腹部疾病：慢性胃炎、消化性溃疡、胃癌、嗜酸细胞性胃炎、幽门梗阻、胃轻瘫、功能性胃肠病、肠梗阻、肝硬化、肝癌、自身免疫性肝病、慢性肝炎、胆结石、胆道梗阻、胰腺癌、急性胰腺炎等；\n全身性疾病：系统性红斑狼疮、尿毒症、糖尿病等；\n药物：他汀类药物、阿卡波糖等；\n外科手术：胃肠相关手术、肝胆胰腺手术、其他腹腔内手术等。\n\nClass: navigator\nID: \n文本内容: 症状表现\n缓解方式\n就诊判断\n潜在疾病\n\nClass: navigator-items\nID: \n文本内容: 症状表现\n缓解方式\n就诊判断\n潜在疾病\n\nClass: navigator-items-block\nID: \n文本内容: 症状表现\n\nClass: label common-text-link\nID: \n文本内容: 症状表现\n\nClass: navigator-items-block\nID: \n文本内容: 缓解方式\n\nClass: label common-text-link\nID: \n文本内容: 缓解方式\n\nClass: navigator-items-block\nID: \n文本内容: 就诊判断\n\nClass: label common-text-link\nID: \n文本内容: 就诊判断\n\nClass: navigator-items-block\nID: \n文本内容: 潜在疾病\n\nClass: label common-text-link active\nID: \n文本内容: 潜在疾病\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ]
+  }
+}

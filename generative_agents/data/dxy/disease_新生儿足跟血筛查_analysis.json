@@ -1,0 +1,41 @@
+{
+  "disease_name": "新生儿足跟血筛查",
+  "sections": {
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 内容\n\nClass: common-tag-content\nID: \n文本内容: 内容\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊\n\nClass: common-tag-content\nID: \n文本内容: 就诊\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 内容"
+      },
+      {
+        "question": "足跟血筛查，什么样的结果是正常的？",
+        "answer": "一般采血后 20 个工作日左右，家长就可以自助查询检测结果。不同的地方查询方法不一样，可以通过微信公众号、网址或是打电话查询。\n在产科做完筛查后，医院会给家长一张查询卡，卡上会有具体的结果查询方法。\n如果结果显示为阴性，就说明是正常的。\n如果筛查结果是阳性，根据严重程度，新生儿疾病筛查中心会告知家长需做 2 次复查，或立即再做一次血清学、酶学或遗传学检测进一步确诊，并尽早干预治疗。"
+      },
+      {
+        "question": "采集足跟血是怎么操作的？",
+        "answer": "采集时间： 足跟血采集通常是在新生儿出生满 72 小时，20 天以内，并在充分哺乳后才可进行（建议每天至少要有 8 次以上母乳或奶粉喂养）。\n采集方法： 医生会先消毒宝宝的足跟部皮肤，用针刺采血，将血滴在特殊纸片上，然后将血片送至新生儿疾病筛查中心进行检测。"
+      },
+      {
+        "question": "采集足跟血的目的是什么？",
+        "answer": "采集足跟血是为了筛查新生儿先天性遗传性代谢性疾病。\n其中，先天性甲状腺功能低下和苯丙酮尿症是全国免费的筛查项目，部分城市会有葡萄糖 6-磷酸脱氢酶缺乏症，以及先天性肾上腺皮质增生症的免费筛查。\n在新生儿早期，这些疾病没有特异的临床表现，只有通过疾病筛查才能在早期发现，并进行及时的干预治疗，以免影响新生宝宝的智力和身体发育。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 足跟血筛查，什么样的结果是正常的？",
+        "answer": "一般采血后 20 个工作日左右，家长就可以自助查询检测结果。不同的地方查询方法不一样，可以通过微信公众号、网址或是打电话查询。\n在产科做完筛查后，医院会给家长一张查询卡，卡上会有具体的结果查询方法。\n如果结果显示为阴性，就说明是正常的。\n如果筛查结果是阳性，根据严重程度，新生儿疾病筛查中心会告知家长需做 2 次复查，或立即再做一次血清学、酶学或遗传学检测进一步确诊，并尽早干预治疗。"
+      },
+      {
+        "question": "采集足跟血是怎么操作的？",
+        "answer": "采集时间： 足跟血采集通常是在新生儿出生满 72 小时，20 天以内，并在充分哺乳后才可进行（建议每天至少要有 8 次以上母乳或奶粉喂养）。\n采集方法： 医生会先消毒宝宝的足跟部皮肤，用针刺采血，将血滴在特殊纸片上，然后将血片送至新生儿疾病筛查中心进行检测。"
+      },
+      {
+        "question": "采集足跟血的目的是什么？",
+        "answer": "采集足跟血是为了筛查新生儿先天性遗传性代谢性疾病。\n其中，先天性甲状腺功能低下和苯丙酮尿症是全国免费的筛查项目，部分城市会有葡萄糖 6-磷酸脱氢酶缺乏症，以及先天性肾上腺皮质增生症的免费筛查。\n在新生儿早期，这些疾病没有特异的临床表现，只有通过疾病筛查才能在早期发现，并进行及时的干预治疗，以免影响新生宝宝的智力和身体发育。\n\nClass: treat-card\nID: \n文本内容: 就诊\n医生推荐\n查看更多\n王春华 副主任医师\n哈尔滨市妇幼保健院\n新生儿科\n5.00\n27月回答\n副主任医师，医学硕士，从事儿科、新生儿科工作18年，获科技奖1项，科技成果奖3项，新技术3项，发表论文7篇。\n问医生 ¥39\n张志斌 副主任医师\n山西省儿童医院\n小儿外科\n4.90\n125月回答\n儿外科副主任医师，硕士研究生，工作十余年，擅长儿外科相关疾病的诊治。\n问医生 ¥69\n徐祝菲 副主任医师\n浙江大学医学院附属儿童医院\n小儿内科\n5.00\n209月回答\n从事儿科临床10余年，擅长儿内科常见疾病诊治，尤其是儿童呼吸系统疾病方面经验丰富，熟练掌握小儿支气管镜技术。\n问医生 ¥69\n推荐科室\n儿科\n复旦大学附属眼耳鼻喉科医院\n上海市徐汇区汾阳路83号；分部地址：宝庆路19号 ；浦江院区：江月路2600号\n三级甲等\n首都医科大学附属北京同仁医院\n北京市东城区东交民巷1号\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n\nClass: treat-card-title\nID: \n文本内容: 就诊\n\nClass: treat-card-block\nID: \n文本内容: 医生推荐\n查看更多\n王春华 副主任医师\n哈尔滨市妇幼保健院\n新生儿科\n5.00\n27月回答\n副主任医师，医学硕士，从事儿科、新生儿科工作18年，获科技奖1项，科技成果奖3项，新技术3项，发表论文7篇。\n问医生 ¥39\n张志斌 副主任医师\n山西省儿童医院\n小儿外科\n4.90\n125月回答\n儿外科副主任医师，硕士研究生，工作十余年，擅长儿外科相关疾病的诊治。\n问医生 ¥69\n徐祝菲 副主任医师\n浙江大学医学院附属儿童医院\n小儿内科\n5.00\n209月回答\n从事儿科临床10余年，擅长儿内科常见疾病诊治，尤其是儿童呼吸系统疾病方面经验丰富，熟练掌握小儿支气管镜技术。\n问医生 ¥69\n\nClass: treat-card-block-desc doctor\nID: \n文本内容: 医生推荐\n查看更多\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 医生推荐\n\nClass: treat-card-block-cards common\nID: \n文本内容: 王春华 副主任医师\n哈尔滨市妇幼保健院\n新生儿科\n5.00\n27月回答\n副主任医师，医学硕士，从事儿科、新生儿科工作18年，获科技奖1项，科技成果奖3项，新技术3项，发表论文7篇。\n问医生 ¥39\n张志斌 副主任医师\n山西省儿童医院\n小儿外科\n4.90\n125月回答\n儿外科副主任医师，硕士研究生，工作十余年，擅长儿外科相关疾病的诊治。\n问医生 ¥69\n徐祝菲 副主任医师\n浙江大学医学院附属儿童医院\n小儿内科\n5.00\n209月回答\n从事儿科临床10余年，擅长儿内科常见疾病诊治，尤其是儿童呼吸系统疾病方面经验丰富，熟练掌握小儿支气管镜技术。\n问医生 ¥69\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 王春华 副主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 哈尔滨市妇幼保健院\n\nClass: doctor-card-section\nID: \n文本内容: 新生儿科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n27月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 27月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 副主任医师，医学硕士，从事儿科、新生儿科工作18年，获科技奖1项，科技成果奖3项，新技术3项，发表论文7篇。\n问医生 ¥39\n\nClass: doctor-card-desc\nID: \n文本内容: 副主任医师，医学硕士，从事儿科、新生儿科工作18年，获科技奖1项，科技成果奖3项，新技术3项，发表论文7篇。\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 张志斌 副主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 山西省儿童医院\n\nClass: doctor-card-section\nID: \n文本内容: 小儿外科\n\nClass: doctor-card-data\nID: \n文本内容: 4.90\n125月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 4.90\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 4.90\n\nClass: doctor-card-data-reply\nID: \n文本内容: 125月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 儿外科副主任医师，硕士研究生，工作十余年，擅长儿外科相关疾病的诊治。\n问医生 ¥69\n\nClass: doctor-card-desc\nID: \n文本内容: 儿外科副主任医师，硕士研究生，工作十余年，擅长儿外科相关疾病的诊治。\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 徐祝菲 副主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 浙江大学医学院附属儿童医院\n\nClass: doctor-card-section\nID: \n文本内容: 小儿内科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n209月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 209月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 从事儿科临床10余年，擅长儿内科常见疾病诊治，尤其是儿童呼吸系统疾病方面经验丰富，熟练掌握小儿支气管镜技术。\n问医生 ¥69\n\nClass: doctor-card-desc\nID: \n文本内容: 从事儿科临床10余年，擅长儿内科常见疾病诊治，尤其是儿童呼吸系统疾病方面经验丰富，熟练掌握小儿支气管镜技术。\n\nClass: treat-card-block\nID: \n文本内容: 推荐科室\n儿科\n复旦大学附属眼耳鼻喉科医院\n上海市徐汇区汾阳路83号；分部地址：宝庆路19号 ；浦江院区：江月路2600号\n三级甲等\n首都医科大学附属北京同仁医院\n北京市东城区东交民巷1号\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n\nClass: treat-card-block-desc\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-sub\nID: \n文本内容: 儿科\n\nClass: treat-card-block-cards hospital\nID: \n文本内容: 复旦大学附属眼耳鼻喉科医院\n上海市徐汇区汾阳路83号；分部地址：宝庆路19号 ；浦江院区：江月路2600号\n三级甲等\n首都医科大学附属北京同仁医院\n北京市东城区东交民巷1号\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 复旦大学附属眼耳鼻喉科医院\n上海市徐汇区汾阳路83号；分部地址：宝庆路19号 ；浦江院区：江月路2600号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 上海市徐汇区汾阳路83号；分部地址：宝庆路19号 ；浦江院区：江月路2600号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 首都医科大学附属北京同仁医院\n北京市东城区东交民巷1号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市东城区东交民巷1号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市海淀区复兴路28号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: navigator\nID: \n文本内容: 内容"
+      }
+    ],
+    "就诊": [
+      {
+        "question": "Class: navigator-items-block",
+        "answer": "ID: \n文本内容: 内容\n\nClass: label common-text-link\nID: \n文本内容: 内容\n\nClass: navigator-items-block\nID: \n文本内容: 就诊\n\nClass: label common-text-link\nID: \n文本内容: 就诊\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ]
+  }
+}

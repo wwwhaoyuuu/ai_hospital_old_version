@@ -1,0 +1,199 @@
+{
+  "disease_name": "杵状指",
+  "sections": {
+    "简介": [
+      {
+        "question": "杵状指是什么？",
+        "answer": "杵状指（趾）是末端指（趾）杵状膨大，呈鼓槌状，也称为槌状指。膨大部分早期为小的静脉和毛细血管扩张、组织水肿，晚期有组织增生。\n杵状指既可能是后天原因造成，也可能是遗传性病变。\n末端指节会明显增宽增厚，指甲从根部到末端呈拱形隆起，使指端背面的皮肤与指甲所构成的基底角等于或大于 180°。\n\n图片来源：丁香医生内容团队"
+      },
+      {
+        "question": "杵状指常见吗？",
+        "answer": "常见，各个人群均可发病。"
+      },
+      {
+        "question": "杵状指和槌状指是一种病吗？",
+        "answer": "是，槌状指是杵状指的另一种叫法，他们是一种疾病。"
+      }
+    ],
+    "症状": [
+      {
+        "question": "杵状指具体是什么表现？",
+        "answer": "末端指节明显增宽增厚，指甲从根部到末端呈拱形隆起，使指端背面的皮肤与指甲所构成的基底角等于或大于 180°。"
+      },
+      {
+        "question": "杵状指是怎么发展而来的？",
+        "answer": "指端组织缺氧，通过血管活性物质引起局部微循环的动静脉支开放，使组织增生所致。"
+      }
+    ],
+    "病因": [
+      {
+        "question": "杵状指通常见于哪些疾病？",
+        "answer": "疾病原因导致的杵状指，存在两种情况，分别对应不同的病因。\n情况一：左右手都出现杵状指。\n最常伴发于心血管疾病或肺部疾病，如肺癌、间质性肺纤维化、肺脓肿、肺结核、紫绀型先天性心脏疾病等。\n较少情况下，杵状指也可见于胸外疾病患者，如炎症性肠病、肝硬化及胃肠道肿瘤。\n对于长期抽烟的中老年患者，即使呼吸道症状不明显，发现杵状指时，也应当引起高度警视，特别注意要做肺部检查，以免误诊或漏诊。\n\n图片来源：《皮肤性病诊断图鉴》，张建明、李海英主编\n注意：杵状指不常见于慢性阻塞性肺病或慢性肺结核的病人。\n情况二：仅在单侧或单个手指上出现杵状指。\n常与邻近的血管性病变有关，如周围血管分流、动静脉瘘或动脉瘤，而 Pancoast 肿瘤、淋巴结炎或红斑肢痛症也可以引起单侧杵状指。\n至于遗传性因素所致的杵状指，如孤立性先天性杵状指（也是发生在单个手指），多被认为与遗传性疾病中的原发性肥大性骨关节病有关，为常染色体隐性遗传。"
+      }
+    ],
+    "诊断": [
+      {
+        "question": "杵状指怎么确定诊断？",
+        "answer": "一般查体就可以确诊。"
+      },
+      {
+        "question": "杵状指的患者需要做哪些检查？为何要做这些检查？",
+        "answer": "杵状指和某些疾病有着内在的联系，往往是一些疾病的早期表现，尤其是肺癌的首发或伴发症状。\n必须要做的检查：血常规、胸部 X 线、心电图、动脉血气分析。\n选择做的检查：\n疑为支气管扩张应做胸部 CT 检查；\n疑为肺癌应查痰脱落细胞、胸部 CT 和纤支镜检查；\n疑为脓胸，应行胸水常规、生化检查，并做胸水细菌培养；\n疑为亚急性感染心内膜炎应做血培养；\n疑为先心病应做心脏超声及心导管检查；\n疑为肝硬化，应做肝功和上腹部超声检查；\n疑为克罗恩病和溃疡性结肠炎，应做结肠镜检查。"
+      }
+    ],
+    "治疗": [
+      {
+        "question": "杵状指要去看哪个科？",
+        "answer": "单纯杵状指可去皮肤科、骨科就诊。\n有原发性疾病可根据原发病就诊，或有症状者，可根据伴随症状选择相应的科室就诊，比如：心血管内科、呼吸内科、消化内科或肿瘤科就诊，如果需要手术等可能后续需要就诊于心胸外科。"
+      },
+      {
+        "question": "杵状指需要住院吗？",
+        "answer": "视患者原发病的情况而定。"
+      },
+      {
+        "question": "杵状指如何治疗？",
+        "answer": "寻找原发疾病，明确病因，鉴别良恶性病变。\n良性病变者随着原发病的控制和缓解，杵状指症状有可能减轻。"
+      }
+    ],
+    "生活": [
+      {
+        "question": "杵状指患者在生活上要注意什么？",
+        "answer": "积极治疗原发病，规律服药，注意保暖，避免受凉吹风等，规律生活作息，避免过度劳累及睡眠过少，戒烟戒酒。"
+      },
+      {
+        "question": "杵状指需要复查吗？复查什么？",
+        "answer": "需要，血常规、胸部 X 线、心电图、动脉血气分析。"
+      }
+    ],
+    "预防": [
+      {
+        "question": "杵状指可以预防吗？怎么预防？",
+        "answer": "可以，积极治疗原发病，可以预防杵状指的发生。"
+      }
+    ],
+    "就诊": [
+      {
+        "question": "Class: navigator-items-block",
+        "answer": "ID: \n文本内容: 简介\n\nClass: label common-text-link\nID: \n文本内容: 简介\n\nClass: navigator-items-block\nID: \n文本内容: 症状\n\nClass: label common-text-link\nID: \n文本内容: 症状\n\nClass: navigator-items-block\nID: \n文本内容: 病因\n\nClass: label common-text-link\nID: \n文本内容: 病因\n\nClass: navigator-items-block\nID: \n文本内容: 诊断\n\nClass: label common-text-link\nID: \n文本内容: 诊断\n\nClass: navigator-items-block\nID: \n文本内容: 治疗\n\nClass: label common-text-link\nID: \n文本内容: 治疗\n\nClass: navigator-items-block\nID: \n文本内容: 生活\n\nClass: label common-text-link\nID: \n文本内容: 生活\n\nClass: navigator-items-block\nID: \n文本内容: 预防\n\nClass: label common-text-link\nID: \n文本内容: 预防\n\nClass: navigator-items-block\nID: \n文本内容: 就诊\n\nClass: label common-text-link\nID: \n文本内容: 就诊\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ],
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 简介\n\nClass: common-tag-content\nID: \n文本内容: 简介\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 症状\n\nClass: common-tag-content\nID: \n文本内容: 症状\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 病因\n\nClass: common-tag-content\nID: \n文本内容: 病因\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 诊断\n\nClass: common-tag-content\nID: \n文本内容: 诊断\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 治疗\n\nClass: common-tag-content\nID: \n文本内容: 治疗\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 生活\n\nClass: common-tag-content\nID: \n文本内容: 生活\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 预防\n\nClass: common-tag-content\nID: \n文本内容: 预防\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊\n\nClass: common-tag-content\nID: \n文本内容: 就诊\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 简介"
+      },
+      {
+        "question": "杵状指是什么？",
+        "answer": "杵状指（趾）是末端指（趾）杵状膨大，呈鼓槌状，也称为槌状指。膨大部分早期为小的静脉和毛细血管扩张、组织水肿，晚期有组织增生。\n杵状指既可能是后天原因造成，也可能是遗传性病变。\n末端指节会明显增宽增厚，指甲从根部到末端呈拱形隆起，使指端背面的皮肤与指甲所构成的基底角等于或大于 180°。\n\n图片来源：丁香医生内容团队"
+      },
+      {
+        "question": "杵状指常见吗？",
+        "answer": "常见，各个人群均可发病。"
+      },
+      {
+        "question": "杵状指和槌状指是一种病吗？",
+        "answer": "是，槌状指是杵状指的另一种叫法，他们是一种疾病。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 杵状指是什么？",
+        "answer": "杵状指（趾）是末端指（趾）杵状膨大，呈鼓槌状，也称为槌状指。膨大部分早期为小的静脉和毛细血管扩张、组织水肿，晚期有组织增生。\n杵状指既可能是后天原因造成，也可能是遗传性病变。\n末端指节会明显增宽增厚，指甲从根部到末端呈拱形隆起，使指端背面的皮肤与指甲所构成的基底角等于或大于 180°。\n\n图片来源：丁香医生内容团队"
+      },
+      {
+        "question": "杵状指常见吗？",
+        "answer": "常见，各个人群均可发病。"
+      },
+      {
+        "question": "杵状指和槌状指是一种病吗？",
+        "answer": "是，槌状指是杵状指的另一种叫法，他们是一种疾病。\n\nClass: disease-detail-card\nID: \n文本内容: 症状"
+      },
+      {
+        "question": "杵状指具体是什么表现？",
+        "answer": "末端指节明显增宽增厚，指甲从根部到末端呈拱形隆起，使指端背面的皮肤与指甲所构成的基底角等于或大于 180°。"
+      },
+      {
+        "question": "杵状指是怎么发展而来的？",
+        "answer": "指端组织缺氧，通过血管活性物质引起局部微循环的动静脉支开放，使组织增生所致。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 杵状指具体是什么表现？",
+        "answer": "末端指节明显增宽增厚，指甲从根部到末端呈拱形隆起，使指端背面的皮肤与指甲所构成的基底角等于或大于 180°。"
+      },
+      {
+        "question": "杵状指是怎么发展而来的？",
+        "answer": "指端组织缺氧，通过血管活性物质引起局部微循环的动静脉支开放，使组织增生所致。\n\nClass: disease-detail-card\nID: \n文本内容: 病因"
+      },
+      {
+        "question": "杵状指通常见于哪些疾病？",
+        "answer": "疾病原因导致的杵状指，存在两种情况，分别对应不同的病因。\n情况一：左右手都出现杵状指。\n最常伴发于心血管疾病或肺部疾病，如肺癌、间质性肺纤维化、肺脓肿、肺结核、紫绀型先天性心脏疾病等。\n较少情况下，杵状指也可见于胸外疾病患者，如炎症性肠病、肝硬化及胃肠道肿瘤。\n对于长期抽烟的中老年患者，即使呼吸道症状不明显，发现杵状指时，也应当引起高度警视，特别注意要做肺部检查，以免误诊或漏诊。\n\n图片来源：《皮肤性病诊断图鉴》，张建明、李海英主编\n注意：杵状指不常见于慢性阻塞性肺病或慢性肺结核的病人。\n情况二：仅在单侧或单个手指上出现杵状指。\n常与邻近的血管性病变有关，如周围血管分流、动静脉瘘或动脉瘤，而 Pancoast 肿瘤、淋巴结炎或红斑肢痛症也可以引起单侧杵状指。\n至于遗传性因素所致的杵状指，如孤立性先天性杵状指（也是发生在单个手指），多被认为与遗传性疾病中的原发性肥大性骨关节病有关，为常染色体隐性遗传。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 杵状指通常见于哪些疾病？",
+        "answer": "疾病原因导致的杵状指，存在两种情况，分别对应不同的病因。\n情况一：左右手都出现杵状指。\n最常伴发于心血管疾病或肺部疾病，如肺癌、间质性肺纤维化、肺脓肿、肺结核、紫绀型先天性心脏疾病等。\n较少情况下，杵状指也可见于胸外疾病患者，如炎症性肠病、肝硬化及胃肠道肿瘤。\n对于长期抽烟的中老年患者，即使呼吸道症状不明显，发现杵状指时，也应当引起高度警视，特别注意要做肺部检查，以免误诊或漏诊。\n\n图片来源：《皮肤性病诊断图鉴》，张建明、李海英主编\n注意：杵状指不常见于慢性阻塞性肺病或慢性肺结核的病人。\n情况二：仅在单侧或单个手指上出现杵状指。\n常与邻近的血管性病变有关，如周围血管分流、动静脉瘘或动脉瘤，而 Pancoast 肿瘤、淋巴结炎或红斑肢痛症也可以引起单侧杵状指。\n至于遗传性因素所致的杵状指，如孤立性先天性杵状指（也是发生在单个手指），多被认为与遗传性疾病中的原发性肥大性骨关节病有关，为常染色体隐性遗传。\n\nClass: disease-detail-card\nID: \n文本内容: 诊断"
+      },
+      {
+        "question": "杵状指怎么确定诊断？",
+        "answer": "一般查体就可以确诊。"
+      },
+      {
+        "question": "杵状指的患者需要做哪些检查？为何要做这些检查？",
+        "answer": "杵状指和某些疾病有着内在的联系，往往是一些疾病的早期表现，尤其是肺癌的首发或伴发症状。\n必须要做的检查：血常规、胸部 X 线、心电图、动脉血气分析。\n选择做的检查：\n疑为支气管扩张应做胸部 CT 检查；\n疑为肺癌应查痰脱落细胞、胸部 CT 和纤支镜检查；\n疑为脓胸，应行胸水常规、生化检查，并做胸水细菌培养；\n疑为亚急性感染心内膜炎应做血培养；\n疑为先心病应做心脏超声及心导管检查；\n疑为肝硬化，应做肝功和上腹部超声检查；\n疑为克罗恩病和溃疡性结肠炎，应做结肠镜检查。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 杵状指怎么确定诊断？",
+        "answer": "一般查体就可以确诊。"
+      },
+      {
+        "question": "杵状指的患者需要做哪些检查？为何要做这些检查？",
+        "answer": "杵状指和某些疾病有着内在的联系，往往是一些疾病的早期表现，尤其是肺癌的首发或伴发症状。\n必须要做的检查：血常规、胸部 X 线、心电图、动脉血气分析。\n选择做的检查：\n疑为支气管扩张应做胸部 CT 检查；\n疑为肺癌应查痰脱落细胞、胸部 CT 和纤支镜检查；\n疑为脓胸，应行胸水常规、生化检查，并做胸水细菌培养；\n疑为亚急性感染心内膜炎应做血培养；\n疑为先心病应做心脏超声及心导管检查；\n疑为肝硬化，应做肝功和上腹部超声检查；\n疑为克罗恩病和溃疡性结肠炎，应做结肠镜检查。\n\nClass: disease-detail-card\nID: \n文本内容: 治疗"
+      },
+      {
+        "question": "杵状指要去看哪个科？",
+        "answer": "单纯杵状指可去皮肤科、骨科就诊。\n有原发性疾病可根据原发病就诊，或有症状者，可根据伴随症状选择相应的科室就诊，比如：心血管内科、呼吸内科、消化内科或肿瘤科就诊，如果需要手术等可能后续需要就诊于心胸外科。"
+      },
+      {
+        "question": "杵状指需要住院吗？",
+        "answer": "视患者原发病的情况而定。"
+      },
+      {
+        "question": "杵状指如何治疗？",
+        "answer": "寻找原发疾病，明确病因，鉴别良恶性病变。\n良性病变者随着原发病的控制和缓解，杵状指症状有可能减轻。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 杵状指要去看哪个科？",
+        "answer": "单纯杵状指可去皮肤科、骨科就诊。\n有原发性疾病可根据原发病就诊，或有症状者，可根据伴随症状选择相应的科室就诊，比如：心血管内科、呼吸内科、消化内科或肿瘤科就诊，如果需要手术等可能后续需要就诊于心胸外科。"
+      },
+      {
+        "question": "杵状指需要住院吗？",
+        "answer": "视患者原发病的情况而定。"
+      },
+      {
+        "question": "杵状指如何治疗？",
+        "answer": "寻找原发疾病，明确病因，鉴别良恶性病变。\n良性病变者随着原发病的控制和缓解，杵状指症状有可能减轻。\n\nClass: disease-detail-card\nID: \n文本内容: 生活"
+      },
+      {
+        "question": "杵状指患者在生活上要注意什么？",
+        "answer": "积极治疗原发病，规律服药，注意保暖，避免受凉吹风等，规律生活作息，避免过度劳累及睡眠过少，戒烟戒酒。"
+      },
+      {
+        "question": "杵状指需要复查吗？复查什么？",
+        "answer": "需要，血常规、胸部 X 线、心电图、动脉血气分析。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 杵状指患者在生活上要注意什么？",
+        "answer": "积极治疗原发病，规律服药，注意保暖，避免受凉吹风等，规律生活作息，避免过度劳累及睡眠过少，戒烟戒酒。"
+      },
+      {
+        "question": "杵状指需要复查吗？复查什么？",
+        "answer": "需要，血常规、胸部 X 线、心电图、动脉血气分析。\n\nClass: disease-detail-card\nID: \n文本内容: 预防"
+      },
+      {
+        "question": "杵状指可以预防吗？怎么预防？",
+        "answer": "可以，积极治疗原发病，可以预防杵状指的发生。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 杵状指可以预防吗？怎么预防？",
+        "answer": "可以，积极治疗原发病，可以预防杵状指的发生。\n\nClass: treat-card\nID: \n文本内容: 就诊\n医生推荐\n查看更多\n吴晓昇 主任医师\n南昌市第三医院\n呼吸科\n5.00\n321月回答\n丁香园认证专家，三甲医院，从医19年，擅长慢性咳嗽、各种发热、哮喘、慢阻肺、肺癌的诊治和支气管镜技术\n问医生 ¥69\n马育霞 主任医师\n深圳市龙岗中心医院\n呼吸科\n5.00\n64月回答\n硕导，河北省三三三人才，多年三甲医院工作。擅长上呼吸道感染，慢阻肺，肺栓塞，肺栓塞等疾病诊治，尤其擅长老年人综合疾病调理\n问医生 ¥99\n李锦 主治医师\n南京大学医学院附属金陵医院\n皮肤科\n5.00\n668月回答\n擅长痤疮，皮肤美容，激光治疗，甲真菌病，足癣股癣，皮肤瘙痒，荨麻疹，带状疱疹，湿疹，疣，银屑病，性传播疾病等常见病诊治。\n问医生 ¥79\n推荐科室\n心血管内科\n中国医学科学院阜外医院\n北京市西城区北礼士路167号\n三级甲等\n复旦大学附属中山医院\n上海市枫林路180号\n三级甲等\n首都医科大学附属北京安贞医院\n北京市朝阳区安贞路2号\n三级甲等\n中国人民解放军北部战区总医院\n辽宁省沈阳市沈河区文化路83号\n三级甲等\n\nClass: treat-card-title\nID: \n文本内容: 就诊\n\nClass: treat-card-block\nID: \n文本内容: 医生推荐\n查看更多\n吴晓昇 主任医师\n南昌市第三医院\n呼吸科\n5.00\n321月回答\n丁香园认证专家，三甲医院，从医19年，擅长慢性咳嗽、各种发热、哮喘、慢阻肺、肺癌的诊治和支气管镜技术\n问医生 ¥69\n马育霞 主任医师\n深圳市龙岗中心医院\n呼吸科\n5.00\n64月回答\n硕导，河北省三三三人才，多年三甲医院工作。擅长上呼吸道感染，慢阻肺，肺栓塞，肺栓塞等疾病诊治，尤其擅长老年人综合疾病调理\n问医生 ¥99\n李锦 主治医师\n南京大学医学院附属金陵医院\n皮肤科\n5.00\n668月回答\n擅长痤疮，皮肤美容，激光治疗，甲真菌病，足癣股癣，皮肤瘙痒，荨麻疹，带状疱疹，湿疹，疣，银屑病，性传播疾病等常见病诊治。\n问医生 ¥79\n\nClass: treat-card-block-desc doctor\nID: \n文本内容: 医生推荐\n查看更多\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 医生推荐\n\nClass: treat-card-block-cards common\nID: \n文本内容: 吴晓昇 主任医师\n南昌市第三医院\n呼吸科\n5.00\n321月回答\n丁香园认证专家，三甲医院，从医19年，擅长慢性咳嗽、各种发热、哮喘、慢阻肺、肺癌的诊治和支气管镜技术\n问医生 ¥69\n马育霞 主任医师\n深圳市龙岗中心医院\n呼吸科\n5.00\n64月回答\n硕导，河北省三三三人才，多年三甲医院工作。擅长上呼吸道感染，慢阻肺，肺栓塞，肺栓塞等疾病诊治，尤其擅长老年人综合疾病调理\n问医生 ¥99\n李锦 主治医师\n南京大学医学院附属金陵医院\n皮肤科\n5.00\n668月回答\n擅长痤疮，皮肤美容，激光治疗，甲真菌病，足癣股癣，皮肤瘙痒，荨麻疹，带状疱疹，湿疹，疣，银屑病，性传播疾病等常见病诊治。\n问医生 ¥79\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 吴晓昇 主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 南昌市第三医院\n\nClass: doctor-card-section\nID: \n文本内容: 呼吸科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n321月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 321月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 丁香园认证专家，三甲医院，从医19年，擅长慢性咳嗽、各种发热、哮喘、慢阻肺、肺癌的诊治和支气管镜技术\n问医生 ¥69\n\nClass: doctor-card-desc\nID: \n文本内容: 丁香园认证专家，三甲医院，从医19年，擅长慢性咳嗽、各种发热、哮喘、慢阻肺、肺癌的诊治和支气管镜技术\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 马育霞 主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 深圳市龙岗中心医院\n\nClass: doctor-card-section\nID: \n文本内容: 呼吸科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n64月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 64月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 硕导，河北省三三三人才，多年三甲医院工作。擅长上呼吸道感染，慢阻肺，肺栓塞，肺栓塞等疾病诊治，尤其擅长老年人综合疾病调理\n问医生 ¥99\n\nClass: doctor-card-desc\nID: \n文本内容: 硕导，河北省三三三人才，多年三甲医院工作。擅长上呼吸道感染，慢阻肺，肺栓塞，肺栓塞等疾病诊治，尤其擅长老年人综合疾病调理\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 李锦 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 南京大学医学院附属金陵医院\n\nClass: doctor-card-section\nID: \n文本内容: 皮肤科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n668月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 668月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 擅长痤疮，皮肤美容，激光治疗，甲真菌病，足癣股癣，皮肤瘙痒，荨麻疹，带状疱疹，湿疹，疣，银屑病，性传播疾病等常见病诊治。\n问医生 ¥79\n\nClass: doctor-card-desc\nID: \n文本内容: 擅长痤疮，皮肤美容，激光治疗，甲真菌病，足癣股癣，皮肤瘙痒，荨麻疹，带状疱疹，湿疹，疣，银屑病，性传播疾病等常见病诊治。\n\nClass: treat-card-block\nID: \n文本内容: 推荐科室\n心血管内科\n中国医学科学院阜外医院\n北京市西城区北礼士路167号\n三级甲等\n复旦大学附属中山医院\n上海市枫林路180号\n三级甲等\n首都医科大学附属北京安贞医院\n北京市朝阳区安贞路2号\n三级甲等\n中国人民解放军北部战区总医院\n辽宁省沈阳市沈河区文化路83号\n三级甲等\n\nClass: treat-card-block-desc\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-sub\nID: \n文本内容: 心血管内科\n\nClass: treat-card-block-cards hospital\nID: \n文本内容: 中国医学科学院阜外医院\n北京市西城区北礼士路167号\n三级甲等\n复旦大学附属中山医院\n上海市枫林路180号\n三级甲等\n首都医科大学附属北京安贞医院\n北京市朝阳区安贞路2号\n三级甲等\n中国人民解放军北部战区总医院\n辽宁省沈阳市沈河区文化路83号\n三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 中国医学科学院阜外医院\n北京市西城区北礼士路167号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市西城区北礼士路167号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 复旦大学附属中山医院\n上海市枫林路180号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 上海市枫林路180号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 首都医科大学附属北京安贞医院\n北京市朝阳区安贞路2号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市朝阳区安贞路2号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 中国人民解放军北部战区总医院\n辽宁省沈阳市沈河区文化路83号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 辽宁省沈阳市沈河区文化路83号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: navigator\nID: \n文本内容: 简介"
+      }
+    ]
+  }
+}

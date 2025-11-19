@@ -1,0 +1,49 @@
+{
+  "disease_name": "宝宝总是掉睫毛",
+  "sections": {
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 内容\n\nClass: common-tag-content\nID: \n文本内容: 内容\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊\n\nClass: common-tag-content\nID: \n文本内容: 就诊\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 内容"
+      },
+      {
+        "question": "为什么宝宝总是掉睫毛？",
+        "answer": "人的眼睫毛和头发一样，有一定的生长周期，经过新陈代谢就会掉落。\n宝宝每天掉几根睫毛属于正常现象，和掉头发一样，有的睫毛还会掉进眼睛里。\n睫毛脱落后还可以再生，一般 2～3 个月就可以长到原来的长度。"
+      },
+      {
+        "question": "宝宝睫毛掉进了眼睛里，家长应该怎么办？",
+        "answer": "及时取出，避免刺激眼睛\n如果睫毛掉进了眼睛里，通常可以随着眼泪自行冲出，但有可能会擦伤角膜、刺激眼睛，造成流泪、眼睛分泌物增多等现象，建议家长最好还是帮宝宝取出。\n使用棉签或滴眼液\n家长先准备好消毒棉签，蘸一点凉开水将棉签湿润，避开黑眼珠，尽量在眼白的部位轻轻把睫毛沾取出来。\n也可以用生理盐水或托百士滴眼液帮宝宝冲洗眼睛，将睫毛冲洗出来。\n最好趁宝宝熟睡时操作\n婴儿的睫毛很细软，即便进入眼睛也不会对眼睛造成伤害，家长可以等宝宝睡着的时候再操作。"
+      },
+      {
+        "question": "宝宝总是掉睫毛，需要去医院处理吗？",
+        "answer": "宝宝掉睫毛大多是生理性的，不需要干预。\n但如果宝宝频繁掉睫毛，或伴有其他症状，比如睑缘红肿、眼分泌物多、怕光、流泪、眼睛痒（总会不由自主去揉眼睛）、哭闹不安等，就得到医院检查，排除睑缘炎、结膜炎、倒睫等问题。"
+      },
+      {
+        "question": "宝宝掉睫毛可以预防吗？怎么预防？",
+        "answer": "生理性的掉睫毛无需预防。\n预防疾病导致的掉睫毛，需要日常注意保持宝宝眼部清洁，注意手部卫生，及时治疗倒睫、睑缘炎、结膜炎等眼部疾病。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 为什么宝宝总是掉睫毛？",
+        "answer": "人的眼睫毛和头发一样，有一定的生长周期，经过新陈代谢就会掉落。\n宝宝每天掉几根睫毛属于正常现象，和掉头发一样，有的睫毛还会掉进眼睛里。\n睫毛脱落后还可以再生，一般 2～3 个月就可以长到原来的长度。"
+      },
+      {
+        "question": "宝宝睫毛掉进了眼睛里，家长应该怎么办？",
+        "answer": "及时取出，避免刺激眼睛\n如果睫毛掉进了眼睛里，通常可以随着眼泪自行冲出，但有可能会擦伤角膜、刺激眼睛，造成流泪、眼睛分泌物增多等现象，建议家长最好还是帮宝宝取出。\n使用棉签或滴眼液\n家长先准备好消毒棉签，蘸一点凉开水将棉签湿润，避开黑眼珠，尽量在眼白的部位轻轻把睫毛沾取出来。\n也可以用生理盐水或托百士滴眼液帮宝宝冲洗眼睛，将睫毛冲洗出来。\n最好趁宝宝熟睡时操作\n婴儿的睫毛很细软，即便进入眼睛也不会对眼睛造成伤害，家长可以等宝宝睡着的时候再操作。"
+      },
+      {
+        "question": "宝宝总是掉睫毛，需要去医院处理吗？",
+        "answer": "宝宝掉睫毛大多是生理性的，不需要干预。\n但如果宝宝频繁掉睫毛，或伴有其他症状，比如睑缘红肿、眼分泌物多、怕光、流泪、眼睛痒（总会不由自主去揉眼睛）、哭闹不安等，就得到医院检查，排除睑缘炎、结膜炎、倒睫等问题。"
+      },
+      {
+        "question": "宝宝掉睫毛可以预防吗？怎么预防？",
+        "answer": "生理性的掉睫毛无需预防。\n预防疾病导致的掉睫毛，需要日常注意保持宝宝眼部清洁，注意手部卫生，及时治疗倒睫、睑缘炎、结膜炎等眼部疾病。\n\nClass: treat-card\nID: \n文本内容: 就诊\n医生推荐\n查看更多\n鲍毓 主任医师\n浙江大学医学院附属儿童医院\n小儿内科\n5.00\n120月回答\n浙大博士，从事儿科临床工作20年，曾赴美国进修。擅长儿科常见病，如呼吸道感染、胃肠炎、消化不良、尿路感染、过敏性紫癜等。\n问医生 ¥199\n孙立群 主治医师\n吉林大学白求恩第一医院（吉林大学第一医院）\n小儿内科\n5.00\n136月回答\n年门诊量过万，经验丰富。擅长儿童常见病多发病诊治。注：咨询时请告知宝宝体重，已有的化验请上传以综合帮您分析宝宝病情。\n问医生 ¥69\n叶钦松 副主任医师\n宁波市妇女儿童医院\n小儿呼吸科\n5.00\n38月回答\n硕士，从业13年，擅长呼吸系统疾病。\n问医生 ¥89\n推荐科室\n眼科\n华中科技大学同济医学院附属同济医院\n主院区地址：湖北省武汉市解放大道1095号 光谷院区地址：武汉市东湖新技术开发区高新大道501号 中法新城院区地址：武汉市蔡甸区新天大道288号\n三级甲等\n首都儿科研究所附属儿童医院\n北京市朝阳区雅宝路2号\n三级甲等\n复旦大学附属儿科医院\n上海市万源路399号、第二执业点：医学院路130号\n三级甲等\n首都医科大学附属北京儿童医院\n北京市西城区南礼士路56号\n三级甲等\n\nClass: treat-card-title\nID: \n文本内容: 就诊\n\nClass: treat-card-block\nID: \n文本内容: 医生推荐\n查看更多\n鲍毓 主任医师\n浙江大学医学院附属儿童医院\n小儿内科\n5.00\n120月回答\n浙大博士，从事儿科临床工作20年，曾赴美国进修。擅长儿科常见病，如呼吸道感染、胃肠炎、消化不良、尿路感染、过敏性紫癜等。\n问医生 ¥199\n孙立群 主治医师\n吉林大学白求恩第一医院（吉林大学第一医院）\n小儿内科\n5.00\n136月回答\n年门诊量过万，经验丰富。擅长儿童常见病多发病诊治。注：咨询时请告知宝宝体重，已有的化验请上传以综合帮您分析宝宝病情。\n问医生 ¥69\n叶钦松 副主任医师\n宁波市妇女儿童医院\n小儿呼吸科\n5.00\n38月回答\n硕士，从业13年，擅长呼吸系统疾病。\n问医生 ¥89\n\nClass: treat-card-block-desc doctor\nID: \n文本内容: 医生推荐\n查看更多\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 医生推荐\n\nClass: treat-card-block-cards common\nID: \n文本内容: 鲍毓 主任医师\n浙江大学医学院附属儿童医院\n小儿内科\n5.00\n120月回答\n浙大博士，从事儿科临床工作20年，曾赴美国进修。擅长儿科常见病，如呼吸道感染、胃肠炎、消化不良、尿路感染、过敏性紫癜等。\n问医生 ¥199\n孙立群 主治医师\n吉林大学白求恩第一医院（吉林大学第一医院）\n小儿内科\n5.00\n136月回答\n年门诊量过万，经验丰富。擅长儿童常见病多发病诊治。注：咨询时请告知宝宝体重，已有的化验请上传以综合帮您分析宝宝病情。\n问医生 ¥69\n叶钦松 副主任医师\n宁波市妇女儿童医院\n小儿呼吸科\n5.00\n38月回答\n硕士，从业13年，擅长呼吸系统疾病。\n问医生 ¥89\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 鲍毓 主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 浙江大学医学院附属儿童医院\n\nClass: doctor-card-section\nID: \n文本内容: 小儿内科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n120月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 120月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 浙大博士，从事儿科临床工作20年，曾赴美国进修。擅长儿科常见病，如呼吸道感染、胃肠炎、消化不良、尿路感染、过敏性紫癜等。\n问医生 ¥199\n\nClass: doctor-card-desc\nID: \n文本内容: 浙大博士，从事儿科临床工作20年，曾赴美国进修。擅长儿科常见病，如呼吸道感染、胃肠炎、消化不良、尿路感染、过敏性紫癜等。\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 孙立群 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 吉林大学白求恩第一医院（吉林大学第一医院）\n\nClass: doctor-card-section\nID: \n文本内容: 小儿内科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n136月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 136月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 年门诊量过万，经验丰富。擅长儿童常见病多发病诊治。注：咨询时请告知宝宝体重，已有的化验请上传以综合帮您分析宝宝病情。\n问医生 ¥69\n\nClass: doctor-card-desc\nID: \n文本内容: 年门诊量过万，经验丰富。擅长儿童常见病多发病诊治。注：咨询时请告知宝宝体重，已有的化验请上传以综合帮您分析宝宝病情。\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 叶钦松 副主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 宁波市妇女儿童医院\n\nClass: doctor-card-section\nID: \n文本内容: 小儿呼吸科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n38月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 38月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 硕士，从业13年，擅长呼吸系统疾病。\n问医生 ¥89\n\nClass: doctor-card-desc\nID: \n文本内容: 硕士，从业13年，擅长呼吸系统疾病。\n\nClass: treat-card-block\nID: \n文本内容: 推荐科室\n眼科\n华中科技大学同济医学院附属同济医院\n主院区地址：湖北省武汉市解放大道1095号 光谷院区地址：武汉市东湖新技术开发区高新大道501号 中法新城院区地址：武汉市蔡甸区新天大道288号\n三级甲等\n首都儿科研究所附属儿童医院\n北京市朝阳区雅宝路2号\n三级甲等\n复旦大学附属儿科医院\n上海市万源路399号、第二执业点：医学院路130号\n三级甲等\n首都医科大学附属北京儿童医院\n北京市西城区南礼士路56号\n三级甲等\n\nClass: treat-card-block-desc\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-sub\nID: \n文本内容: 眼科\n\nClass: treat-card-block-cards hospital\nID: \n文本内容: 华中科技大学同济医学院附属同济医院\n主院区地址：湖北省武汉市解放大道1095号 光谷院区地址：武汉市东湖新技术开发区高新大道501号 中法新城院区地址：武汉市蔡甸区新天大道288号\n三级甲等\n首都儿科研究所附属儿童医院\n北京市朝阳区雅宝路2号\n三级甲等\n复旦大学附属儿科医院\n上海市万源路399号、第二执业点：医学院路130号\n三级甲等\n首都医科大学附属北京儿童医院\n北京市西城区南礼士路56号\n三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 华中科技大学同济医学院附属同济医院\n主院区地址：湖北省武汉市解放大道1095号 光谷院区地址：武汉市东湖新技术开发区高新大道501号 中法新城院区地址：武汉市蔡甸区新天大道288号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 主院区地址：湖北省武汉市解放大道1095号 光谷院区地址：武汉市东湖新技术开发区高新大道501号 中法新城院区地址：武汉市蔡甸区新天大道288号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 首都儿科研究所附属儿童医院\n北京市朝阳区雅宝路2号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市朝阳区雅宝路2号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 复旦大学附属儿科医院\n上海市万源路399号、第二执业点：医学院路130号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 上海市万源路399号、第二执业点：医学院路130号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 首都医科大学附属北京儿童医院\n北京市西城区南礼士路56号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市西城区南礼士路56号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: navigator\nID: \n文本内容: 内容"
+      }
+    ],
+    "就诊": [
+      {
+        "question": "Class: navigator-items-block",
+        "answer": "ID: \n文本内容: 内容\n\nClass: label common-text-link\nID: \n文本内容: 内容\n\nClass: navigator-items-block\nID: \n文本内容: 就诊\n\nClass: label common-text-link active\nID: \n文本内容: 就诊\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ]
+  }
+}

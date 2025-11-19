@@ -1,0 +1,139 @@
+{
+  "disease_name": "桡骨小头半脱位",
+  "sections": {
+    "简介": [
+      {
+        "question": "桡骨小头半脱位是什么意思？",
+        "answer": "桡骨小头半脱位最常见于幼儿，多是由用力牵拉前臂引起的。发生半脱位时，幼儿主要表现为不肯移动手肘。\n桡骨是位于前臂大拇指那一侧的长骨，桡骨小头是组成肘关节的一部分。\n2～3 岁的幼儿由于桡骨头比较小，在受外力牵拉时容易穿过韧带滑出关节，从而造成桡骨小头半脱位。\n桡骨小头半脱位常发生在成人牵着反抗的幼儿前臂向前走的情况下，或幼儿摔倒时成人拉住幼儿手腕的情况下。"
+      }
+    ],
+    "症状": [
+      {
+        "question": "桡骨小头半脱位会有哪些症状？",
+        "answer": "会有疼痛和压痛，刚发生脱位时幼儿会哭闹，随后可以平静下来。幼儿一般不能自己描述症状，所以只是表现为不愿活动手臂，手臂可能垂在身侧，也可能维持屈向身体的姿势。"
+      }
+    ],
+    "病因": [
+      {
+        "question": "桡骨小头半脱位是什么原因造成的？",
+        "answer": "桡骨小头半脱位主要在 5 岁以下的幼儿发生，因为他们的桡骨头发育不完善，韧带也不完善。\n脱位的发生主要与不正确的用力或者受力方式有关。当成人牵着反抗的幼儿前臂向前走，或幼儿摔倒时成人拉住幼儿手腕，或拉着幼儿的手腕向上提拉（特别是身体悬空），就很容易造成桡骨小头半脱位。"
+      }
+    ],
+    "诊断": [
+      {
+        "question": "桡骨小头半脱位拍 X 片能看出来吗？桡骨小头半脱位如何诊断？",
+        "answer": "拍片看不出桡骨小头半脱位，所以其诊断主要依靠：\n病史：幼儿手臂有被牵拉的病史。\n症状：肘部疼痛，幼儿不愿意活动前臂。\n查体：肘部外侧有压痛。"
+      }
+    ],
+    "治疗": [
+      {
+        "question": "桡骨小头半脱位怎么治疗？",
+        "answer": "一般采用手法复位即可。\n首先由家长抱扶，受伤的上肢朝向医生，医生一手握住患肢的手腕使其向前稍旋转，另一手握住患肢的肘上部稍加用力以进行对抗牵拉，同时将前臂向后稍加旋转。\n是否复位成功，主要依靠医生的感觉，可听到或感觉到弹响，然后肘关节的旋转和屈伸恢复正常，表明复位成功。如果不成功，最后一步改为将前臂旋前。\n复位后，不需要进行石膏固定或者其他固定，因为它仅仅是半脱位。"
+      },
+      {
+        "question": "桡骨小头半脱位复位要打麻醉吗？",
+        "answer": "因为手法比较简单，加上小孩子肌肉并不发达，所以比较容易复位，一般不需要麻醉，幼儿仅经历几秒钟的疼痛。其实麻醉也需要打针，要承受打针的痛苦。"
+      }
+    ],
+    "生活": [
+      {
+        "question": "桡骨小头半脱位复位后要注意什么？",
+        "answer": "复位后，幼儿 10～20 分钟后即可自由活动肘关节。如果没法自由活动，应该进行肘关节 X 线检查，评估有无其他异常情况。\n如果幼儿疼痛或手臂不能活动持续时间 > 24 小时，要高度怀疑复位不完全或有隐性的骨折，应及时进一步检查。"
+      },
+      {
+        "question": "桡骨小头半脱位会复发吗？",
+        "answer": "如果不注意，有可能会复发。有 20%～40% 的幼儿会再次发生脱位。"
+      }
+    ],
+    "预防": [
+      {
+        "question": "桡骨小头半脱位如何预防？",
+        "answer": "不要强迫拉孩子往前走。\n平时牵拉（提）小儿手部时，应同时牵拉衣袖。\n防止幼儿跌倒。"
+      }
+    ],
+    "就诊": [
+      {
+        "question": "Class: navigator-items-block",
+        "answer": "ID: \n文本内容: 简介\n\nClass: label common-text-link\nID: \n文本内容: 简介\n\nClass: navigator-items-block\nID: \n文本内容: 症状\n\nClass: label common-text-link\nID: \n文本内容: 症状\n\nClass: navigator-items-block\nID: \n文本内容: 病因\n\nClass: label common-text-link\nID: \n文本内容: 病因\n\nClass: navigator-items-block\nID: \n文本内容: 诊断\n\nClass: label common-text-link\nID: \n文本内容: 诊断\n\nClass: navigator-items-block\nID: \n文本内容: 治疗\n\nClass: label common-text-link\nID: \n文本内容: 治疗\n\nClass: navigator-items-block\nID: \n文本内容: 生活\n\nClass: label common-text-link\nID: \n文本内容: 生活\n\nClass: navigator-items-block\nID: \n文本内容: 预防\n\nClass: label common-text-link\nID: \n文本内容: 预防\n\nClass: navigator-items-block\nID: \n文本内容: 就诊\n\nClass: label common-text-link\nID: \n文本内容: 就诊\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ],
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 简介\n\nClass: common-tag-content\nID: \n文本内容: 简介\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 症状\n\nClass: common-tag-content\nID: \n文本内容: 症状\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 病因\n\nClass: common-tag-content\nID: \n文本内容: 病因\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 诊断\n\nClass: common-tag-content\nID: \n文本内容: 诊断\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 治疗\n\nClass: common-tag-content\nID: \n文本内容: 治疗\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 生活\n\nClass: common-tag-content\nID: \n文本内容: 生活\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 预防\n\nClass: common-tag-content\nID: \n文本内容: 预防\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊\n\nClass: common-tag-content\nID: \n文本内容: 就诊\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 简介"
+      },
+      {
+        "question": "桡骨小头半脱位是什么意思？",
+        "answer": "桡骨小头半脱位最常见于幼儿，多是由用力牵拉前臂引起的。发生半脱位时，幼儿主要表现为不肯移动手肘。\n桡骨是位于前臂大拇指那一侧的长骨，桡骨小头是组成肘关节的一部分。\n2～3 岁的幼儿由于桡骨头比较小，在受外力牵拉时容易穿过韧带滑出关节，从而造成桡骨小头半脱位。\n桡骨小头半脱位常发生在成人牵着反抗的幼儿前臂向前走的情况下，或幼儿摔倒时成人拉住幼儿手腕的情况下。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 桡骨小头半脱位是什么意思？",
+        "answer": "桡骨小头半脱位最常见于幼儿，多是由用力牵拉前臂引起的。发生半脱位时，幼儿主要表现为不肯移动手肘。\n桡骨是位于前臂大拇指那一侧的长骨，桡骨小头是组成肘关节的一部分。\n2～3 岁的幼儿由于桡骨头比较小，在受外力牵拉时容易穿过韧带滑出关节，从而造成桡骨小头半脱位。\n桡骨小头半脱位常发生在成人牵着反抗的幼儿前臂向前走的情况下，或幼儿摔倒时成人拉住幼儿手腕的情况下。\n\nClass: disease-detail-card\nID: \n文本内容: 症状"
+      },
+      {
+        "question": "桡骨小头半脱位会有哪些症状？",
+        "answer": "会有疼痛和压痛，刚发生脱位时幼儿会哭闹，随后可以平静下来。幼儿一般不能自己描述症状，所以只是表现为不愿活动手臂，手臂可能垂在身侧，也可能维持屈向身体的姿势。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 桡骨小头半脱位会有哪些症状？",
+        "answer": "会有疼痛和压痛，刚发生脱位时幼儿会哭闹，随后可以平静下来。幼儿一般不能自己描述症状，所以只是表现为不愿活动手臂，手臂可能垂在身侧，也可能维持屈向身体的姿势。\n\nClass: disease-detail-card\nID: \n文本内容: 病因"
+      },
+      {
+        "question": "桡骨小头半脱位是什么原因造成的？",
+        "answer": "桡骨小头半脱位主要在 5 岁以下的幼儿发生，因为他们的桡骨头发育不完善，韧带也不完善。\n脱位的发生主要与不正确的用力或者受力方式有关。当成人牵着反抗的幼儿前臂向前走，或幼儿摔倒时成人拉住幼儿手腕，或拉着幼儿的手腕向上提拉（特别是身体悬空），就很容易造成桡骨小头半脱位。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 桡骨小头半脱位是什么原因造成的？",
+        "answer": "桡骨小头半脱位主要在 5 岁以下的幼儿发生，因为他们的桡骨头发育不完善，韧带也不完善。\n脱位的发生主要与不正确的用力或者受力方式有关。当成人牵着反抗的幼儿前臂向前走，或幼儿摔倒时成人拉住幼儿手腕，或拉着幼儿的手腕向上提拉（特别是身体悬空），就很容易造成桡骨小头半脱位。\n\nClass: disease-detail-card\nID: \n文本内容: 诊断"
+      },
+      {
+        "question": "桡骨小头半脱位拍 X 片能看出来吗？桡骨小头半脱位如何诊断？",
+        "answer": "拍片看不出桡骨小头半脱位，所以其诊断主要依靠：\n病史：幼儿手臂有被牵拉的病史。\n症状：肘部疼痛，幼儿不愿意活动前臂。\n查体：肘部外侧有压痛。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 桡骨小头半脱位拍 X 片能看出来吗？桡骨小头半脱位如何诊断？",
+        "answer": "拍片看不出桡骨小头半脱位，所以其诊断主要依靠：\n病史：幼儿手臂有被牵拉的病史。\n症状：肘部疼痛，幼儿不愿意活动前臂。\n查体：肘部外侧有压痛。\n\nClass: disease-detail-card\nID: \n文本内容: 治疗"
+      },
+      {
+        "question": "桡骨小头半脱位怎么治疗？",
+        "answer": "一般采用手法复位即可。\n首先由家长抱扶，受伤的上肢朝向医生，医生一手握住患肢的手腕使其向前稍旋转，另一手握住患肢的肘上部稍加用力以进行对抗牵拉，同时将前臂向后稍加旋转。\n是否复位成功，主要依靠医生的感觉，可听到或感觉到弹响，然后肘关节的旋转和屈伸恢复正常，表明复位成功。如果不成功，最后一步改为将前臂旋前。\n复位后，不需要进行石膏固定或者其他固定，因为它仅仅是半脱位。"
+      },
+      {
+        "question": "桡骨小头半脱位复位要打麻醉吗？",
+        "answer": "因为手法比较简单，加上小孩子肌肉并不发达，所以比较容易复位，一般不需要麻醉，幼儿仅经历几秒钟的疼痛。其实麻醉也需要打针，要承受打针的痛苦。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 桡骨小头半脱位怎么治疗？",
+        "answer": "一般采用手法复位即可。\n首先由家长抱扶，受伤的上肢朝向医生，医生一手握住患肢的手腕使其向前稍旋转，另一手握住患肢的肘上部稍加用力以进行对抗牵拉，同时将前臂向后稍加旋转。\n是否复位成功，主要依靠医生的感觉，可听到或感觉到弹响，然后肘关节的旋转和屈伸恢复正常，表明复位成功。如果不成功，最后一步改为将前臂旋前。\n复位后，不需要进行石膏固定或者其他固定，因为它仅仅是半脱位。"
+      },
+      {
+        "question": "桡骨小头半脱位复位要打麻醉吗？",
+        "answer": "因为手法比较简单，加上小孩子肌肉并不发达，所以比较容易复位，一般不需要麻醉，幼儿仅经历几秒钟的疼痛。其实麻醉也需要打针，要承受打针的痛苦。\n\nClass: disease-detail-card\nID: \n文本内容: 生活"
+      },
+      {
+        "question": "桡骨小头半脱位复位后要注意什么？",
+        "answer": "复位后，幼儿 10～20 分钟后即可自由活动肘关节。如果没法自由活动，应该进行肘关节 X 线检查，评估有无其他异常情况。\n如果幼儿疼痛或手臂不能活动持续时间 > 24 小时，要高度怀疑复位不完全或有隐性的骨折，应及时进一步检查。"
+      },
+      {
+        "question": "桡骨小头半脱位会复发吗？",
+        "answer": "如果不注意，有可能会复发。有 20%～40% 的幼儿会再次发生脱位。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 桡骨小头半脱位复位后要注意什么？",
+        "answer": "复位后，幼儿 10～20 分钟后即可自由活动肘关节。如果没法自由活动，应该进行肘关节 X 线检查，评估有无其他异常情况。\n如果幼儿疼痛或手臂不能活动持续时间 > 24 小时，要高度怀疑复位不完全或有隐性的骨折，应及时进一步检查。"
+      },
+      {
+        "question": "桡骨小头半脱位会复发吗？",
+        "answer": "如果不注意，有可能会复发。有 20%～40% 的幼儿会再次发生脱位。\n\nClass: disease-detail-card\nID: \n文本内容: 预防"
+      },
+      {
+        "question": "桡骨小头半脱位如何预防？",
+        "answer": "不要强迫拉孩子往前走。\n平时牵拉（提）小儿手部时，应同时牵拉衣袖。\n防止幼儿跌倒。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 桡骨小头半脱位如何预防？",
+        "answer": "不要强迫拉孩子往前走。\n平时牵拉（提）小儿手部时，应同时牵拉衣袖。\n防止幼儿跌倒。\n\nClass: treat-card\nID: \n文本内容: 就诊\n医生推荐\n查看更多\n陈康 主治医师\n上海市第六人民医院\n康复科\n4.92\n37月回答\n擅长骨关节疾病的术前术后康复治疗，尤其是韧带重建、半月板损伤、肩袖损伤等的术后个性化康复。熟练掌握颈肩腰腿痛的康复诊疗，制定个性化预防和康复方案\n问医生 ¥59\n盖景颖 副主任医师\n湖南省第二人民医院\n脊柱外科\n5.00\n17月回答\n湘雅医学院毕业，硕士，具有扎实的理论基础和10年临床经验，熟练掌握脊柱外科常见病和多发病的诊治。\n问医生 ¥39\n步子恒 主治医师\n上海长海医院\n关节骨科\n4.93\n9月回答\n擅长膝关节骨关节炎，髋关节骨关节炎，股骨头坏死早期治疗，运动损伤（半月板损伤，交叉韧带损伤，肩袖损伤，冻结肩等）\n问医生 ¥49\n推荐科室\n骨科\n北京大学第三医院\n北京市海淀区花园北路49号\n三级甲等\n复旦大学附属华山医院\n上海市乌鲁木齐中路12号、华山路433号、吴中东路518号、浦东新区红枫路525号、闵行区金光路958号、江苏路796号、宝山区陆翔路108号、同望路55号\n三级甲等\n北京积水潭医院\n北京积水潭医院新街口院区地址：西城区新街口东街31号 北京积水潭医院回龙观院区地址：昌平区回龙观镇回南北路68号\n三级甲等\n四川大学华西医院\n四川省成都市武侯区国学巷37号\n三级甲等\n\nClass: treat-card-title\nID: \n文本内容: 就诊\n\nClass: treat-card-block\nID: \n文本内容: 医生推荐\n查看更多\n陈康 主治医师\n上海市第六人民医院\n康复科\n4.92\n37月回答\n擅长骨关节疾病的术前术后康复治疗，尤其是韧带重建、半月板损伤、肩袖损伤等的术后个性化康复。熟练掌握颈肩腰腿痛的康复诊疗，制定个性化预防和康复方案\n问医生 ¥59\n盖景颖 副主任医师\n湖南省第二人民医院\n脊柱外科\n5.00\n17月回答\n湘雅医学院毕业，硕士，具有扎实的理论基础和10年临床经验，熟练掌握脊柱外科常见病和多发病的诊治。\n问医生 ¥39\n步子恒 主治医师\n上海长海医院\n关节骨科\n4.93\n9月回答\n擅长膝关节骨关节炎，髋关节骨关节炎，股骨头坏死早期治疗，运动损伤（半月板损伤，交叉韧带损伤，肩袖损伤，冻结肩等）\n问医生 ¥49\n\nClass: treat-card-block-desc doctor\nID: \n文本内容: 医生推荐\n查看更多\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 医生推荐\n\nClass: treat-card-block-cards common\nID: \n文本内容: 陈康 主治医师\n上海市第六人民医院\n康复科\n4.92\n37月回答\n擅长骨关节疾病的术前术后康复治疗，尤其是韧带重建、半月板损伤、肩袖损伤等的术后个性化康复。熟练掌握颈肩腰腿痛的康复诊疗，制定个性化预防和康复方案\n问医生 ¥59\n盖景颖 副主任医师\n湖南省第二人民医院\n脊柱外科\n5.00\n17月回答\n湘雅医学院毕业，硕士，具有扎实的理论基础和10年临床经验，熟练掌握脊柱外科常见病和多发病的诊治。\n问医生 ¥39\n步子恒 主治医师\n上海长海医院\n关节骨科\n4.93\n9月回答\n擅长膝关节骨关节炎，髋关节骨关节炎，股骨头坏死早期治疗，运动损伤（半月板损伤，交叉韧带损伤，肩袖损伤，冻结肩等）\n问医生 ¥49\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 陈康 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 上海市第六人民医院\n\nClass: doctor-card-section\nID: \n文本内容: 康复科\n\nClass: doctor-card-data\nID: \n文本内容: 4.92\n37月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 4.92\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 4.92\n\nClass: doctor-card-data-reply\nID: \n文本内容: 37月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 擅长骨关节疾病的术前术后康复治疗，尤其是韧带重建、半月板损伤、肩袖损伤等的术后个性化康复。熟练掌握颈肩腰腿痛的康复诊疗，制定个性化预防和康复方案\n问医生 ¥59\n\nClass: doctor-card-desc\nID: \n文本内容: 擅长骨关节疾病的术前术后康复治疗，尤其是韧带重建、半月板损伤、肩袖损伤等的术后个性化康复。熟练掌握颈肩腰腿痛的康复诊疗，制定个性化预防和康复方案\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 盖景颖 副主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 湖南省第二人民医院\n\nClass: doctor-card-section\nID: \n文本内容: 脊柱外科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n17月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 17月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 湘雅医学院毕业，硕士，具有扎实的理论基础和10年临床经验，熟练掌握脊柱外科常见病和多发病的诊治。\n问医生 ¥39\n\nClass: doctor-card-desc\nID: \n文本内容: 湘雅医学院毕业，硕士，具有扎实的理论基础和10年临床经验，熟练掌握脊柱外科常见病和多发病的诊治。\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 步子恒 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 上海长海医院\n\nClass: doctor-card-section\nID: \n文本内容: 关节骨科\n\nClass: doctor-card-data\nID: \n文本内容: 4.93\n9月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 4.93\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 4.93\n\nClass: doctor-card-data-reply\nID: \n文本内容: 9月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 擅长膝关节骨关节炎，髋关节骨关节炎，股骨头坏死早期治疗，运动损伤（半月板损伤，交叉韧带损伤，肩袖损伤，冻结肩等）\n问医生 ¥49\n\nClass: doctor-card-desc\nID: \n文本内容: 擅长膝关节骨关节炎，髋关节骨关节炎，股骨头坏死早期治疗，运动损伤（半月板损伤，交叉韧带损伤，肩袖损伤，冻结肩等）\n\nClass: treat-card-block\nID: \n文本内容: 推荐科室\n骨科\n北京大学第三医院\n北京市海淀区花园北路49号\n三级甲等\n复旦大学附属华山医院\n上海市乌鲁木齐中路12号、华山路433号、吴中东路518号、浦东新区红枫路525号、闵行区金光路958号、江苏路796号、宝山区陆翔路108号、同望路55号\n三级甲等\n北京积水潭医院\n北京积水潭医院新街口院区地址：西城区新街口东街31号 北京积水潭医院回龙观院区地址：昌平区回龙观镇回南北路68号\n三级甲等\n四川大学华西医院\n四川省成都市武侯区国学巷37号\n三级甲等\n\nClass: treat-card-block-desc\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-sub\nID: \n文本内容: 骨科\n\nClass: treat-card-block-cards hospital\nID: \n文本内容: 北京大学第三医院\n北京市海淀区花园北路49号\n三级甲等\n复旦大学附属华山医院\n上海市乌鲁木齐中路12号、华山路433号、吴中东路518号、浦东新区红枫路525号、闵行区金光路958号、江苏路796号、宝山区陆翔路108号、同望路55号\n三级甲等\n北京积水潭医院\n北京积水潭医院新街口院区地址：西城区新街口东街31号 北京积水潭医院回龙观院区地址：昌平区回龙观镇回南北路68号\n三级甲等\n四川大学华西医院\n四川省成都市武侯区国学巷37号\n三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 北京大学第三医院\n北京市海淀区花园北路49号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市海淀区花园北路49号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 复旦大学附属华山医院\n上海市乌鲁木齐中路12号、华山路433号、吴中东路518号、浦东新区红枫路525号、闵行区金光路958号、江苏路796号、宝山区陆翔路108号、同望路55号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 上海市乌鲁木齐中路12号、华山路433号、吴中东路518号、浦东新区红枫路525号、闵行区金光路958号、江苏路796号、宝山区陆翔路108号、同望路55号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 北京积水潭医院\n北京积水潭医院新街口院区地址：西城区新街口东街31号 北京积水潭医院回龙观院区地址：昌平区回龙观镇回南北路68号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京积水潭医院新街口院区地址：西城区新街口东街31号 北京积水潭医院回龙观院区地址：昌平区回龙观镇回南北路68号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 四川大学华西医院\n四川省成都市武侯区国学巷37号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 四川省成都市武侯区国学巷37号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: navigator\nID: \n文本内容: 简介"
+      }
+    ]
+  }
+}

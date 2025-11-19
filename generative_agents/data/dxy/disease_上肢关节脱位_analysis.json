@@ -1,0 +1,223 @@
+{
+  "disease_name": "上肢关节脱位",
+  "sections": {
+    "简介": [
+      {
+        "question": "上肢关节包括哪些？",
+        "answer": "肩锁关节、肩关节、肘关节、腕关节、下尺桡关节、手部关节（近侧指间关节、远侧指间关节、掌指关节、腕掌关节）。"
+      }
+    ],
+    "症状": [
+      {
+        "question": "上肢关节脱位（脱臼）会有哪些症状和表现？",
+        "answer": "也就是老百姓口中的脱臼，是指暴力作用使得关节发生了错位，不能产生正常的运动。同时，组成关节的关节囊、韧带、周围的肌肉等软组织也有损伤，关节周围肿胀，可有血肿。以肩、肘、下颌最易发生脱位。"
+      },
+      {
+        "question": "上肢关节脱位在哪个关节最常见？",
+        "answer": "上肢关节脱位中，肘关节脱位最常见，肩关节脱位次之，其次是肩锁关节脱位。在小孩当中，肘关节的桡骨小头半脱位也较多见。腕关节脱位较少见，常需要较大暴力才可导致，也常合并骨折。"
+      },
+      {
+        "question": "上肢关节脱位中可能发展为习惯性脱位的关节是哪些？",
+        "answer": "主要是肘关节和肩关节，所以这两个关节脱位以后需要按照医生制定的方案严格进行治疗。"
+      }
+    ],
+    "病因": [
+      {
+        "question": "上肢关节脱位中肘关节脱位的常见原因是什么？",
+        "answer": "常见原因是当上肢伸直并外展时，受到重物的袭击。"
+      },
+      {
+        "question": "上肢关节脱位中肩关节脱位的常见原因是什么？",
+        "answer": "肩关节活动范围很广，是身体中活动度最大的关节。但是它的稳定性又较差，因为关节盂（窝）比较浅，不能完全包绕肱骨头（球）。这种解剖结构造成肩关节很容易脱位。"
+      },
+      {
+        "question": "上肢关节脱位中肩锁关节脱位的常见原因是什么？",
+        "answer": "摔倒时，肩部外侧触地受伤，或手臂撑地受伤。"
+      },
+      {
+        "question": "上肢关节脱位中桡骨小头半脱位的常见原因是什么？",
+        "answer": "因为幼儿的桡骨头发育不完善，韧带也不完善。\n脱位的发生主要与不正确的用力或者受力方式有关。当成人牵着反抗的幼儿前臂向前走，或幼儿摔倒时成人拉住幼儿手腕，或拉着幼儿的手腕向上提拉（特别是身体悬空），就很容易造成桡骨小头半脱位。"
+      },
+      {
+        "question": "上肢关节脱位中的习惯性上肢关节脱位会遗传吗？",
+        "answer": "不会遗传，这是后天形成。习惯性脱位是因为关节周围的韧带或者肌肉松弛导致的，不会遗传给下一代。"
+      }
+    ],
+    "诊断": [
+      {
+        "question": "上肢关节脱位应该看什么科？",
+        "answer": "一般来说，看骨科。如果是腕关节脱位，或者手指关节的脱位，也可以看手外科。有些医院这两个科是独立的，有些是一起的。"
+      },
+      {
+        "question": "上肢关节脱位一般如何诊断？",
+        "answer": "一般根据病史和体征即可诊断，有些情况下医生还会建议进行 X 线检查以证实脱位，以及有没有并发骨折。"
+      }
+    ],
+    "治疗": [
+      {
+        "question": "上肢关节脱位主要有哪些治疗手段？",
+        "answer": "保守治疗：主要是手法复位、固定。疼痛明显时可服用止痛药。\n手术治疗：有些情况下需要手术治疗。"
+      },
+      {
+        "question": "上肢关节脱位治好后需要复查吗？",
+        "answer": "需要，原因如下：\n医生要根据患者的情况指导进行功能锻炼。\n医生要监督患者进行规范、到位的锻炼。\n医生需要查看患者有无肿胀，手指的感觉和运动，以排除其他严重并发症。\n一般一周复查一次，或者隔一周复查一次，复查一个月即可。"
+      },
+      {
+        "question": "上肢关节脱位治好后会有后遗症吗？",
+        "answer": "上指关节脱位在治疗后一般不会有后遗症。但是关节脱位时有可能会有并发症，在脱位过程中可能还并发周围肌腱和韧带的损伤。如果并发了肌腱损伤，则会经常关节疼痛。如果并发了神经损伤，有相应区域的麻木无力。"
+      }
+    ],
+    "生活": [
+      {
+        "question": "上肢关节脱位患者生活上要注意什么？",
+        "answer": "具体注意事项见各种脱位。"
+      }
+    ],
+    "预防": [
+      {
+        "question": "上肢关节脱位平时如何预防？",
+        "answer": "运动前做好热身。\n防跌倒。\n不要强迫拉孩子往前走，平时牵拉（提）小儿手部时，应同时牵拉衣袖。"
+      }
+    ],
+    "就诊": [
+      {
+        "question": "Class: navigator-items-block",
+        "answer": "ID: \n文本内容: 简介\n\nClass: label common-text-link\nID: \n文本内容: 简介\n\nClass: navigator-items-block\nID: \n文本内容: 症状\n\nClass: label common-text-link\nID: \n文本内容: 症状\n\nClass: navigator-items-block\nID: \n文本内容: 病因\n\nClass: label common-text-link\nID: \n文本内容: 病因\n\nClass: navigator-items-block\nID: \n文本内容: 诊断\n\nClass: label common-text-link\nID: \n文本内容: 诊断\n\nClass: navigator-items-block\nID: \n文本内容: 治疗\n\nClass: label common-text-link\nID: \n文本内容: 治疗\n\nClass: navigator-items-block\nID: \n文本内容: 生活\n\nClass: label common-text-link\nID: \n文本内容: 生活\n\nClass: navigator-items-block\nID: \n文本内容: 预防\n\nClass: label common-text-link\nID: \n文本内容: 预防\n\nClass: navigator-items-block\nID: \n文本内容: 就诊\n\nClass: label common-text-link active\nID: \n文本内容: 就诊\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ],
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 简介\n\nClass: common-tag-content\nID: \n文本内容: 简介\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 症状\n\nClass: common-tag-content\nID: \n文本内容: 症状\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 病因\n\nClass: common-tag-content\nID: \n文本内容: 病因\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 诊断\n\nClass: common-tag-content\nID: \n文本内容: 诊断\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 治疗\n\nClass: common-tag-content\nID: \n文本内容: 治疗\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 生活\n\nClass: common-tag-content\nID: \n文本内容: 生活\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 预防\n\nClass: common-tag-content\nID: \n文本内容: 预防\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊\n\nClass: common-tag-content\nID: \n文本内容: 就诊\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 简介"
+      },
+      {
+        "question": "上肢关节包括哪些？",
+        "answer": "肩锁关节、肩关节、肘关节、腕关节、下尺桡关节、手部关节（近侧指间关节、远侧指间关节、掌指关节、腕掌关节）。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 上肢关节包括哪些？",
+        "answer": "肩锁关节、肩关节、肘关节、腕关节、下尺桡关节、手部关节（近侧指间关节、远侧指间关节、掌指关节、腕掌关节）。\n\nClass: disease-detail-card\nID: \n文本内容: 症状"
+      },
+      {
+        "question": "上肢关节脱位（脱臼）会有哪些症状和表现？",
+        "answer": "也就是老百姓口中的脱臼，是指暴力作用使得关节发生了错位，不能产生正常的运动。同时，组成关节的关节囊、韧带、周围的肌肉等软组织也有损伤，关节周围肿胀，可有血肿。以肩、肘、下颌最易发生脱位。"
+      },
+      {
+        "question": "上肢关节脱位在哪个关节最常见？",
+        "answer": "上肢关节脱位中，肘关节脱位最常见，肩关节脱位次之，其次是肩锁关节脱位。在小孩当中，肘关节的桡骨小头半脱位也较多见。腕关节脱位较少见，常需要较大暴力才可导致，也常合并骨折。"
+      },
+      {
+        "question": "上肢关节脱位中可能发展为习惯性脱位的关节是哪些？",
+        "answer": "主要是肘关节和肩关节，所以这两个关节脱位以后需要按照医生制定的方案严格进行治疗。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 上肢关节脱位（脱臼）会有哪些症状和表现？",
+        "answer": "也就是老百姓口中的脱臼，是指暴力作用使得关节发生了错位，不能产生正常的运动。同时，组成关节的关节囊、韧带、周围的肌肉等软组织也有损伤，关节周围肿胀，可有血肿。以肩、肘、下颌最易发生脱位。"
+      },
+      {
+        "question": "上肢关节脱位在哪个关节最常见？",
+        "answer": "上肢关节脱位中，肘关节脱位最常见，肩关节脱位次之，其次是肩锁关节脱位。在小孩当中，肘关节的桡骨小头半脱位也较多见。腕关节脱位较少见，常需要较大暴力才可导致，也常合并骨折。"
+      },
+      {
+        "question": "上肢关节脱位中可能发展为习惯性脱位的关节是哪些？",
+        "answer": "主要是肘关节和肩关节，所以这两个关节脱位以后需要按照医生制定的方案严格进行治疗。\n\nClass: disease-detail-card\nID: \n文本内容: 病因"
+      },
+      {
+        "question": "上肢关节脱位中肘关节脱位的常见原因是什么？",
+        "answer": "常见原因是当上肢伸直并外展时，受到重物的袭击。"
+      },
+      {
+        "question": "上肢关节脱位中肩关节脱位的常见原因是什么？",
+        "answer": "肩关节活动范围很广，是身体中活动度最大的关节。但是它的稳定性又较差，因为关节盂（窝）比较浅，不能完全包绕肱骨头（球）。这种解剖结构造成肩关节很容易脱位。"
+      },
+      {
+        "question": "上肢关节脱位中肩锁关节脱位的常见原因是什么？",
+        "answer": "摔倒时，肩部外侧触地受伤，或手臂撑地受伤。"
+      },
+      {
+        "question": "上肢关节脱位中桡骨小头半脱位的常见原因是什么？",
+        "answer": "因为幼儿的桡骨头发育不完善，韧带也不完善。\n脱位的发生主要与不正确的用力或者受力方式有关。当成人牵着反抗的幼儿前臂向前走，或幼儿摔倒时成人拉住幼儿手腕，或拉着幼儿的手腕向上提拉（特别是身体悬空），就很容易造成桡骨小头半脱位。"
+      },
+      {
+        "question": "上肢关节脱位中的习惯性上肢关节脱位会遗传吗？",
+        "answer": "不会遗传，这是后天形成。习惯性脱位是因为关节周围的韧带或者肌肉松弛导致的，不会遗传给下一代。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 上肢关节脱位中肘关节脱位的常见原因是什么？",
+        "answer": "常见原因是当上肢伸直并外展时，受到重物的袭击。"
+      },
+      {
+        "question": "上肢关节脱位中肩关节脱位的常见原因是什么？",
+        "answer": "肩关节活动范围很广，是身体中活动度最大的关节。但是它的稳定性又较差，因为关节盂（窝）比较浅，不能完全包绕肱骨头（球）。这种解剖结构造成肩关节很容易脱位。"
+      },
+      {
+        "question": "上肢关节脱位中肩锁关节脱位的常见原因是什么？",
+        "answer": "摔倒时，肩部外侧触地受伤，或手臂撑地受伤。"
+      },
+      {
+        "question": "上肢关节脱位中桡骨小头半脱位的常见原因是什么？",
+        "answer": "因为幼儿的桡骨头发育不完善，韧带也不完善。\n脱位的发生主要与不正确的用力或者受力方式有关。当成人牵着反抗的幼儿前臂向前走，或幼儿摔倒时成人拉住幼儿手腕，或拉着幼儿的手腕向上提拉（特别是身体悬空），就很容易造成桡骨小头半脱位。"
+      },
+      {
+        "question": "上肢关节脱位中的习惯性上肢关节脱位会遗传吗？",
+        "answer": "不会遗传，这是后天形成。习惯性脱位是因为关节周围的韧带或者肌肉松弛导致的，不会遗传给下一代。\n\nClass: disease-detail-card\nID: \n文本内容: 诊断"
+      },
+      {
+        "question": "上肢关节脱位应该看什么科？",
+        "answer": "一般来说，看骨科。如果是腕关节脱位，或者手指关节的脱位，也可以看手外科。有些医院这两个科是独立的，有些是一起的。"
+      },
+      {
+        "question": "上肢关节脱位一般如何诊断？",
+        "answer": "一般根据病史和体征即可诊断，有些情况下医生还会建议进行 X 线检查以证实脱位，以及有没有并发骨折。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 上肢关节脱位应该看什么科？",
+        "answer": "一般来说，看骨科。如果是腕关节脱位，或者手指关节的脱位，也可以看手外科。有些医院这两个科是独立的，有些是一起的。"
+      },
+      {
+        "question": "上肢关节脱位一般如何诊断？",
+        "answer": "一般根据病史和体征即可诊断，有些情况下医生还会建议进行 X 线检查以证实脱位，以及有没有并发骨折。\n\nClass: disease-detail-card\nID: \n文本内容: 治疗"
+      },
+      {
+        "question": "上肢关节脱位主要有哪些治疗手段？",
+        "answer": "保守治疗：主要是手法复位、固定。疼痛明显时可服用止痛药。\n手术治疗：有些情况下需要手术治疗。"
+      },
+      {
+        "question": "上肢关节脱位治好后需要复查吗？",
+        "answer": "需要，原因如下：\n医生要根据患者的情况指导进行功能锻炼。\n医生要监督患者进行规范、到位的锻炼。\n医生需要查看患者有无肿胀，手指的感觉和运动，以排除其他严重并发症。\n一般一周复查一次，或者隔一周复查一次，复查一个月即可。"
+      },
+      {
+        "question": "上肢关节脱位治好后会有后遗症吗？",
+        "answer": "上指关节脱位在治疗后一般不会有后遗症。但是关节脱位时有可能会有并发症，在脱位过程中可能还并发周围肌腱和韧带的损伤。如果并发了肌腱损伤，则会经常关节疼痛。如果并发了神经损伤，有相应区域的麻木无力。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 上肢关节脱位主要有哪些治疗手段？",
+        "answer": "保守治疗：主要是手法复位、固定。疼痛明显时可服用止痛药。\n手术治疗：有些情况下需要手术治疗。"
+      },
+      {
+        "question": "上肢关节脱位治好后需要复查吗？",
+        "answer": "需要，原因如下：\n医生要根据患者的情况指导进行功能锻炼。\n医生要监督患者进行规范、到位的锻炼。\n医生需要查看患者有无肿胀，手指的感觉和运动，以排除其他严重并发症。\n一般一周复查一次，或者隔一周复查一次，复查一个月即可。"
+      },
+      {
+        "question": "上肢关节脱位治好后会有后遗症吗？",
+        "answer": "上指关节脱位在治疗后一般不会有后遗症。但是关节脱位时有可能会有并发症，在脱位过程中可能还并发周围肌腱和韧带的损伤。如果并发了肌腱损伤，则会经常关节疼痛。如果并发了神经损伤，有相应区域的麻木无力。\n\nClass: disease-detail-card\nID: \n文本内容: 生活"
+      },
+      {
+        "question": "上肢关节脱位患者生活上要注意什么？",
+        "answer": "具体注意事项见各种脱位。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 上肢关节脱位患者生活上要注意什么？",
+        "answer": "具体注意事项见各种脱位。\n\nClass: disease-detail-card\nID: \n文本内容: 预防"
+      },
+      {
+        "question": "上肢关节脱位平时如何预防？",
+        "answer": "运动前做好热身。\n防跌倒。\n不要强迫拉孩子往前走，平时牵拉（提）小儿手部时，应同时牵拉衣袖。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 上肢关节脱位平时如何预防？",
+        "answer": "运动前做好热身。\n防跌倒。\n不要强迫拉孩子往前走，平时牵拉（提）小儿手部时，应同时牵拉衣袖。\n\nClass: treat-card\nID: \n文本内容: 就诊\n医生推荐\n查看更多\n陈康 主治医师\n上海市第六人民医院\n康复科\n4.92\n37月回答\n擅长骨关节疾病的术前术后康复治疗，尤其是韧带重建、半月板损伤、肩袖损伤等的术后个性化康复。熟练掌握颈肩腰腿痛的康复诊疗，制定个性化预防和康复方案\n问医生 ¥59\n盖景颖 副主任医师\n湖南省第二人民医院\n脊柱外科\n5.00\n17月回答\n湘雅医学院毕业，硕士，具有扎实的理论基础和10年临床经验，熟练掌握脊柱外科常见病和多发病的诊治。\n问医生 ¥39\n步子恒 主治医师\n上海长海医院\n关节骨科\n4.93\n9月回答\n擅长膝关节骨关节炎，髋关节骨关节炎，股骨头坏死早期治疗，运动损伤（半月板损伤，交叉韧带损伤，肩袖损伤，冻结肩等）\n问医生 ¥49\n推荐科室\n骨科\n北京积水潭医院\n北京积水潭医院新街口院区地址：西城区新街口东街31号 北京积水潭医院回龙观院区地址：昌平区回龙观镇回南北路68号\n三级甲等\n上海市第六人民医院\n上海市宜山路600号、上海市浦东新区南汇新城环湖西三路222号、小洋山岛观海西路9号、浦东新区龙阳路2345号\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n北京大学第三医院\n北京市海淀区花园北路49号\n三级甲等\n\nClass: treat-card-title\nID: \n文本内容: 就诊\n\nClass: treat-card-block\nID: \n文本内容: 医生推荐\n查看更多\n陈康 主治医师\n上海市第六人民医院\n康复科\n4.92\n37月回答\n擅长骨关节疾病的术前术后康复治疗，尤其是韧带重建、半月板损伤、肩袖损伤等的术后个性化康复。熟练掌握颈肩腰腿痛的康复诊疗，制定个性化预防和康复方案\n问医生 ¥59\n盖景颖 副主任医师\n湖南省第二人民医院\n脊柱外科\n5.00\n17月回答\n湘雅医学院毕业，硕士，具有扎实的理论基础和10年临床经验，熟练掌握脊柱外科常见病和多发病的诊治。\n问医生 ¥39\n步子恒 主治医师\n上海长海医院\n关节骨科\n4.93\n9月回答\n擅长膝关节骨关节炎，髋关节骨关节炎，股骨头坏死早期治疗，运动损伤（半月板损伤，交叉韧带损伤，肩袖损伤，冻结肩等）\n问医生 ¥49\n\nClass: treat-card-block-desc doctor\nID: \n文本内容: 医生推荐\n查看更多\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 医生推荐\n\nClass: treat-card-block-cards common\nID: \n文本内容: 陈康 主治医师\n上海市第六人民医院\n康复科\n4.92\n37月回答\n擅长骨关节疾病的术前术后康复治疗，尤其是韧带重建、半月板损伤、肩袖损伤等的术后个性化康复。熟练掌握颈肩腰腿痛的康复诊疗，制定个性化预防和康复方案\n问医生 ¥59\n盖景颖 副主任医师\n湖南省第二人民医院\n脊柱外科\n5.00\n17月回答\n湘雅医学院毕业，硕士，具有扎实的理论基础和10年临床经验，熟练掌握脊柱外科常见病和多发病的诊治。\n问医生 ¥39\n步子恒 主治医师\n上海长海医院\n关节骨科\n4.93\n9月回答\n擅长膝关节骨关节炎，髋关节骨关节炎，股骨头坏死早期治疗，运动损伤（半月板损伤，交叉韧带损伤，肩袖损伤，冻结肩等）\n问医生 ¥49\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 陈康 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 上海市第六人民医院\n\nClass: doctor-card-section\nID: \n文本内容: 康复科\n\nClass: doctor-card-data\nID: \n文本内容: 4.92\n37月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 4.92\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 4.92\n\nClass: doctor-card-data-reply\nID: \n文本内容: 37月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 擅长骨关节疾病的术前术后康复治疗，尤其是韧带重建、半月板损伤、肩袖损伤等的术后个性化康复。熟练掌握颈肩腰腿痛的康复诊疗，制定个性化预防和康复方案\n问医生 ¥59\n\nClass: doctor-card-desc\nID: \n文本内容: 擅长骨关节疾病的术前术后康复治疗，尤其是韧带重建、半月板损伤、肩袖损伤等的术后个性化康复。熟练掌握颈肩腰腿痛的康复诊疗，制定个性化预防和康复方案\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 盖景颖 副主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 湖南省第二人民医院\n\nClass: doctor-card-section\nID: \n文本内容: 脊柱外科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n17月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 17月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 湘雅医学院毕业，硕士，具有扎实的理论基础和10年临床经验，熟练掌握脊柱外科常见病和多发病的诊治。\n问医生 ¥39\n\nClass: doctor-card-desc\nID: \n文本内容: 湘雅医学院毕业，硕士，具有扎实的理论基础和10年临床经验，熟练掌握脊柱外科常见病和多发病的诊治。\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 步子恒 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 上海长海医院\n\nClass: doctor-card-section\nID: \n文本内容: 关节骨科\n\nClass: doctor-card-data\nID: \n文本内容: 4.93\n9月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 4.93\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 4.93\n\nClass: doctor-card-data-reply\nID: \n文本内容: 9月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 擅长膝关节骨关节炎，髋关节骨关节炎，股骨头坏死早期治疗，运动损伤（半月板损伤，交叉韧带损伤，肩袖损伤，冻结肩等）\n问医生 ¥49\n\nClass: doctor-card-desc\nID: \n文本内容: 擅长膝关节骨关节炎，髋关节骨关节炎，股骨头坏死早期治疗，运动损伤（半月板损伤，交叉韧带损伤，肩袖损伤，冻结肩等）\n\nClass: treat-card-block\nID: \n文本内容: 推荐科室\n骨科\n北京积水潭医院\n北京积水潭医院新街口院区地址：西城区新街口东街31号 北京积水潭医院回龙观院区地址：昌平区回龙观镇回南北路68号\n三级甲等\n上海市第六人民医院\n上海市宜山路600号、上海市浦东新区南汇新城环湖西三路222号、小洋山岛观海西路9号、浦东新区龙阳路2345号\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n北京大学第三医院\n北京市海淀区花园北路49号\n三级甲等\n\nClass: treat-card-block-desc\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-sub\nID: \n文本内容: 骨科\n\nClass: treat-card-block-cards hospital\nID: \n文本内容: 北京积水潭医院\n北京积水潭医院新街口院区地址：西城区新街口东街31号 北京积水潭医院回龙观院区地址：昌平区回龙观镇回南北路68号\n三级甲等\n上海市第六人民医院\n上海市宜山路600号、上海市浦东新区南汇新城环湖西三路222号、小洋山岛观海西路9号、浦东新区龙阳路2345号\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n北京大学第三医院\n北京市海淀区花园北路49号\n三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 北京积水潭医院\n北京积水潭医院新街口院区地址：西城区新街口东街31号 北京积水潭医院回龙观院区地址：昌平区回龙观镇回南北路68号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京积水潭医院新街口院区地址：西城区新街口东街31号 北京积水潭医院回龙观院区地址：昌平区回龙观镇回南北路68号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 上海市第六人民医院\n上海市宜山路600号、上海市浦东新区南汇新城环湖西三路222号、小洋山岛观海西路9号、浦东新区龙阳路2345号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 上海市宜山路600号、上海市浦东新区南汇新城环湖西三路222号、小洋山岛观海西路9号、浦东新区龙阳路2345号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市海淀区复兴路28号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 北京大学第三医院\n北京市海淀区花园北路49号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市海淀区花园北路49号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: navigator\nID: \n文本内容: 简介"
+      }
+    ]
+  }
+}

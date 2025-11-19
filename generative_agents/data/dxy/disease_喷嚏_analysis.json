@@ -1,0 +1,43 @@
+{
+  "disease_name": "喷嚏",
+  "sections": {
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 症状表现\n\nClass: common-tag-content\nID: \n文本内容: 症状表现\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 缓解方式\n\nClass: common-tag-content\nID: \n文本内容: 缓解方式\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊判断\n\nClass: common-tag-content\nID: \n文本内容: 就诊判断\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 潜在疾病\n\nClass: common-tag-content\nID: \n文本内容: 潜在疾病\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 症状表现"
+      },
+      {
+        "question": "喷嚏是什么症状？",
+        "answer": "喷嚏是一种反射性动作，也叫「打喷嚏」，喷嚏反射是当鼻黏膜的三叉神经末梢受到刺激时，发生一系列的发射动作，如腭垂下降、舌压向软腭等，然后声门突然开发，使气体从鼻腔和口腔急速喷出，来清除鼻腔中的异物或刺激物。\n喷嚏一般是阵发性的发作，从几个、十几个或者数十个不等。是一种发生于鼻腔的症状，多发生于接触了非特异性刺激（异物、冷、热、光、特殊气味等）或者特异性刺激（各种过敏原）后出现。\n打喷嚏也是人体排出体内有害物质的一种保护性反射，感冒时病毒刺激鼻子里面的粘膜发生充血并使鼻子分泌清鼻涕，两个因素同时诱发鼻子里面的神经，人就会连续的吸气，当吸入的气体达到一定程度时，就会引起打喷嚏，打喷嚏是一种强大的气流喷出，能够把鼻子里面鼻涕和病毒排出去。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 喷嚏是什么症状？",
+        "answer": "喷嚏是一种反射性动作，也叫「打喷嚏」，喷嚏反射是当鼻黏膜的三叉神经末梢受到刺激时，发生一系列的发射动作，如腭垂下降、舌压向软腭等，然后声门突然开发，使气体从鼻腔和口腔急速喷出，来清除鼻腔中的异物或刺激物。\n喷嚏一般是阵发性的发作，从几个、十几个或者数十个不等。是一种发生于鼻腔的症状，多发生于接触了非特异性刺激（异物、冷、热、光、特殊气味等）或者特异性刺激（各种过敏原）后出现。\n打喷嚏也是人体排出体内有害物质的一种保护性反射，感冒时病毒刺激鼻子里面的粘膜发生充血并使鼻子分泌清鼻涕，两个因素同时诱发鼻子里面的神经，人就会连续的吸气，当吸入的气体达到一定程度时，就会引起打喷嚏，打喷嚏是一种强大的气流喷出，能够把鼻子里面鼻涕和病毒排出去。\n\nClass: disease-detail-card\nID: \n文本内容: 缓解方式"
+      },
+      {
+        "question": "喷嚏怎么缓解？",
+        "answer": "如果打了一个喷嚏，外来刺激还顽固地黏在鼻子里，那可不得再来一个嘛。也正是由于这个原因，很多人在想打喷嚏却打不出来的时候，会试着戳自己的鼻子，或者找个什么东西往鼻孔里捅，这样刺激鼻腔，期待喷嚏打出去后的神清气爽。\n也可以使用生理性海盐水鼻喷雾剂喷鼻，或者使用一些抗组胺药物喷鼻剂（比如盐酸氮卓斯汀鼻喷剂）来缓解打喷嚏症状。\n需要注意的是，如果上面这些措施都不能缓解喷嚏，或者喷嚏加剧了，需要及时前往医院就诊，进一步明确病因。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 喷嚏怎么缓解？",
+        "answer": "如果打了一个喷嚏，外来刺激还顽固地黏在鼻子里，那可不得再来一个嘛。也正是由于这个原因，很多人在想打喷嚏却打不出来的时候，会试着戳自己的鼻子，或者找个什么东西往鼻孔里捅，这样刺激鼻腔，期待喷嚏打出去后的神清气爽。\n也可以使用生理性海盐水鼻喷雾剂喷鼻，或者使用一些抗组胺药物喷鼻剂（比如盐酸氮卓斯汀鼻喷剂）来缓解打喷嚏症状。\n需要注意的是，如果上面这些措施都不能缓解喷嚏，或者喷嚏加剧了，需要及时前往医院就诊，进一步明确病因。\n\nClass: disease-detail-card\nID: \n文本内容: 就诊判断"
+      },
+      {
+        "question": "喷嚏在什么情况下应该前往医院就诊？",
+        "answer": "喷嚏伴有以下症状时需要前往医院就诊：\n鼻塞：间隙性鼻塞或者持续性鼻塞；\n流鼻涕：流清鼻涕或者流脓鼻涕；\n鼻痒难耐；\n嗅觉障碍；\n鼻出血；\n咳嗽、胸闷或者喘息等；\n连续不间断地喷嚏，严重影响生活时。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 喷嚏在什么情况下应该前往医院就诊？",
+        "answer": "喷嚏伴有以下症状时需要前往医院就诊：\n鼻塞：间隙性鼻塞或者持续性鼻塞；\n流鼻涕：流清鼻涕或者流脓鼻涕；\n鼻痒难耐；\n嗅觉障碍；\n鼻出血；\n咳嗽、胸闷或者喘息等；\n连续不间断地喷嚏，严重影响生活时。\n\nClass: disease-detail-card\nID: \n文本内容: 潜在疾病"
+      },
+      {
+        "question": "喷嚏可能是哪些原因导致的？",
+        "answer": "打喷嚏也是人体排出体内有害物质的一种保护性反射，当鼻子受到刺激时，比如感冒了，有灰尘钻进鼻子了，甚至是见了光的时候，都会打喷嚏。但是打喷嚏也可能和以下疾病有关：\n感冒；\n过敏性鼻炎；\n慢性鼻炎；\n鼻窦炎；\n有些频繁地不自主地打喷嚏可能与压力性心理障碍相关。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 喷嚏可能是哪些原因导致的？",
+        "answer": "打喷嚏也是人体排出体内有害物质的一种保护性反射，当鼻子受到刺激时，比如感冒了，有灰尘钻进鼻子了，甚至是见了光的时候，都会打喷嚏。但是打喷嚏也可能和以下疾病有关：\n感冒；\n过敏性鼻炎；\n慢性鼻炎；\n鼻窦炎；\n有些频繁地不自主地打喷嚏可能与压力性心理障碍相关。\n\nClass: navigator\nID: \n文本内容: 症状表现\n缓解方式\n就诊判断\n潜在疾病\n\nClass: navigator-items\nID: \n文本内容: 症状表现\n缓解方式\n就诊判断\n潜在疾病\n\nClass: navigator-items-block\nID: \n文本内容: 症状表现\n\nClass: label common-text-link\nID: \n文本内容: 症状表现\n\nClass: navigator-items-block\nID: \n文本内容: 缓解方式\n\nClass: label common-text-link\nID: \n文本内容: 缓解方式\n\nClass: navigator-items-block\nID: \n文本内容: 就诊判断\n\nClass: label common-text-link active\nID: \n文本内容: 就诊判断\n\nClass: navigator-items-block\nID: \n文本内容: 潜在疾病\n\nClass: label common-text-link\nID: \n文本内容: 潜在疾病\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ]
+  }
+}

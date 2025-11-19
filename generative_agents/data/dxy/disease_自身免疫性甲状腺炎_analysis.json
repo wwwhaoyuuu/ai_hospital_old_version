@@ -1,0 +1,211 @@
+{
+  "disease_name": "自身免疫性甲状腺炎",
+  "sections": {
+    "简介": [
+      {
+        "question": "自身免疫性甲状腺炎是什么病？",
+        "answer": "自身免疫性甲状腺炎（autoimmune thyroiditis，AIT），是一种多基因、多因素性，复杂病综合征，患者血清内存在针对甲状腺的自身抗体（自己的免疫系统攻击自己的甲状腺），甲状腺存在浸润的淋巴细胞。AIT 以甲状腺的炎症破坏为主，严重者发生甲状腺功能减退（甲减）。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎的患病率多吗？",
+        "answer": "国外报告患病率为 1%～2% 。发病率男性为 0.8/1000，女性 3.5/1000。女性发病率是男性的 3～4 倍，高发年龄在 30～50 岁。我国学者报告患病率为 1.6%，发病率为 6.9/1000 。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎的分型？",
+        "answer": "自身免疫性甲状腺炎（autoimmune thyroiditis，AIT），是一种多基因、多因素性，复杂病综合征，主要包括 Graves 病，慢性甲状腺肿性淋巴细胞性甲状腺炎（慢性淋巴细胞性甲状腺炎），自身免疫性萎缩性甲状腺炎，产后甲状腺炎，无痛性甲状腺炎和甲状腺相关性眼病。"
+      }
+    ],
+    "症状": [
+      {
+        "question": "自身免疫性甲状腺炎有哪些常见表现？",
+        "answer": "在疾病的不同阶段，可以表现为甲功正常、甲状腺功能亢进，以及甲状腺功能减退。病程晚期有发生甲状腺功能减退的倾向性，出现甲状腺功能减退症状，例如乏力、怕冷、便秘、体重增加、非凹陷性水肿等。多数病例以甲状腺肿或甲减症状首次就诊。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎造成哪些严重后果？",
+        "answer": "可能导致患者出现永久性甲减，跟甲状腺滤泡被破坏有关。"
+      }
+    ],
+    "病因": [
+      {
+        "question": "自身免疫性甲状腺炎的常见病因是什么？",
+        "answer": "遗传因素：甲状腺自身免疫是家族性的。据报道，多达 50％ 的患有某种类型自身免疫性甲状腺炎的患者的一级亲属在血清中存在甲状腺抗体。\n环境因素：如碘摄入过多，药物感染，应激，吸烟，环境污染等。\n内源性因素：如青春期发育，妊娠，分娩，绝经，衰老，心理，精神异常，女性等。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎好发于哪些人群？哪些人需要警惕？",
+        "answer": "辐射暴露、碘摄入过量、家族成员有甲状腺疾病的人群需警惕自身免疫甲状腺。"
+      }
+    ],
+    "诊断": [
+      {
+        "question": "自身免疫性甲状腺炎的诊断需要做哪些检查？",
+        "answer": "甲状腺功能（激素水平）；\n甲状腺自身抗体：AIT 诊断的金指标。\nTgAb 是 AIT 的血清标志，但其在桥本氏甲状腺炎（HT）的阳性率并不高，仅为 60%。TgAb 水平与甲状腺组织内淋巴细胞的浸润程度相关，其对甲状腺组织没有损伤。该抗体可对血清 TgAb 的测定造成一定影响。\nTPOAb 是 AIT 最佳的血清标志，是金指标，HT 中的阳性率高达 95%，TPOAb 的水平与甲状腺组织内淋巴细胞的浸润程度相关。关于 TPOAb 是否损伤甲状腺组织还存在很多争议，有研究认为损伤主要来自 B 细胞而不是抗体。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎易与哪些疾病相混淆？",
+        "answer": "亚急性甲状腺炎、感染性甲状腺炎、甲状腺癌等。具体的鉴别要点应由专业医师进行完成。"
+      }
+    ],
+    "治疗": [
+      {
+        "question": "自身免疫性甲状腺炎要去看哪个科？",
+        "answer": "内分泌科,风湿科,免疫科,头颈外科,甲状腺乳腺外科。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎患者都需要治疗吗？",
+        "answer": "临床治疗主要针对甲减和甲状腺肿的压迫症状。如果没有甲减，也无明显的压迫症状，一般不需要治疗。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎如何治疗？",
+        "answer": "针对临床甲减或亚临床甲减主要给予 L-T4 替代治疗。\n甲状腺迅速肿大、伴局部疼痛或压迫症状时，可给予糖皮质激素治疗（泼尼松 30 mg/d，分 3 次口服，症状缓解后减量）。\n压迫症状明显、药物治疗后不缓解者，可考虑手术治疗，但是手术治疗后发生术后甲减的几率增高。"
+      }
+    ],
+    "生活": [
+      {
+        "question": "自身免疫性甲状腺炎患者在生活上要注意什么？",
+        "answer": "如果需要服用药物，建议坚持服用，不要自行停药，按照医嘱定期复查。\n戒烟。\n有些药物含碘，例如胺碘酮等，可能会加重自身免疫甲状腺炎，所以在因其他疾病就诊时，要提前告诉医生自己患有自身免疫甲状腺炎。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎患者在饮食中要注意什么？",
+        "answer": "因限制碘摄入量在安全范围（尿碘 100～200 ug/L）可能有助于阻止甲状腺自身免疫破坏进展，所以平时可以适量食用海鲜，但不可长期、大量摄入紫菜、海藻等高碘食物。"
+      }
+    ],
+    "预防": [
+      {
+        "question": "自身免疫性甲状腺炎可以预防吗？",
+        "answer": "由于病因是综合性的，所以很难预防。如果家人有自身免疫甲状腺炎，本人患自身免疫甲状腺炎的风险会偏高，应注意避免摄碘过量，颈部接触大量辐射、吸烟、情绪大起大落等可能诱因。一旦出现甲减症状，及时就医。"
+      }
+    ],
+    "就诊": [
+      {
+        "question": "Class: navigator-items-block",
+        "answer": "ID: \n文本内容: 简介\n\nClass: label common-text-link\nID: \n文本内容: 简介\n\nClass: navigator-items-block\nID: \n文本内容: 症状\n\nClass: label common-text-link\nID: \n文本内容: 症状\n\nClass: navigator-items-block\nID: \n文本内容: 病因\n\nClass: label common-text-link\nID: \n文本内容: 病因\n\nClass: navigator-items-block\nID: \n文本内容: 诊断\n\nClass: label common-text-link\nID: \n文本内容: 诊断\n\nClass: navigator-items-block\nID: \n文本内容: 治疗\n\nClass: label common-text-link\nID: \n文本内容: 治疗\n\nClass: navigator-items-block\nID: \n文本内容: 生活\n\nClass: label common-text-link\nID: \n文本内容: 生活\n\nClass: navigator-items-block\nID: \n文本内容: 预防\n\nClass: label common-text-link\nID: \n文本内容: 预防\n\nClass: navigator-items-block\nID: \n文本内容: 就诊\n\nClass: label common-text-link\nID: \n文本内容: 就诊\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ],
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 简介\n\nClass: common-tag-content\nID: \n文本内容: 简介\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 症状\n\nClass: common-tag-content\nID: \n文本内容: 症状\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 病因\n\nClass: common-tag-content\nID: \n文本内容: 病因\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 诊断\n\nClass: common-tag-content\nID: \n文本内容: 诊断\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 治疗\n\nClass: common-tag-content\nID: \n文本内容: 治疗\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 生活\n\nClass: common-tag-content\nID: \n文本内容: 生活\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 预防\n\nClass: common-tag-content\nID: \n文本内容: 预防\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊\n\nClass: common-tag-content\nID: \n文本内容: 就诊\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 简介"
+      },
+      {
+        "question": "自身免疫性甲状腺炎是什么病？",
+        "answer": "自身免疫性甲状腺炎（autoimmune thyroiditis，AIT），是一种多基因、多因素性，复杂病综合征，患者血清内存在针对甲状腺的自身抗体（自己的免疫系统攻击自己的甲状腺），甲状腺存在浸润的淋巴细胞。AIT 以甲状腺的炎症破坏为主，严重者发生甲状腺功能减退（甲减）。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎的患病率多吗？",
+        "answer": "国外报告患病率为 1%～2% 。发病率男性为 0.8/1000，女性 3.5/1000。女性发病率是男性的 3～4 倍，高发年龄在 30～50 岁。我国学者报告患病率为 1.6%，发病率为 6.9/1000 。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎的分型？",
+        "answer": "自身免疫性甲状腺炎（autoimmune thyroiditis，AIT），是一种多基因、多因素性，复杂病综合征，主要包括 Graves 病，慢性甲状腺肿性淋巴细胞性甲状腺炎（慢性淋巴细胞性甲状腺炎），自身免疫性萎缩性甲状腺炎，产后甲状腺炎，无痛性甲状腺炎和甲状腺相关性眼病。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 自身免疫性甲状腺炎是什么病？",
+        "answer": "自身免疫性甲状腺炎（autoimmune thyroiditis，AIT），是一种多基因、多因素性，复杂病综合征，患者血清内存在针对甲状腺的自身抗体（自己的免疫系统攻击自己的甲状腺），甲状腺存在浸润的淋巴细胞。AIT 以甲状腺的炎症破坏为主，严重者发生甲状腺功能减退（甲减）。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎的患病率多吗？",
+        "answer": "国外报告患病率为 1%～2% 。发病率男性为 0.8/1000，女性 3.5/1000。女性发病率是男性的 3～4 倍，高发年龄在 30～50 岁。我国学者报告患病率为 1.6%，发病率为 6.9/1000 。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎的分型？",
+        "answer": "自身免疫性甲状腺炎（autoimmune thyroiditis，AIT），是一种多基因、多因素性，复杂病综合征，主要包括 Graves 病，慢性甲状腺肿性淋巴细胞性甲状腺炎（慢性淋巴细胞性甲状腺炎），自身免疫性萎缩性甲状腺炎，产后甲状腺炎，无痛性甲状腺炎和甲状腺相关性眼病。\n\nClass: disease-detail-card\nID: \n文本内容: 症状"
+      },
+      {
+        "question": "自身免疫性甲状腺炎有哪些常见表现？",
+        "answer": "在疾病的不同阶段，可以表现为甲功正常、甲状腺功能亢进，以及甲状腺功能减退。病程晚期有发生甲状腺功能减退的倾向性，出现甲状腺功能减退症状，例如乏力、怕冷、便秘、体重增加、非凹陷性水肿等。多数病例以甲状腺肿或甲减症状首次就诊。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎造成哪些严重后果？",
+        "answer": "可能导致患者出现永久性甲减，跟甲状腺滤泡被破坏有关。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 自身免疫性甲状腺炎有哪些常见表现？",
+        "answer": "在疾病的不同阶段，可以表现为甲功正常、甲状腺功能亢进，以及甲状腺功能减退。病程晚期有发生甲状腺功能减退的倾向性，出现甲状腺功能减退症状，例如乏力、怕冷、便秘、体重增加、非凹陷性水肿等。多数病例以甲状腺肿或甲减症状首次就诊。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎造成哪些严重后果？",
+        "answer": "可能导致患者出现永久性甲减，跟甲状腺滤泡被破坏有关。\n\nClass: disease-detail-card\nID: \n文本内容: 病因"
+      },
+      {
+        "question": "自身免疫性甲状腺炎的常见病因是什么？",
+        "answer": "遗传因素：甲状腺自身免疫是家族性的。据报道，多达 50％ 的患有某种类型自身免疫性甲状腺炎的患者的一级亲属在血清中存在甲状腺抗体。\n环境因素：如碘摄入过多，药物感染，应激，吸烟，环境污染等。\n内源性因素：如青春期发育，妊娠，分娩，绝经，衰老，心理，精神异常，女性等。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎好发于哪些人群？哪些人需要警惕？",
+        "answer": "辐射暴露、碘摄入过量、家族成员有甲状腺疾病的人群需警惕自身免疫甲状腺。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 自身免疫性甲状腺炎的常见病因是什么？",
+        "answer": "遗传因素：甲状腺自身免疫是家族性的。据报道，多达 50％ 的患有某种类型自身免疫性甲状腺炎的患者的一级亲属在血清中存在甲状腺抗体。\n环境因素：如碘摄入过多，药物感染，应激，吸烟，环境污染等。\n内源性因素：如青春期发育，妊娠，分娩，绝经，衰老，心理，精神异常，女性等。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎好发于哪些人群？哪些人需要警惕？",
+        "answer": "辐射暴露、碘摄入过量、家族成员有甲状腺疾病的人群需警惕自身免疫甲状腺。\n\nClass: disease-detail-card\nID: \n文本内容: 诊断"
+      },
+      {
+        "question": "自身免疫性甲状腺炎的诊断需要做哪些检查？",
+        "answer": "甲状腺功能（激素水平）；\n甲状腺自身抗体：AIT 诊断的金指标。\nTgAb 是 AIT 的血清标志，但其在桥本氏甲状腺炎（HT）的阳性率并不高，仅为 60%。TgAb 水平与甲状腺组织内淋巴细胞的浸润程度相关，其对甲状腺组织没有损伤。该抗体可对血清 TgAb 的测定造成一定影响。\nTPOAb 是 AIT 最佳的血清标志，是金指标，HT 中的阳性率高达 95%，TPOAb 的水平与甲状腺组织内淋巴细胞的浸润程度相关。关于 TPOAb 是否损伤甲状腺组织还存在很多争议，有研究认为损伤主要来自 B 细胞而不是抗体。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎易与哪些疾病相混淆？",
+        "answer": "亚急性甲状腺炎、感染性甲状腺炎、甲状腺癌等。具体的鉴别要点应由专业医师进行完成。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 自身免疫性甲状腺炎的诊断需要做哪些检查？",
+        "answer": "甲状腺功能（激素水平）；\n甲状腺自身抗体：AIT 诊断的金指标。\nTgAb 是 AIT 的血清标志，但其在桥本氏甲状腺炎（HT）的阳性率并不高，仅为 60%。TgAb 水平与甲状腺组织内淋巴细胞的浸润程度相关，其对甲状腺组织没有损伤。该抗体可对血清 TgAb 的测定造成一定影响。\nTPOAb 是 AIT 最佳的血清标志，是金指标，HT 中的阳性率高达 95%，TPOAb 的水平与甲状腺组织内淋巴细胞的浸润程度相关。关于 TPOAb 是否损伤甲状腺组织还存在很多争议，有研究认为损伤主要来自 B 细胞而不是抗体。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎易与哪些疾病相混淆？",
+        "answer": "亚急性甲状腺炎、感染性甲状腺炎、甲状腺癌等。具体的鉴别要点应由专业医师进行完成。\n\nClass: disease-detail-card\nID: \n文本内容: 治疗"
+      },
+      {
+        "question": "自身免疫性甲状腺炎要去看哪个科？",
+        "answer": "内分泌科,风湿科,免疫科,头颈外科,甲状腺乳腺外科。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎患者都需要治疗吗？",
+        "answer": "临床治疗主要针对甲减和甲状腺肿的压迫症状。如果没有甲减，也无明显的压迫症状，一般不需要治疗。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎如何治疗？",
+        "answer": "针对临床甲减或亚临床甲减主要给予 L-T4 替代治疗。\n甲状腺迅速肿大、伴局部疼痛或压迫症状时，可给予糖皮质激素治疗（泼尼松 30 mg/d，分 3 次口服，症状缓解后减量）。\n压迫症状明显、药物治疗后不缓解者，可考虑手术治疗，但是手术治疗后发生术后甲减的几率增高。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 自身免疫性甲状腺炎要去看哪个科？",
+        "answer": "内分泌科,风湿科,免疫科,头颈外科,甲状腺乳腺外科。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎患者都需要治疗吗？",
+        "answer": "临床治疗主要针对甲减和甲状腺肿的压迫症状。如果没有甲减，也无明显的压迫症状，一般不需要治疗。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎如何治疗？",
+        "answer": "针对临床甲减或亚临床甲减主要给予 L-T4 替代治疗。\n甲状腺迅速肿大、伴局部疼痛或压迫症状时，可给予糖皮质激素治疗（泼尼松 30 mg/d，分 3 次口服，症状缓解后减量）。\n压迫症状明显、药物治疗后不缓解者，可考虑手术治疗，但是手术治疗后发生术后甲减的几率增高。\n\nClass: disease-detail-card\nID: \n文本内容: 生活"
+      },
+      {
+        "question": "自身免疫性甲状腺炎患者在生活上要注意什么？",
+        "answer": "如果需要服用药物，建议坚持服用，不要自行停药，按照医嘱定期复查。\n戒烟。\n有些药物含碘，例如胺碘酮等，可能会加重自身免疫甲状腺炎，所以在因其他疾病就诊时，要提前告诉医生自己患有自身免疫甲状腺炎。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎患者在饮食中要注意什么？",
+        "answer": "因限制碘摄入量在安全范围（尿碘 100～200 ug/L）可能有助于阻止甲状腺自身免疫破坏进展，所以平时可以适量食用海鲜，但不可长期、大量摄入紫菜、海藻等高碘食物。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 自身免疫性甲状腺炎患者在生活上要注意什么？",
+        "answer": "如果需要服用药物，建议坚持服用，不要自行停药，按照医嘱定期复查。\n戒烟。\n有些药物含碘，例如胺碘酮等，可能会加重自身免疫甲状腺炎，所以在因其他疾病就诊时，要提前告诉医生自己患有自身免疫甲状腺炎。"
+      },
+      {
+        "question": "自身免疫性甲状腺炎患者在饮食中要注意什么？",
+        "answer": "因限制碘摄入量在安全范围（尿碘 100～200 ug/L）可能有助于阻止甲状腺自身免疫破坏进展，所以平时可以适量食用海鲜，但不可长期、大量摄入紫菜、海藻等高碘食物。\n\nClass: disease-detail-card\nID: \n文本内容: 预防"
+      },
+      {
+        "question": "自身免疫性甲状腺炎可以预防吗？",
+        "answer": "由于病因是综合性的，所以很难预防。如果家人有自身免疫甲状腺炎，本人患自身免疫甲状腺炎的风险会偏高，应注意避免摄碘过量，颈部接触大量辐射、吸烟、情绪大起大落等可能诱因。一旦出现甲减症状，及时就医。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 自身免疫性甲状腺炎可以预防吗？",
+        "answer": "由于病因是综合性的，所以很难预防。如果家人有自身免疫甲状腺炎，本人患自身免疫甲状腺炎的风险会偏高，应注意避免摄碘过量，颈部接触大量辐射、吸烟、情绪大起大落等可能诱因。一旦出现甲减症状，及时就医。\n\nClass: treat-card\nID: \n文本内容: 就诊\n医生推荐\n查看更多\n黄庆先 主治医师\n山东大学齐鲁医院青岛院区\n内分泌科\n5.00\n244月回答\n擅长糖尿病及其并发症的诊治，对甲状腺疾病，桥本甲状腺炎，甲状腺结节，高尿酸，痛风，肥胖，高血压，高血脂，有丰富临床经验。\n问医生 ¥39\n张琲琲 主治医师\n杭州微甲医院\n内分泌科\n5.00\n19月回答\n丁香医生审核专家、科普作者。擅长各种甲状腺（包括孕期）疾病，仅限成人。\n问医生 ¥69\n李继业 主治医师\n郑州市第一人民医院\n内分泌科\n4.96\n20月回答\n内分泌科医生，从业十余年，熟悉科室常见病及多发病诊治，降糖药物选择，对血糖控制达标综合指导，尤其对甲状腺疾病有丰富经验\n问医生 ¥39\n推荐科室\n内分泌科\n上海交通大学医学院附属瑞金医院\n上海市瑞金二路197号\n三级甲等\n中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n中南大学湘雅二医院\n长沙市人民中路139号\n三级甲等\n\nClass: treat-card-title\nID: \n文本内容: 就诊\n\nClass: treat-card-block\nID: \n文本内容: 医生推荐\n查看更多\n黄庆先 主治医师\n山东大学齐鲁医院青岛院区\n内分泌科\n5.00\n244月回答\n擅长糖尿病及其并发症的诊治，对甲状腺疾病，桥本甲状腺炎，甲状腺结节，高尿酸，痛风，肥胖，高血压，高血脂，有丰富临床经验。\n问医生 ¥39\n张琲琲 主治医师\n杭州微甲医院\n内分泌科\n5.00\n19月回答\n丁香医生审核专家、科普作者。擅长各种甲状腺（包括孕期）疾病，仅限成人。\n问医生 ¥69\n李继业 主治医师\n郑州市第一人民医院\n内分泌科\n4.96\n20月回答\n内分泌科医生，从业十余年，熟悉科室常见病及多发病诊治，降糖药物选择，对血糖控制达标综合指导，尤其对甲状腺疾病有丰富经验\n问医生 ¥39\n\nClass: treat-card-block-desc doctor\nID: \n文本内容: 医生推荐\n查看更多\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 医生推荐\n\nClass: treat-card-block-cards common\nID: \n文本内容: 黄庆先 主治医师\n山东大学齐鲁医院青岛院区\n内分泌科\n5.00\n244月回答\n擅长糖尿病及其并发症的诊治，对甲状腺疾病，桥本甲状腺炎，甲状腺结节，高尿酸，痛风，肥胖，高血压，高血脂，有丰富临床经验。\n问医生 ¥39\n张琲琲 主治医师\n杭州微甲医院\n内分泌科\n5.00\n19月回答\n丁香医生审核专家、科普作者。擅长各种甲状腺（包括孕期）疾病，仅限成人。\n问医生 ¥69\n李继业 主治医师\n郑州市第一人民医院\n内分泌科\n4.96\n20月回答\n内分泌科医生，从业十余年，熟悉科室常见病及多发病诊治，降糖药物选择，对血糖控制达标综合指导，尤其对甲状腺疾病有丰富经验\n问医生 ¥39\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 黄庆先 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 山东大学齐鲁医院青岛院区\n\nClass: doctor-card-section\nID: \n文本内容: 内分泌科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n244月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 244月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 擅长糖尿病及其并发症的诊治，对甲状腺疾病，桥本甲状腺炎，甲状腺结节，高尿酸，痛风，肥胖，高血压，高血脂，有丰富临床经验。\n问医生 ¥39\n\nClass: doctor-card-desc\nID: \n文本内容: 擅长糖尿病及其并发症的诊治，对甲状腺疾病，桥本甲状腺炎，甲状腺结节，高尿酸，痛风，肥胖，高血压，高血脂，有丰富临床经验。\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 张琲琲 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 杭州微甲医院\n\nClass: doctor-card-section\nID: \n文本内容: 内分泌科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n19月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 19月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 丁香医生审核专家、科普作者。擅长各种甲状腺（包括孕期）疾病，仅限成人。\n问医生 ¥69\n\nClass: doctor-card-desc\nID: \n文本内容: 丁香医生审核专家、科普作者。擅长各种甲状腺（包括孕期）疾病，仅限成人。\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 李继业 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 郑州市第一人民医院\n\nClass: doctor-card-section\nID: \n文本内容: 内分泌科\n\nClass: doctor-card-data\nID: \n文本内容: 4.96\n20月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 4.96\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 4.96\n\nClass: doctor-card-data-reply\nID: \n文本内容: 20月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 内分泌科医生，从业十余年，熟悉科室常见病及多发病诊治，降糖药物选择，对血糖控制达标综合指导，尤其对甲状腺疾病有丰富经验\n问医生 ¥39\n\nClass: doctor-card-desc\nID: \n文本内容: 内分泌科医生，从业十余年，熟悉科室常见病及多发病诊治，降糖药物选择，对血糖控制达标综合指导，尤其对甲状腺疾病有丰富经验\n\nClass: treat-card-block\nID: \n文本内容: 推荐科室\n内分泌科\n上海交通大学医学院附属瑞金医院\n上海市瑞金二路197号\n三级甲等\n中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n中南大学湘雅二医院\n长沙市人民中路139号\n三级甲等\n\nClass: treat-card-block-desc\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-sub\nID: \n文本内容: 内分泌科\n\nClass: treat-card-block-cards hospital\nID: \n文本内容: 上海交通大学医学院附属瑞金医院\n上海市瑞金二路197号\n三级甲等\n中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n中南大学湘雅二医院\n长沙市人民中路139号\n三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 上海交通大学医学院附属瑞金医院\n上海市瑞金二路197号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 上海市瑞金二路197号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市海淀区复兴路28号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 中南大学湘雅二医院\n长沙市人民中路139号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 长沙市人民中路139号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: navigator\nID: \n文本内容: 简介"
+      }
+    ]
+  }
+}

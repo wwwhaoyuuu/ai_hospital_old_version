@@ -1,0 +1,59 @@
+{
+  "disease_name": "血精",
+  "sections": {
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 症状表现\n\nClass: common-tag-content\nID: \n文本内容: 症状表现\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 缓解方式\n\nClass: common-tag-content\nID: \n文本内容: 缓解方式\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊判断\n\nClass: common-tag-content\nID: \n文本内容: 就诊判断\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 潜在疾病\n\nClass: common-tag-content\nID: \n文本内容: 潜在疾病\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 症状表现"
+      },
+      {
+        "question": "血精是指什么？",
+        "answer": "血精是指肉眼可见的，精液呈血性或者带血丝。"
+      },
+      {
+        "question": "血精严重吗？",
+        "answer": "这种情况比较少见，多是良性疾病，但出现之后对患者心理影响比较大。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 血精是指什么？",
+        "answer": "血精是指肉眼可见的，精液呈血性或者带血丝。"
+      },
+      {
+        "question": "血精严重吗？",
+        "answer": "这种情况比较少见，多是良性疾病，但出现之后对患者心理影响比较大。\n\nClass: disease-detail-card\nID: \n文本内容: 缓解方式"
+      },
+      {
+        "question": "血精出现后怎么办？",
+        "answer": "血精有可能自然消退，出现之后也不必过于担心，正规治疗绝大多数可以痊愈。\n首先应该检查自己的服药史，如果有服用抗凝血的药物，并且身体其他部位也有异常出血的话，应该调整药物。\n其次看看是否伴有尿急、尿频、尿痛等排尿异常，可以去泌尿外科就诊，查明原因。\n如果血精持续存在，时间超过一个月，也应到正规医院泌尿外科或男科就诊。\n一般来说，恶性肿瘤引起的血精非常少见，如果实在担心的话，可以进行相关检查。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 血精出现后怎么办？",
+        "answer": "血精有可能自然消退，出现之后也不必过于担心，正规治疗绝大多数可以痊愈。\n首先应该检查自己的服药史，如果有服用抗凝血的药物，并且身体其他部位也有异常出血的话，应该调整药物。\n其次看看是否伴有尿急、尿频、尿痛等排尿异常，可以去泌尿外科就诊，查明原因。\n如果血精持续存在，时间超过一个月，也应到正规医院泌尿外科或男科就诊。\n一般来说，恶性肿瘤引起的血精非常少见，如果实在担心的话，可以进行相关检查。\n\nClass: disease-detail-card\nID: \n文本内容: 就诊判断"
+      },
+      {
+        "question": "血精在什么情况下应该积极去医院就诊？",
+        "answer": "当血精伴有，但不限于下列情况时，应积极医院就诊，明确病因：\n血精伴尿频、尿急、尿痛等排尿异常；\n血精持续存在较长时间；\n伴机体其他部位的出血或皮肤淤血、瘀斑等；\n存在阴囊器官肿大或肿块、或前列腺结节或肿大；\n伴发热；\n年龄较大，超过 50 岁的人群。"
+      },
+      {
+        "question": "血精应该挂什么科？",
+        "answer": "男科或泌尿外科。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 血精在什么情况下应该积极去医院就诊？",
+        "answer": "当血精伴有，但不限于下列情况时，应积极医院就诊，明确病因：\n血精伴尿频、尿急、尿痛等排尿异常；\n血精持续存在较长时间；\n伴机体其他部位的出血或皮肤淤血、瘀斑等；\n存在阴囊器官肿大或肿块、或前列腺结节或肿大；\n伴发热；\n年龄较大，超过 50 岁的人群。"
+      },
+      {
+        "question": "血精应该挂什么科？",
+        "answer": "男科或泌尿外科。\n\nClass: disease-detail-card\nID: \n文本内容: 潜在疾病"
+      },
+      {
+        "question": "血精可能是哪些情况引起的？",
+        "answer": "进行了前列腺活检或者输精管结扎术等精道邻近区域的操作。在进行前列腺活检的男性中，早期常会出现血精，而且会持续 3～4 周，输精管结扎也有一定比例发生血精，这些情况多数属正常现象，不需要过于担心。\n感染性疾病，比如淋病、前列腺炎、精囊炎等也有可能引起血精；\n肿瘤、转移癌也会引起，但这种情况非常少见，尤其是在年轻男性中。\n其它情况：疾病或药物导致的凝血功能异常，也会引起血精。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 血精可能是哪些情况引起的？",
+        "answer": "进行了前列腺活检或者输精管结扎术等精道邻近区域的操作。在进行前列腺活检的男性中，早期常会出现血精，而且会持续 3～4 周，输精管结扎也有一定比例发生血精，这些情况多数属正常现象，不需要过于担心。\n感染性疾病，比如淋病、前列腺炎、精囊炎等也有可能引起血精；\n肿瘤、转移癌也会引起，但这种情况非常少见，尤其是在年轻男性中。\n其它情况：疾病或药物导致的凝血功能异常，也会引起血精。\n\nClass: navigator\nID: \n文本内容: 症状表现\n缓解方式\n就诊判断\n潜在疾病\n\nClass: navigator-items\nID: \n文本内容: 症状表现\n缓解方式\n就诊判断\n潜在疾病\n\nClass: navigator-items-block\nID: \n文本内容: 症状表现\n\nClass: label common-text-link\nID: \n文本内容: 症状表现\n\nClass: navigator-items-block\nID: \n文本内容: 缓解方式\n\nClass: label common-text-link\nID: \n文本内容: 缓解方式\n\nClass: navigator-items-block\nID: \n文本内容: 就诊判断\n\nClass: label common-text-link\nID: \n文本内容: 就诊判断\n\nClass: navigator-items-block\nID: \n文本内容: 潜在疾病\n\nClass: label common-text-link active\nID: \n文本内容: 潜在疾病\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ]
+  }
+}

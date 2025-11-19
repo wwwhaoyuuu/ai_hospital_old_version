@@ -1,0 +1,226 @@
+{
+  "disease_name": "耳廓假性囊肿",
+  "sections": {
+    "简介": [
+      {
+        "question": "耳廓假性囊肿是什么病？",
+        "answer": "耳廓假性囊肿是又叫耳廓浆液性软骨膜炎或者耳廓非化脓性软骨膜炎或者耳廓软骨间积液，指耳廓软骨夹层内的非化脓性浆液性囊肿，常常发生在一侧耳廓的外侧前面上半部，内有浆液渗出，形成囊肿样隆起。男性多见，多发生于 20～50 岁成年人。"
+      }
+    ],
+    "症状": [
+      {
+        "question": "耳廓假性囊肿有哪些常见表现？",
+        "answer": "小的囊肿可无任何症状。\n大的囊肿可能有胀感、波动感、灼热感、痒感，常常无疼痛。\n耳廓前面局限性隆起，肿胀范围清楚，皮肤颜色正常，光照时透光度良好。"
+      },
+      {
+        "question": "耳廓假性囊肿是怎么发展的？",
+        "answer": "耳廓前面局限性隆起，常常在刺激后，逐渐增大。"
+      }
+    ],
+    "病因": [
+      {
+        "question": "耳廓假性囊肿有哪些常见病因？",
+        "answer": "病因尚未明确，可能与外伤有关。\n耳廓可能受到某些机械刺激如硬枕压迫，无意触摸等，引起局部循环障碍所致。\n也有认为是先天发育不良，即胚胎第 1/2 鳃弓的 6 个耳丘融合异常遗留潜在的组织间隙，留下发生耳廓假性囊肿的组织基础。"
+      },
+      {
+        "question": "耳廓假性囊肿常见于哪些人？",
+        "answer": "常见于男性多见，多发生于 20～50 岁成年人。"
+      },
+      {
+        "question": "耳廓假性囊肿会传染吗？",
+        "answer": "不是传染病，不会传染。"
+      }
+    ],
+    "诊断": [
+      {
+        "question": "耳廓假性囊肿如何确诊？",
+        "answer": "发现耳廓前面局限性隆起，皮肤颜色正常，透照时透光度良好。小的囊肿可无任何症状。大的囊肿可能有胀感、波动感、灼热感、痒感，常常无疼痛。\n穿刺抽液检查，淡黄清液，培养无细菌生长。"
+      },
+      {
+        "question": "耳廓假性囊肿的诊断需要做哪些检查？为什么要做这些检查？",
+        "answer": "耳鼻喉医生专科查体。\n穿刺抽液并分泌物细菌培养：液体淡黄色清液，培养无细菌生长，和耳廓化脓性软骨膜炎鉴别。\n透照检查：透光度良好，和耳廓血肿相鉴别。"
+      }
+    ],
+    "治疗": [
+      {
+        "question": "耳廓假性囊肿要去看哪个科？",
+        "answer": "耳鼻咽喉科，普通外科。"
+      },
+      {
+        "question": "耳廓假性囊肿有哪些治疗方法？",
+        "answer": "理疗：早期可行紫外线照射或超短波等物理治疗，以制止渗液和促进吸收。\n用 CO2 激光将囊壁打穿，放出液体，加压包扎。\n冷冻、磁疗、射频治疗等。\n穿刺抽液、局部压迫法在严格无菌下将囊液抽出，然后用石膏固定压迫局部或者用两片圆形磁铁置于囊肿部位的耳廓前后，压迫局部。\n囊肿内注射药物，比如平阳霉素、15% 高渗盐水、50% 葡萄糖或者 2% 碘酊于抽液后注入囊腔，加压包扎，是囊壁粘连、机化。\n手术治疗，经久不愈可考虑手术，切除部分前囊壁，搔刮囊肿内肉芽及增厚组织，作无菌加压包扎。"
+      },
+      {
+        "question": "耳廓假性囊肿能自己好吗？",
+        "answer": "不会自己好，建议尽早就医治疗。"
+      },
+      {
+        "question": "耳廓假性囊肿治疗后有没有后遗症？",
+        "answer": "就诊处理及时，一般没什么后遗症，如果处理不及时，病变范围扩大，也可能会有耳廓畸形的后遗症。"
+      },
+      {
+        "question": "耳廓假性囊肿需要复查吗？",
+        "answer": "根据医嘱最好去医院耳鼻喉科医生处复诊，特别是理疗的或者穿刺抽液处理的可能会再次形成囊肿。"
+      },
+      {
+        "question": "耳廓假性囊肿能彻底治愈吗？",
+        "answer": "采取正规治疗，是可完全治愈。"
+      },
+      {
+        "question": "耳廓假性囊肿治疗后会复发吗？复发了怎么办？",
+        "answer": "有可能会复发的，如果发现复发了，及早并及时医院就诊治疗。"
+      }
+    ],
+    "生活": [
+      {
+        "description": "暂无"
+      }
+    ],
+    "预防": [
+      {
+        "question": "耳廓假性囊肿可以预防吗？怎么预防？",
+        "answer": "部分可以预防，尽量避免耳廓处的外伤，避免耳廓局部的机械性刺激，如硬物压迫、无意触摸等。"
+      }
+    ],
+    "就诊": [
+      {
+        "question": "Class: navigator-items-block",
+        "answer": "ID: \n文本内容: 简介\n\nClass: label common-text-link\nID: \n文本内容: 简介\n\nClass: navigator-items-block\nID: \n文本内容: 症状\n\nClass: label common-text-link\nID: \n文本内容: 症状\n\nClass: navigator-items-block\nID: \n文本内容: 病因\n\nClass: label common-text-link\nID: \n文本内容: 病因\n\nClass: navigator-items-block\nID: \n文本内容: 诊断\n\nClass: label common-text-link\nID: \n文本内容: 诊断\n\nClass: navigator-items-block\nID: \n文本内容: 治疗\n\nClass: label common-text-link\nID: \n文本内容: 治疗\n\nClass: navigator-items-block\nID: \n文本内容: 生活\n\nClass: label common-text-link\nID: \n文本内容: 生活\n\nClass: navigator-items-block\nID: \n文本内容: 预防\n\nClass: label common-text-link\nID: \n文本内容: 预防\n\nClass: navigator-items-block\nID: \n文本内容: 就诊\n\nClass: label common-text-link\nID: \n文本内容: 就诊\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ],
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 简介\n\nClass: common-tag-content\nID: \n文本内容: 简介\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 症状\n\nClass: common-tag-content\nID: \n文本内容: 症状\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 病因\n\nClass: common-tag-content\nID: \n文本内容: 病因\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 诊断\n\nClass: common-tag-content\nID: \n文本内容: 诊断\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 治疗\n\nClass: common-tag-content\nID: \n文本内容: 治疗\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 生活\n\nClass: common-tag-content\nID: \n文本内容: 生活\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 预防\n\nClass: common-tag-content\nID: \n文本内容: 预防\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊\n\nClass: common-tag-content\nID: \n文本内容: 就诊\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 简介"
+      },
+      {
+        "question": "耳廓假性囊肿是什么病？",
+        "answer": "耳廓假性囊肿是又叫耳廓浆液性软骨膜炎或者耳廓非化脓性软骨膜炎或者耳廓软骨间积液，指耳廓软骨夹层内的非化脓性浆液性囊肿，常常发生在一侧耳廓的外侧前面上半部，内有浆液渗出，形成囊肿样隆起。男性多见，多发生于 20～50 岁成年人。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 耳廓假性囊肿是什么病？",
+        "answer": "耳廓假性囊肿是又叫耳廓浆液性软骨膜炎或者耳廓非化脓性软骨膜炎或者耳廓软骨间积液，指耳廓软骨夹层内的非化脓性浆液性囊肿，常常发生在一侧耳廓的外侧前面上半部，内有浆液渗出，形成囊肿样隆起。男性多见，多发生于 20～50 岁成年人。\n\nClass: disease-detail-card\nID: \n文本内容: 症状"
+      },
+      {
+        "question": "耳廓假性囊肿有哪些常见表现？",
+        "answer": "小的囊肿可无任何症状。\n大的囊肿可能有胀感、波动感、灼热感、痒感，常常无疼痛。\n耳廓前面局限性隆起，肿胀范围清楚，皮肤颜色正常，光照时透光度良好。"
+      },
+      {
+        "question": "耳廓假性囊肿是怎么发展的？",
+        "answer": "耳廓前面局限性隆起，常常在刺激后，逐渐增大。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 耳廓假性囊肿有哪些常见表现？",
+        "answer": "小的囊肿可无任何症状。\n大的囊肿可能有胀感、波动感、灼热感、痒感，常常无疼痛。\n耳廓前面局限性隆起，肿胀范围清楚，皮肤颜色正常，光照时透光度良好。"
+      },
+      {
+        "question": "耳廓假性囊肿是怎么发展的？",
+        "answer": "耳廓前面局限性隆起，常常在刺激后，逐渐增大。\n\nClass: disease-detail-card\nID: \n文本内容: 病因"
+      },
+      {
+        "question": "耳廓假性囊肿有哪些常见病因？",
+        "answer": "病因尚未明确，可能与外伤有关。\n耳廓可能受到某些机械刺激如硬枕压迫，无意触摸等，引起局部循环障碍所致。\n也有认为是先天发育不良，即胚胎第 1/2 鳃弓的 6 个耳丘融合异常遗留潜在的组织间隙，留下发生耳廓假性囊肿的组织基础。"
+      },
+      {
+        "question": "耳廓假性囊肿常见于哪些人？",
+        "answer": "常见于男性多见，多发生于 20～50 岁成年人。"
+      },
+      {
+        "question": "耳廓假性囊肿会传染吗？",
+        "answer": "不是传染病，不会传染。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 耳廓假性囊肿有哪些常见病因？",
+        "answer": "病因尚未明确，可能与外伤有关。\n耳廓可能受到某些机械刺激如硬枕压迫，无意触摸等，引起局部循环障碍所致。\n也有认为是先天发育不良，即胚胎第 1/2 鳃弓的 6 个耳丘融合异常遗留潜在的组织间隙，留下发生耳廓假性囊肿的组织基础。"
+      },
+      {
+        "question": "耳廓假性囊肿常见于哪些人？",
+        "answer": "常见于男性多见，多发生于 20～50 岁成年人。"
+      },
+      {
+        "question": "耳廓假性囊肿会传染吗？",
+        "answer": "不是传染病，不会传染。\n\nClass: disease-detail-card\nID: \n文本内容: 诊断"
+      },
+      {
+        "question": "耳廓假性囊肿如何确诊？",
+        "answer": "发现耳廓前面局限性隆起，皮肤颜色正常，透照时透光度良好。小的囊肿可无任何症状。大的囊肿可能有胀感、波动感、灼热感、痒感，常常无疼痛。\n穿刺抽液检查，淡黄清液，培养无细菌生长。"
+      },
+      {
+        "question": "耳廓假性囊肿的诊断需要做哪些检查？为什么要做这些检查？",
+        "answer": "耳鼻喉医生专科查体。\n穿刺抽液并分泌物细菌培养：液体淡黄色清液，培养无细菌生长，和耳廓化脓性软骨膜炎鉴别。\n透照检查：透光度良好，和耳廓血肿相鉴别。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 耳廓假性囊肿如何确诊？",
+        "answer": "发现耳廓前面局限性隆起，皮肤颜色正常，透照时透光度良好。小的囊肿可无任何症状。大的囊肿可能有胀感、波动感、灼热感、痒感，常常无疼痛。\n穿刺抽液检查，淡黄清液，培养无细菌生长。"
+      },
+      {
+        "question": "耳廓假性囊肿的诊断需要做哪些检查？为什么要做这些检查？",
+        "answer": "耳鼻喉医生专科查体。\n穿刺抽液并分泌物细菌培养：液体淡黄色清液，培养无细菌生长，和耳廓化脓性软骨膜炎鉴别。\n透照检查：透光度良好，和耳廓血肿相鉴别。\n\nClass: disease-detail-card\nID: \n文本内容: 治疗"
+      },
+      {
+        "question": "耳廓假性囊肿要去看哪个科？",
+        "answer": "耳鼻咽喉科，普通外科。"
+      },
+      {
+        "question": "耳廓假性囊肿有哪些治疗方法？",
+        "answer": "理疗：早期可行紫外线照射或超短波等物理治疗，以制止渗液和促进吸收。\n用 CO2 激光将囊壁打穿，放出液体，加压包扎。\n冷冻、磁疗、射频治疗等。\n穿刺抽液、局部压迫法在严格无菌下将囊液抽出，然后用石膏固定压迫局部或者用两片圆形磁铁置于囊肿部位的耳廓前后，压迫局部。\n囊肿内注射药物，比如平阳霉素、15% 高渗盐水、50% 葡萄糖或者 2% 碘酊于抽液后注入囊腔，加压包扎，是囊壁粘连、机化。\n手术治疗，经久不愈可考虑手术，切除部分前囊壁，搔刮囊肿内肉芽及增厚组织，作无菌加压包扎。"
+      },
+      {
+        "question": "耳廓假性囊肿能自己好吗？",
+        "answer": "不会自己好，建议尽早就医治疗。"
+      },
+      {
+        "question": "耳廓假性囊肿治疗后有没有后遗症？",
+        "answer": "就诊处理及时，一般没什么后遗症，如果处理不及时，病变范围扩大，也可能会有耳廓畸形的后遗症。"
+      },
+      {
+        "question": "耳廓假性囊肿需要复查吗？",
+        "answer": "根据医嘱最好去医院耳鼻喉科医生处复诊，特别是理疗的或者穿刺抽液处理的可能会再次形成囊肿。"
+      },
+      {
+        "question": "耳廓假性囊肿能彻底治愈吗？",
+        "answer": "采取正规治疗，是可完全治愈。"
+      },
+      {
+        "question": "耳廓假性囊肿治疗后会复发吗？复发了怎么办？",
+        "answer": "有可能会复发的，如果发现复发了，及早并及时医院就诊治疗。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 耳廓假性囊肿要去看哪个科？",
+        "answer": "耳鼻咽喉科，普通外科。"
+      },
+      {
+        "question": "耳廓假性囊肿有哪些治疗方法？",
+        "answer": "理疗：早期可行紫外线照射或超短波等物理治疗，以制止渗液和促进吸收。\n用 CO2 激光将囊壁打穿，放出液体，加压包扎。\n冷冻、磁疗、射频治疗等。\n穿刺抽液、局部压迫法在严格无菌下将囊液抽出，然后用石膏固定压迫局部或者用两片圆形磁铁置于囊肿部位的耳廓前后，压迫局部。\n囊肿内注射药物，比如平阳霉素、15% 高渗盐水、50% 葡萄糖或者 2% 碘酊于抽液后注入囊腔，加压包扎，是囊壁粘连、机化。\n手术治疗，经久不愈可考虑手术，切除部分前囊壁，搔刮囊肿内肉芽及增厚组织，作无菌加压包扎。"
+      },
+      {
+        "question": "耳廓假性囊肿能自己好吗？",
+        "answer": "不会自己好，建议尽早就医治疗。"
+      },
+      {
+        "question": "耳廓假性囊肿治疗后有没有后遗症？",
+        "answer": "就诊处理及时，一般没什么后遗症，如果处理不及时，病变范围扩大，也可能会有耳廓畸形的后遗症。"
+      },
+      {
+        "question": "耳廓假性囊肿需要复查吗？",
+        "answer": "根据医嘱最好去医院耳鼻喉科医生处复诊，特别是理疗的或者穿刺抽液处理的可能会再次形成囊肿。"
+      },
+      {
+        "question": "耳廓假性囊肿能彻底治愈吗？",
+        "answer": "采取正规治疗，是可完全治愈。"
+      },
+      {
+        "question": "耳廓假性囊肿治疗后会复发吗？复发了怎么办？",
+        "answer": "有可能会复发的，如果发现复发了，及早并及时医院就诊治疗。\n\nClass: disease-detail-card\nID: \n文本内容: 生活\n暂无\n\nClass: html-parse tag-html\nID: \n文本内容: 暂无\n\nClass: disease-detail-card\nID: \n文本内容: 预防"
+      },
+      {
+        "question": "耳廓假性囊肿可以预防吗？怎么预防？",
+        "answer": "部分可以预防，尽量避免耳廓处的外伤，避免耳廓局部的机械性刺激，如硬物压迫、无意触摸等。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 耳廓假性囊肿可以预防吗？怎么预防？",
+        "answer": "部分可以预防，尽量避免耳廓处的外伤，避免耳廓局部的机械性刺激，如硬物压迫、无意触摸等。\n\nClass: treat-card\nID: \n文本内容: 就诊\n医生推荐\n查看更多\n王琦 主治医师\n浙江大学医学院附属第二医院\n咽喉科\n4.96\n133月回答\n毕业于浙江大学 擅长耳鼻喉科常规疾病 主攻喉早癌及癌前病变。详回每位患者 因手术门诊 迟复为歉 但不复您的等待。\n问医生 ¥35\n徐媚 主治医师\n南京军区第八一医院\n耳鼻咽喉科\n5.00\n21月回答\n毕业于南京医科大学，对鼾症、耳鸣、耳聋、中耳炎；过敏性鼻炎、鼻窦炎；咽喉炎、声带息肉、喉癌、鼻咽癌等疾病有丰富的诊疗经验\n问医生 ¥99\n郑龙翔 主治医师\n福建医科大学附属协和医院\n耳鼻咽喉科\n5.00\n107月回答\n本人2012年硕士毕业，目前就职于福州某知名三甲医院耳鼻咽喉头颈外科，主治医师，熟悉耳鼻咽喉头颈外科常见病及多发病诊疗\n问医生 ¥38\n推荐科室\n耳鼻咽喉科\n复旦大学附属眼耳鼻喉科医院\n上海市徐汇区汾阳路83号；分部地址：宝庆路19号 ；浦江院区：江月路2600号\n三级甲等\n首都医科大学附属北京同仁医院\n北京市东城区东交民巷1号\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n\nClass: treat-card-title\nID: \n文本内容: 就诊\n\nClass: treat-card-block\nID: \n文本内容: 医生推荐\n查看更多\n王琦 主治医师\n浙江大学医学院附属第二医院\n咽喉科\n4.96\n133月回答\n毕业于浙江大学 擅长耳鼻喉科常规疾病 主攻喉早癌及癌前病变。详回每位患者 因手术门诊 迟复为歉 但不复您的等待。\n问医生 ¥35\n徐媚 主治医师\n南京军区第八一医院\n耳鼻咽喉科\n5.00\n21月回答\n毕业于南京医科大学，对鼾症、耳鸣、耳聋、中耳炎；过敏性鼻炎、鼻窦炎；咽喉炎、声带息肉、喉癌、鼻咽癌等疾病有丰富的诊疗经验\n问医生 ¥99\n郑龙翔 主治医师\n福建医科大学附属协和医院\n耳鼻咽喉科\n5.00\n107月回答\n本人2012年硕士毕业，目前就职于福州某知名三甲医院耳鼻咽喉头颈外科，主治医师，熟悉耳鼻咽喉头颈外科常见病及多发病诊疗\n问医生 ¥38\n\nClass: treat-card-block-desc doctor\nID: \n文本内容: 医生推荐\n查看更多\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 医生推荐\n\nClass: treat-card-block-cards common\nID: \n文本内容: 王琦 主治医师\n浙江大学医学院附属第二医院\n咽喉科\n4.96\n133月回答\n毕业于浙江大学 擅长耳鼻喉科常规疾病 主攻喉早癌及癌前病变。详回每位患者 因手术门诊 迟复为歉 但不复您的等待。\n问医生 ¥35\n徐媚 主治医师\n南京军区第八一医院\n耳鼻咽喉科\n5.00\n21月回答\n毕业于南京医科大学，对鼾症、耳鸣、耳聋、中耳炎；过敏性鼻炎、鼻窦炎；咽喉炎、声带息肉、喉癌、鼻咽癌等疾病有丰富的诊疗经验\n问医生 ¥99\n郑龙翔 主治医师\n福建医科大学附属协和医院\n耳鼻咽喉科\n5.00\n107月回答\n本人2012年硕士毕业，目前就职于福州某知名三甲医院耳鼻咽喉头颈外科，主治医师，熟悉耳鼻咽喉头颈外科常见病及多发病诊疗\n问医生 ¥38\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 王琦 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 浙江大学医学院附属第二医院\n\nClass: doctor-card-section\nID: \n文本内容: 咽喉科\n\nClass: doctor-card-data\nID: \n文本内容: 4.96\n133月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 4.96\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 4.96\n\nClass: doctor-card-data-reply\nID: \n文本内容: 133月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 毕业于浙江大学 擅长耳鼻喉科常规疾病 主攻喉早癌及癌前病变。详回每位患者 因手术门诊 迟复为歉 但不复您的等待。\n问医生 ¥35\n\nClass: doctor-card-desc\nID: \n文本内容: 毕业于浙江大学 擅长耳鼻喉科常规疾病 主攻喉早癌及癌前病变。详回每位患者 因手术门诊 迟复为歉 但不复您的等待。\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 徐媚 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 南京军区第八一医院\n\nClass: doctor-card-section\nID: \n文本内容: 耳鼻咽喉科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n21月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 21月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 毕业于南京医科大学，对鼾症、耳鸣、耳聋、中耳炎；过敏性鼻炎、鼻窦炎；咽喉炎、声带息肉、喉癌、鼻咽癌等疾病有丰富的诊疗经验\n问医生 ¥99\n\nClass: doctor-card-desc\nID: \n文本内容: 毕业于南京医科大学，对鼾症、耳鸣、耳聋、中耳炎；过敏性鼻炎、鼻窦炎；咽喉炎、声带息肉、喉癌、鼻咽癌等疾病有丰富的诊疗经验\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 郑龙翔 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 福建医科大学附属协和医院\n\nClass: doctor-card-section\nID: \n文本内容: 耳鼻咽喉科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n107月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 107月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 本人2012年硕士毕业，目前就职于福州某知名三甲医院耳鼻咽喉头颈外科，主治医师，熟悉耳鼻咽喉头颈外科常见病及多发病诊疗\n问医生 ¥38\n\nClass: doctor-card-desc\nID: \n文本内容: 本人2012年硕士毕业，目前就职于福州某知名三甲医院耳鼻咽喉头颈外科，主治医师，熟悉耳鼻咽喉头颈外科常见病及多发病诊疗\n\nClass: treat-card-block\nID: \n文本内容: 推荐科室\n耳鼻咽喉科\n复旦大学附属眼耳鼻喉科医院\n上海市徐汇区汾阳路83号；分部地址：宝庆路19号 ；浦江院区：江月路2600号\n三级甲等\n首都医科大学附属北京同仁医院\n北京市东城区东交民巷1号\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n\nClass: treat-card-block-desc\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-sub\nID: \n文本内容: 耳鼻咽喉科\n\nClass: treat-card-block-cards hospital\nID: \n文本内容: 复旦大学附属眼耳鼻喉科医院\n上海市徐汇区汾阳路83号；分部地址：宝庆路19号 ；浦江院区：江月路2600号\n三级甲等\n首都医科大学附属北京同仁医院\n北京市东城区东交民巷1号\n三级甲等\n中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 复旦大学附属眼耳鼻喉科医院\n上海市徐汇区汾阳路83号；分部地址：宝庆路19号 ；浦江院区：江月路2600号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 上海市徐汇区汾阳路83号；分部地址：宝庆路19号 ；浦江院区：江月路2600号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 首都医科大学附属北京同仁医院\n北京市东城区东交民巷1号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市东城区东交民巷1号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 中国人民解放军总医院\n北京市海淀区复兴路28号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市海淀区复兴路28号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: navigator\nID: \n文本内容: 简介"
+      }
+    ]
+  }
+}

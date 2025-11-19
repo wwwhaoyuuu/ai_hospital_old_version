@@ -1,0 +1,131 @@
+{
+  "disease_name": "女性盆腔结核",
+  "sections": {
+    "简介": [
+      {
+        "question": "什么是女性盆腔结核？",
+        "answer": "由结核分枝杆菌引起的女性生殖器炎症，称为女性盆腔结核，也叫结核性盆腔炎、生殖器结核（genital tuberculosis），多见于 20～40 岁妇女，也可见于绝经后的老年女性。近年来，生殖器结核发病率有升高趋势。"
+      }
+    ],
+    "症状": [
+      {
+        "question": "结核性盆腔炎的症状有哪些？",
+        "answer": "患者症状表现不一，轻者无任何症状，有的患者症状严重，常见的症状包括：\n全身症状，如发热、盗汗、乏力、食欲缺乏、体重减轻等；\n\n月经失调：早期表现为经量过多，晚期因子宫内膜破坏严重而表现为月经过少或闭经；\n\n下腹坠痛：盆腔炎性疾病和粘连，导致不同程度的下腹坠痛；\n\n不孕：多数生殖器结核患者因不孕而就诊。"
+      },
+      {
+        "question": "结核性盆腔炎为什么会导致不孕？",
+        "answer": "大多数生殖器结核会累及输卵管，导致输卵管粘膜破坏与粘连，常使管腔阻塞，导致无法正常受精，或因输卵管僵硬、蠕动受限制，丧失运输功能；\n结核也可侵犯子宫内膜，妨碍受精卵在子宫内膜的着床与发育，导致不孕。"
+      }
+    ],
+    "病因": [
+      {
+        "question": "结核性盆腔炎是如何发生的？",
+        "answer": "生殖器结核是全身结核的表现之一，常继发于身体其他部位结核，如肺结核、肠结核、腹腔结核等，约 10% 肺结核患者伴有生殖器结核。\n结核杆菌感染肺部后，结核分枝杆菌可经血液转移，大约 1 年内可感染内生殖器；另外，腹膜结核、肠结核可直接蔓延到生殖器。"
+      }
+    ],
+    "诊断": [
+      {
+        "question": "怀疑生殖器结核需要做哪些检查？",
+        "answer": "因多数患者缺乏明显的症状，诊断主要依靠辅助检查，常用的检查包括：\n抽血检查：结核在活动期会出现血沉增快的情况；\n\nPPD试验、γ-干扰素释放试验（T-SPOT.TB），是诊断结核病的试验，阳性说明有过结核菌感染或者接种过卡介苗；\n\n结核菌检查，取月经血或宫腔刮出物作结核菌检查；\n\nX 线检查，胸部 X 线检查有助于发现原发病灶，盆腔 X 线和子宫输卵管造影有助于生殖器结核的诊断；\n\n腹腔镜检查，能直接观察子宫、输卵管表面有无小结节，并可以在病灶处取活组织检查；\n\n子宫内膜病理检查，是诊断子宫内膜结核最可靠的依据，病理切片上找到典型的结核结节，即可诊断。"
+      }
+    ],
+    "治疗": [
+      {
+        "question": "如何治疗结核性盆腔炎？",
+        "answer": "采用抗结核药物治疗为主，休息、营养为辅的治疗原则。\n抗结核药物治疗对 90% 的女性生殖器结核有效，治疗应遵循早期（早诊断、早治疗）、联合（2~4 种以上抗结核药物）、规律（用药的时间要规律）、足量（用药量要恰当、足够）、全程（连续用药的时间要足够长）的原则，常用的药物有异烟肼、利福平、乙胺丁醇及吡嗪酰胺等，具体用药应咨询医生，切勿擅自调整药物或停药。\n另外，患者应注意休息，急性患者至少应休息 3 个月，加强营养，多吃蛋白质丰富的食物，增强体质。"
+      },
+      {
+        "question": "结核性盆腔炎何时需要考虑手术治疗？",
+        "answer": "出现以下情况时考虑手术治疗：\n盆腔包块经药物治疗后缩小，但不能完全消退；\n\n治疗无效，或治疗后又反复发作者；\n\n形成了较大的包块或较大的包裹性积液；\n\n子宫内膜结核严重，内膜破坏广泛，药物治疗无效者。"
+      }
+    ],
+    "生活": [
+      {
+        "question": "结核性盆腔炎会传染给性伴侣吗?",
+        "answer": "生殖器结核一般继发于自身其他部位的结核，如肺结核、肠结核等，性接触传播极罕见。所以，即使传染，也一般不是通过性生活传播的。"
+      }
+    ],
+    "预防": [
+      {
+        "question": "如何预防结核性盆腔炎？",
+        "answer": "增强体质，做好卡介苗接种，积极预防和治疗肺结核、肠结核。"
+      }
+    ],
+    "就诊": [
+      {
+        "question": "Class: navigator-items-block",
+        "answer": "ID: \n文本内容: 简介\n\nClass: label common-text-link\nID: \n文本内容: 简介\n\nClass: navigator-items-block\nID: \n文本内容: 症状\n\nClass: label common-text-link\nID: \n文本内容: 症状\n\nClass: navigator-items-block\nID: \n文本内容: 病因\n\nClass: label common-text-link\nID: \n文本内容: 病因\n\nClass: navigator-items-block\nID: \n文本内容: 诊断\n\nClass: label common-text-link\nID: \n文本内容: 诊断\n\nClass: navigator-items-block\nID: \n文本内容: 治疗\n\nClass: label common-text-link\nID: \n文本内容: 治疗\n\nClass: navigator-items-block\nID: \n文本内容: 生活\n\nClass: label common-text-link\nID: \n文本内容: 生活\n\nClass: navigator-items-block\nID: \n文本内容: 预防\n\nClass: label common-text-link\nID: \n文本内容: 预防\n\nClass: navigator-items-block\nID: \n文本内容: 就诊\n\nClass: label common-text-link active\nID: \n文本内容: 就诊\n\nClass: \nID: j-dxy-bottom\n文本内容: 版权声明\n作者编委\n丁香医生\n投稿邮箱 doctor@dxy.com\n客服电话：0571-22931767\nCopyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n浙公网安备 33010802004205号\n\nClass: bottom-line\nID: \n文本内容: Copyright © 2000-2025 DXY All Rights Reserved\n浙B2-20070219\n浙卫(03)网审[2015] 048号\n医疗器械网络销售备案编号：(浙杭)网械企备字[2018]第00246号\n\nClass: bottom-line\nID: \n文本内容: 第二类医疗器械经营备案凭证：浙杭食药监械经营备20153170号\n网络文化经营许可证：浙网文[2018]11330-875号\n食品许可证编号：JY13301080010985\n\nClass: bottom-line\nID: \n文本内容: 出版物经营许可证：新出发滨字第0064号\n人力资源许可证编号：330108202110270036 号\n(浙) -经营性-2022-0039\n\nClass: bottom-line\nID: \n文本内容: 违法和不良信息举报电话：0571-28182622\n举报邮箱：dxys@dxy.cn\n涉未成年人违法和不良信息举报专区\n\nClass: bottom-line\nID: \n文本内容: 浙公网安备 33010802004205号"
+      }
+    ],
+    "更多": [
+      {
+        "question": "Class: common-tag common-tag-default common-tag-normal",
+        "answer": "ID: \n文本内容: 简介\n\nClass: common-tag-content\nID: \n文本内容: 简介\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 症状\n\nClass: common-tag-content\nID: \n文本内容: 症状\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 病因\n\nClass: common-tag-content\nID: \n文本内容: 病因\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 诊断\n\nClass: common-tag-content\nID: \n文本内容: 诊断\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 治疗\n\nClass: common-tag-content\nID: \n文本内容: 治疗\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 生活\n\nClass: common-tag-content\nID: \n文本内容: 生活\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 预防\n\nClass: common-tag-content\nID: \n文本内容: 预防\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 就诊\n\nClass: common-tag-content\nID: \n文本内容: 就诊\n\nClass: common-tag common-tag-default common-tag-normal\nID: \n文本内容: 更多\n\nClass: common-tag-content\nID: \n文本内容: 更多\n\nClass: disease-detail-card\nID: \n文本内容: 简介"
+      },
+      {
+        "question": "什么是女性盆腔结核？",
+        "answer": "由结核分枝杆菌引起的女性生殖器炎症，称为女性盆腔结核，也叫结核性盆腔炎、生殖器结核（genital tuberculosis），多见于 20～40 岁妇女，也可见于绝经后的老年女性。近年来，生殖器结核发病率有升高趋势。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 什么是女性盆腔结核？",
+        "answer": "由结核分枝杆菌引起的女性生殖器炎症，称为女性盆腔结核，也叫结核性盆腔炎、生殖器结核（genital tuberculosis），多见于 20～40 岁妇女，也可见于绝经后的老年女性。近年来，生殖器结核发病率有升高趋势。\n\nClass: disease-detail-card\nID: \n文本内容: 症状"
+      },
+      {
+        "question": "结核性盆腔炎的症状有哪些？",
+        "answer": "患者症状表现不一，轻者无任何症状，有的患者症状严重，常见的症状包括：\n全身症状，如发热、盗汗、乏力、食欲缺乏、体重减轻等；\n\n月经失调：早期表现为经量过多，晚期因子宫内膜破坏严重而表现为月经过少或闭经；\n\n下腹坠痛：盆腔炎性疾病和粘连，导致不同程度的下腹坠痛；\n\n不孕：多数生殖器结核患者因不孕而就诊。"
+      },
+      {
+        "question": "结核性盆腔炎为什么会导致不孕？",
+        "answer": "大多数生殖器结核会累及输卵管，导致输卵管粘膜破坏与粘连，常使管腔阻塞，导致无法正常受精，或因输卵管僵硬、蠕动受限制，丧失运输功能；\n结核也可侵犯子宫内膜，妨碍受精卵在子宫内膜的着床与发育，导致不孕。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 结核性盆腔炎的症状有哪些？",
+        "answer": "患者症状表现不一，轻者无任何症状，有的患者症状严重，常见的症状包括：\n全身症状，如发热、盗汗、乏力、食欲缺乏、体重减轻等；\n\n月经失调：早期表现为经量过多，晚期因子宫内膜破坏严重而表现为月经过少或闭经；\n\n下腹坠痛：盆腔炎性疾病和粘连，导致不同程度的下腹坠痛；\n\n不孕：多数生殖器结核患者因不孕而就诊。"
+      },
+      {
+        "question": "结核性盆腔炎为什么会导致不孕？",
+        "answer": "大多数生殖器结核会累及输卵管，导致输卵管粘膜破坏与粘连，常使管腔阻塞，导致无法正常受精，或因输卵管僵硬、蠕动受限制，丧失运输功能；\n结核也可侵犯子宫内膜，妨碍受精卵在子宫内膜的着床与发育，导致不孕。\n\nClass: disease-detail-card\nID: \n文本内容: 病因"
+      },
+      {
+        "question": "结核性盆腔炎是如何发生的？",
+        "answer": "生殖器结核是全身结核的表现之一，常继发于身体其他部位结核，如肺结核、肠结核、腹腔结核等，约 10% 肺结核患者伴有生殖器结核。\n结核杆菌感染肺部后，结核分枝杆菌可经血液转移，大约 1 年内可感染内生殖器；另外，腹膜结核、肠结核可直接蔓延到生殖器。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 结核性盆腔炎是如何发生的？",
+        "answer": "生殖器结核是全身结核的表现之一，常继发于身体其他部位结核，如肺结核、肠结核、腹腔结核等，约 10% 肺结核患者伴有生殖器结核。\n结核杆菌感染肺部后，结核分枝杆菌可经血液转移，大约 1 年内可感染内生殖器；另外，腹膜结核、肠结核可直接蔓延到生殖器。\n\nClass: disease-detail-card\nID: \n文本内容: 诊断"
+      },
+      {
+        "question": "怀疑生殖器结核需要做哪些检查？",
+        "answer": "因多数患者缺乏明显的症状，诊断主要依靠辅助检查，常用的检查包括：\n抽血检查：结核在活动期会出现血沉增快的情况；\n\nPPD试验、γ-干扰素释放试验（T-SPOT.TB），是诊断结核病的试验，阳性说明有过结核菌感染或者接种过卡介苗；\n\n结核菌检查，取月经血或宫腔刮出物作结核菌检查；\n\nX 线检查，胸部 X 线检查有助于发现原发病灶，盆腔 X 线和子宫输卵管造影有助于生殖器结核的诊断；\n\n腹腔镜检查，能直接观察子宫、输卵管表面有无小结节，并可以在病灶处取活组织检查；\n\n子宫内膜病理检查，是诊断子宫内膜结核最可靠的依据，病理切片上找到典型的结核结节，即可诊断。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 怀疑生殖器结核需要做哪些检查？",
+        "answer": "因多数患者缺乏明显的症状，诊断主要依靠辅助检查，常用的检查包括：\n抽血检查：结核在活动期会出现血沉增快的情况；\n\nPPD试验、γ-干扰素释放试验（T-SPOT.TB），是诊断结核病的试验，阳性说明有过结核菌感染或者接种过卡介苗；\n\n结核菌检查，取月经血或宫腔刮出物作结核菌检查；\n\nX 线检查，胸部 X 线检查有助于发现原发病灶，盆腔 X 线和子宫输卵管造影有助于生殖器结核的诊断；\n\n腹腔镜检查，能直接观察子宫、输卵管表面有无小结节，并可以在病灶处取活组织检查；\n\n子宫内膜病理检查，是诊断子宫内膜结核最可靠的依据，病理切片上找到典型的结核结节，即可诊断。\n\nClass: disease-detail-card\nID: \n文本内容: 治疗"
+      },
+      {
+        "question": "如何治疗结核性盆腔炎？",
+        "answer": "采用抗结核药物治疗为主，休息、营养为辅的治疗原则。\n抗结核药物治疗对 90% 的女性生殖器结核有效，治疗应遵循早期（早诊断、早治疗）、联合（2~4 种以上抗结核药物）、规律（用药的时间要规律）、足量（用药量要恰当、足够）、全程（连续用药的时间要足够长）的原则，常用的药物有异烟肼、利福平、乙胺丁醇及吡嗪酰胺等，具体用药应咨询医生，切勿擅自调整药物或停药。\n另外，患者应注意休息，急性患者至少应休息 3 个月，加强营养，多吃蛋白质丰富的食物，增强体质。"
+      },
+      {
+        "question": "结核性盆腔炎何时需要考虑手术治疗？",
+        "answer": "出现以下情况时考虑手术治疗：\n盆腔包块经药物治疗后缩小，但不能完全消退；\n\n治疗无效，或治疗后又反复发作者；\n\n形成了较大的包块或较大的包裹性积液；\n\n子宫内膜结核严重，内膜破坏广泛，药物治疗无效者。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 如何治疗结核性盆腔炎？",
+        "answer": "采用抗结核药物治疗为主，休息、营养为辅的治疗原则。\n抗结核药物治疗对 90% 的女性生殖器结核有效，治疗应遵循早期（早诊断、早治疗）、联合（2~4 种以上抗结核药物）、规律（用药的时间要规律）、足量（用药量要恰当、足够）、全程（连续用药的时间要足够长）的原则，常用的药物有异烟肼、利福平、乙胺丁醇及吡嗪酰胺等，具体用药应咨询医生，切勿擅自调整药物或停药。\n另外，患者应注意休息，急性患者至少应休息 3 个月，加强营养，多吃蛋白质丰富的食物，增强体质。"
+      },
+      {
+        "question": "结核性盆腔炎何时需要考虑手术治疗？",
+        "answer": "出现以下情况时考虑手术治疗：\n盆腔包块经药物治疗后缩小，但不能完全消退；\n\n治疗无效，或治疗后又反复发作者；\n\n形成了较大的包块或较大的包裹性积液；\n\n子宫内膜结核严重，内膜破坏广泛，药物治疗无效者。\n\nClass: disease-detail-card\nID: \n文本内容: 生活\n结核性盆腔炎会传染给性伴侣吗?\n生殖器结核一般继发于自身其他部位的结核，如肺结核、肠结核等，性接触传播极罕见。所以，即使传染，也一般不是通过性生活传播的。\n\nClass: html-parse tag-html\nID: \n文本内容: 结核性盆腔炎会传染给性伴侣吗?\n生殖器结核一般继发于自身其他部位的结核，如肺结核、肠结核等，性接触传播极罕见。所以，即使传染，也一般不是通过性生活传播的。\n\nClass: disease-detail-card\nID: \n文本内容: 预防"
+      },
+      {
+        "question": "如何预防结核性盆腔炎？",
+        "answer": "增强体质，做好卡介苗接种，积极预防和治疗肺结核、肠结核。\n\nClass: html-parse tag-html\nID:"
+      },
+      {
+        "question": "文本内容: 如何预防结核性盆腔炎？",
+        "answer": "增强体质，做好卡介苗接种，积极预防和治疗肺结核、肠结核。\n\nClass: treat-card\nID: \n文本内容: 就诊\n医生推荐\n查看更多\n刘海防 副主任医师\n复旦大学附属华山医院\n妇科\n4.97\n92月回答\n业务专长：妇科良恶性疾病的微创手术、妇科恶性肿瘤手术和化疗、女性不孕症、慢性盆腔痛、孕产期保健咨询、妊娠合并症处理\n问医生 ¥69\n戴森戈 主任医师\n浙江省立同德医院\n妇科\n4.94\n77月回答\n妇科内分泌，月经失调，妇科炎症，外阴瘙痒症，妇科肿瘤微创治疗，妇科整形，宫颈妊娠，瘢痕妊娠，异位妊娠等处理。妇科恶性肿瘤\n问医生 ¥39\n何建军 主治医师\n南方医科大学珠江医院\n感染科\n5.00\n52月回答\n擅长乙肝、丙肝抗病毒治疗，对乙肝孕妇母婴阻断、流感（甲乙流）、狂犬病、疫苗接种、幽门螺旋杆菌、艾滋病梅毒尖锐湿疣经验丰富\n问医生 ¥79\n推荐科室\n感染科 传染科\n中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n复旦大学附属妇产科医院\n黄浦院区地址：上海市方斜路419号；杨浦院区地址：上海市沈阳路128号\n三级甲等\n北京大学第三医院\n北京市海淀区花园北路49号\n三级甲等\n华中科技大学同济医学院附属同济医院\n主院区地址：湖北省武汉市解放大道1095号 光谷院区地址：武汉市东湖新技术开发区高新大道501号 中法新城院区地址：武汉市蔡甸区新天大道288号\n三级甲等\n\nClass: treat-card-title\nID: \n文本内容: 就诊\n\nClass: treat-card-block\nID: \n文本内容: 医生推荐\n查看更多\n刘海防 副主任医师\n复旦大学附属华山医院\n妇科\n4.97\n92月回答\n业务专长：妇科良恶性疾病的微创手术、妇科恶性肿瘤手术和化疗、女性不孕症、慢性盆腔痛、孕产期保健咨询、妊娠合并症处理\n问医生 ¥69\n戴森戈 主任医师\n浙江省立同德医院\n妇科\n4.94\n77月回答\n妇科内分泌，月经失调，妇科炎症，外阴瘙痒症，妇科肿瘤微创治疗，妇科整形，宫颈妊娠，瘢痕妊娠，异位妊娠等处理。妇科恶性肿瘤\n问医生 ¥39\n何建军 主治医师\n南方医科大学珠江医院\n感染科\n5.00\n52月回答\n擅长乙肝、丙肝抗病毒治疗，对乙肝孕妇母婴阻断、流感（甲乙流）、狂犬病、疫苗接种、幽门螺旋杆菌、艾滋病梅毒尖锐湿疣经验丰富\n问医生 ¥79\n\nClass: treat-card-block-desc doctor\nID: \n文本内容: 医生推荐\n查看更多\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 医生推荐\n\nClass: treat-card-block-cards common\nID: \n文本内容: 刘海防 副主任医师\n复旦大学附属华山医院\n妇科\n4.97\n92月回答\n业务专长：妇科良恶性疾病的微创手术、妇科恶性肿瘤手术和化疗、女性不孕症、慢性盆腔痛、孕产期保健咨询、妊娠合并症处理\n问医生 ¥69\n戴森戈 主任医师\n浙江省立同德医院\n妇科\n4.94\n77月回答\n妇科内分泌，月经失调，妇科炎症，外阴瘙痒症，妇科肿瘤微创治疗，妇科整形，宫颈妊娠，瘢痕妊娠，异位妊娠等处理。妇科恶性肿瘤\n问医生 ¥39\n何建军 主治医师\n南方医科大学珠江医院\n感染科\n5.00\n52月回答\n擅长乙肝、丙肝抗病毒治疗，对乙肝孕妇母婴阻断、流感（甲乙流）、狂犬病、疫苗接种、幽门螺旋杆菌、艾滋病梅毒尖锐湿疣经验丰富\n问医生 ¥79\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 刘海防 副主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 复旦大学附属华山医院\n\nClass: doctor-card-section\nID: \n文本内容: 妇科\n\nClass: doctor-card-data\nID: \n文本内容: 4.97\n92月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 4.97\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 4.97\n\nClass: doctor-card-data-reply\nID: \n文本内容: 92月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 业务专长：妇科良恶性疾病的微创手术、妇科恶性肿瘤手术和化疗、女性不孕症、慢性盆腔痛、孕产期保健咨询、妊娠合并症处理\n问医生 ¥69\n\nClass: doctor-card-desc\nID: \n文本内容: 业务专长：妇科良恶性疾病的微创手术、妇科恶性肿瘤手术和化疗、女性不孕症、慢性盆腔痛、孕产期保健咨询、妊娠合并症处理\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 戴森戈 主任医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 浙江省立同德医院\n\nClass: doctor-card-section\nID: \n文本内容: 妇科\n\nClass: doctor-card-data\nID: \n文本内容: 4.94\n77月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 4.94\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 4.94\n\nClass: doctor-card-data-reply\nID: \n文本内容: 77月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 妇科内分泌，月经失调，妇科炎症，外阴瘙痒症，妇科肿瘤微创治疗，妇科整形，宫颈妊娠，瘢痕妊娠，异位妊娠等处理。妇科恶性肿瘤\n问医生 ¥39\n\nClass: doctor-card-desc\nID: \n文本内容: 妇科内分泌，月经失调，妇科炎症，外阴瘙痒症，妇科肿瘤微创治疗，妇科整形，宫颈妊娠，瘢痕妊娠，异位妊娠等处理。妇科恶性肿瘤\n\nClass: high-light doctor-card-name-title\nID: \n文本内容: 何建军 主治医师\n\nClass: doctor-card-hospital\nID: \n文本内容: 南方医科大学珠江医院\n\nClass: doctor-card-section\nID: \n文本内容: 感染科\n\nClass: doctor-card-data\nID: \n文本内容: 5.00\n52月回答\n\nClass: doctor-card-data-star\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-star-text\nID: \n文本内容: 5.00\n\nClass: doctor-card-data-reply\nID: \n文本内容: 52月回答\n\nClass: doctor-card-ask\nID: \n文本内容: 擅长乙肝、丙肝抗病毒治疗，对乙肝孕妇母婴阻断、流感（甲乙流）、狂犬病、疫苗接种、幽门螺旋杆菌、艾滋病梅毒尖锐湿疣经验丰富\n问医生 ¥79\n\nClass: doctor-card-desc\nID: \n文本内容: 擅长乙肝、丙肝抗病毒治疗，对乙肝孕妇母婴阻断、流感（甲乙流）、狂犬病、疫苗接种、幽门螺旋杆菌、艾滋病梅毒尖锐湿疣经验丰富\n\nClass: treat-card-block\nID: \n文本内容: 推荐科室\n感染科 传染科\n中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n复旦大学附属妇产科医院\n黄浦院区地址：上海市方斜路419号；杨浦院区地址：上海市沈阳路128号\n三级甲等\n北京大学第三医院\n北京市海淀区花园北路49号\n三级甲等\n华中科技大学同济医学院附属同济医院\n主院区地址：湖北省武汉市解放大道1095号 光谷院区地址：武汉市东湖新技术开发区高新大道501号 中法新城院区地址：武汉市蔡甸区新天大道288号\n三级甲等\n\nClass: treat-card-block-desc\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-label\nID: \n文本内容: 推荐科室\n\nClass: treat-card-block-desc-sub\nID: \n文本内容: 感染科 传染科\n\nClass: treat-card-block-cards hospital\nID: \n文本内容: 中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n复旦大学附属妇产科医院\n黄浦院区地址：上海市方斜路419号；杨浦院区地址：上海市沈阳路128号\n三级甲等\n北京大学第三医院\n北京市海淀区花园北路49号\n三级甲等\n华中科技大学同济医学院附属同济医院\n主院区地址：湖北省武汉市解放大道1095号 光谷院区地址：武汉市东湖新技术开发区高新大道501号 中法新城院区地址：武汉市蔡甸区新天大道288号\n三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 中国医学科学院北京协和医院\n北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市东城区王府井帅府园1号（100730）；北京市西城区大木仓胡同41号（100032）\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 复旦大学附属妇产科医院\n黄浦院区地址：上海市方斜路419号；杨浦院区地址：上海市沈阳路128号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 黄浦院区地址：上海市方斜路419号；杨浦院区地址：上海市沈阳路128号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 北京大学第三医院\n北京市海淀区花园北路49号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 北京市海淀区花园北路49号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: hospital-card-right\nID: \n文本内容: 华中科技大学同济医学院附属同济医院\n主院区地址：湖北省武汉市解放大道1095号 光谷院区地址：武汉市东湖新技术开发区高新大道501号 中法新城院区地址：武汉市蔡甸区新天大道288号\n三级甲等\n\nClass: hospital-card-address\nID: \n文本内容: 主院区地址：湖北省武汉市解放大道1095号 光谷院区地址：武汉市东湖新技术开发区高新大道501号 中法新城院区地址：武汉市蔡甸区新天大道288号\n\nClass: hospital-card-tip\nID: \n文本内容: 三级甲等\n\nClass: navigator\nID: \n文本内容: 简介"
+      }
+    ]
+  }
+}

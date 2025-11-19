@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "Python: 调试GenerativeAgents",
+        "type": "debugpy",
+        "request": "launch",
+        "program": "${workspaceFolder}/generative_agents/start.py",
+        "args": [
+          "--name", "debug-test",
+          "--step", "3",
+          "--stride", "10",
+          "--verbose", "debug",
+          "--log", "debug.log"
+        ],
+        "console": "integratedTerminal",
+        "justMyCode": false,
+        "cwd": "${workspaceFolder}/generative_agents"
+      }
+    ]
+  }
